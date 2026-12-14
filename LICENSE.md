@@ -2,7 +2,13 @@
 
 Copyright (c) 2026 Eyasu Desalegne Beyene
 
-This work is offered for educational, research and other non-commercial use. Commercial use is not permitted without the author's written permission.
+**Anyone may use this work for educational purposes.**
+
+## Educational-use permission
+
+The author grants every person and every organisation, of any kind, permission to use, copy, modify and share this work for educational purposes: teaching, learning, study, training and academic research. This permission applies whether or not the user is a commercial organisation, on condition that the author is credited and this notice is kept.
+
+This permission is given in addition to the licences below. Where a use is not educational, the licences below decide whether it is allowed. Other uses, including selling the work or building it into a commercial product, need the author's written permission.
 
 | Part of the repository | Licence | Full text |
 |---|---|---|

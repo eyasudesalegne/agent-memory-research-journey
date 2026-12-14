@@ -136,7 +136,7 @@ I confirmed that each paper I cite exists under the identifier given. What I say
 
 ## 11. Where everything is
 
-The repository that accompanies this paper contains the code and its tests, one result file for every run, the raw replies of the commercial-model runs, and the dated notebook in which each step, error and change of direction was written down as it happened. A separate file, `experiment_catalogue.md`, lists every experiment with its numbers for readers who want them. No data set is redistributed; the README gives the sources and licences.
+The repository that accompanies this paper (https://github.com/eyasudesalegne/agent-memory-research-journey) contains the code and its tests, one result file for every run, the raw replies of the commercial-model runs, and the dated notebook in which each step, error and change of direction was written down as it happened. A separate file, `experiment_catalogue.md`, lists every experiment with its numbers for readers who want them. No data set is redistributed; the README gives the sources and licences.
 
 ## 12. Tools
 

@@ -1,0 +1,36 @@
+{
+ "run_id": "lme_GATE-noV_test_qwen2.5-7b_s0_e119cff0a0ce",
+ "started_utc": "2026-11-20T18:38:11Z",
+ "git_commit": "57a8370c24c276a6b62d0d24129fe708d4f79a90-dirty",
+ "config_hash": "e119cff0a0ce",
+ "python": "3.12.8",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "config": {
+  "benchmark": "longmemeval_s_cleaned",
+  "split": "test",
+  "system": "GATE-noV",
+  "backbone": "qwen2.5:7b",
+  "seed": 0,
+  "temperature": 0.0,
+  "budget": 3000,
+  "limit": null,
+  "tag": "test",
+  "sys": {
+   "mode": "gate",
+   "tau": 0.65,
+   "m": 3,
+   "use_R": true,
+   "use_C": true,
+   "use_V": false,
+   "use_S": true,
+   "random_rate": null,
+   "rand_seed": 0,
+   "cross_group_only": true,
+   "batch_items": 3,
+   "cons_sim": 0.5,
+   "cons_k": 3,
+   "dialogue": true,
+   "lexical_verify": true
+  }
+ }
+}

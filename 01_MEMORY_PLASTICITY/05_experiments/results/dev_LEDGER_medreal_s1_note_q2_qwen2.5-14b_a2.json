@@ -1,0 +1,2314 @@
+{
+ "header": {
+  "started_utc": "2026-11-26T20:15:34Z",
+  "git_commit": "8d8be7453874c696358c5c2760344c6766d5bcf9-dirty",
+  "config_hash": "c0c4f07a11a5",
+  "python": "3.12.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "config": {
+   "script": "run_audit.py",
+   "arm": "LEDGER",
+   "seed": 1,
+   "model": "qwen2.5:14b",
+   "style": "note",
+   "qvar": 2,
+   "dep_share": 0.5,
+   "sleep_budget": 1000000000.0,
+   "limit_final": 0,
+   "label": "a2",
+   "config": {
+    "name": "LEDGER",
+    "kind": "ledger",
+    "notes": false,
+    "write": "none",
+    "sleep": null,
+    "recall": "plain",
+    "rounds": 4,
+    "resolve": true,
+    "links": true,
+    "tags": "structural",
+    "check": "pair",
+    "hop_notes": false,
+    "gate_scope": "all",
+    "need": "lexical",
+    "k_ep": 8,
+    "k_note": 3,
+    "sim_tau": 0.55,
+    "rare_df": 6,
+    "max_suspects": 3,
+    "early_window": 48,
+    "resolve_rounds": 4,
+    "max_checks_at_recall": 2,
+    "write_cap": Infinity,
+    "seed": 0,
+    "gate": true,
+    "fallback": true,
+    "retry": true,
+    "shadow": true,
+    "max_route": 4
+   },
+   "data": "development stream"
+  }
+ },
+ "seconds": 209.4,
+ "arm": "LEDGER",
+ "n_final": 150,
+ "accuracy": 0.9933,
+ "accuracy_dep": 1.0,
+ "accuracy_nodep": 0.9867,
+ "accuracy_by_hops": {
+  "1": 1.0,
+  "2": 0.98,
+  "3": 1.0
+ },
+ "stale_errors": 0,
+ "stream_accuracy": 0.95,
+ "tokens": {
+  "write": 170231,
+  "sleep": 0,
+  "stream_q": 62181,
+  "final_q": 66227
+ },
+ "calls": {
+  "write": 403,
+  "sleep": 0,
+  "stream_q": 134,
+  "final_q": 157
+ },
+ "total_tokens": 298639,
+ "tokens_before_final": 232412,
+ "store": {
+  "episodes": 400,
+  "notes": 0,
+  "stale_notes": 0,
+  "superseded": 60,
+  "suspect_pairs": 0,
+  "checks": 0
+ },
+ "bookkeeping": {
+  "true_replacements": 59,
+  "suspect_recall": 0.0,
+  "suspect_precision": null,
+  "marked": 60,
+  "marked_wrong": 1,
+  "notes_truly_stale": 0,
+  "notes_truly_stale_still_ok": 0,
+  "regen": 0,
+  "regen_changed": 0,
+  "regen_rejected": 0,
+  "final_paths": {
+   "plain": 0,
+   "confirm": 0,
+   "edit": 0,
+   "fork": 0
+  }
+ },
+ "rows": [
+  {
+   "qid": "q0000",
+   "hops": 1,
+   "dep": false,
+   "gold": "gentamicin",
+   "answer": "gentamicin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0001",
+   "hops": 1,
+   "dep": true,
+   "gold": "Kumuavaes Unit",
+   "answer": "Kumuavaes Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0002",
+   "hops": 1,
+   "dep": true,
+   "gold": "valproic acid",
+   "answer": "valproic acid",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0003",
+   "hops": 1,
+   "dep": false,
+   "gold": "furosemide",
+   "answer": "furosemide",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0004",
+   "hops": 1,
+   "dep": false,
+   "gold": "valproic acid",
+   "answer": "valproic acid",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0005",
+   "hops": 1,
+   "dep": false,
+   "gold": "Tusakler Unit",
+   "answer": "Tusakler Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0006",
+   "hops": 1,
+   "dep": false,
+   "gold": "Tiostom Ward",
+   "answer": "Tiostom Ward",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0007",
+   "hops": 1,
+   "dep": false,
+   "gold": "Lotioklaen Unit",
+   "answer": "Lotioklaen Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0008",
+   "hops": 1,
+   "dep": false,
+   "gold": "Vlepigi Ward",
+   "answer": "Vlepigi Ward",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0009",
+   "hops": 1,
+   "dep": false,
+   "gold": "levothyroxine",
+   "answer": "levothyroxine",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0010",
+   "hops": 1,
+   "dep": false,
+   "gold": "Klufux Ward",
+   "answer": "Klufux Ward",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0011",
+   "hops": 1,
+   "dep": false,
+   "gold": "vancomycin",
+   "answer": "vancomycin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0012",
+   "hops": 1,
+   "dep": true,
+   "gold": "clozapine",
+   "answer": "clozapine",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0013",
+   "hops": 1,
+   "dep": false,
+   "gold": "tacrolimus",
+   "answer": "tacrolimus",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0014",
+   "hops": 1,
+   "dep": false,
+   "gold": "levothyroxine",
+   "answer": "levothyroxine",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0015",
+   "hops": 1,
+   "dep": false,
+   "gold": "Kumuavaes Unit",
+   "answer": "Kumuavaes Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0016",
+   "hops": 1,
+   "dep": false,
+   "gold": "digoxin",
+   "answer": "digoxin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0017",
+   "hops": 1,
+   "dep": true,
+   "gold": "cyclosporine",
+   "answer": "cyclosporine",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0018",
+   "hops": 1,
+   "dep": false,
+   "gold": "clozapine",
+   "answer": "clozapine",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0019",
+   "hops": 1,
+   "dep": false,
+   "gold": "Tusakler Unit",
+   "answer": "Tusakler Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0020",
+   "hops": 1,
+   "dep": false,
+   "gold": "Kebruba Ward",
+   "answer": "Kebruba Ward",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0021",
+   "hops": 1,
+   "dep": false,
+   "gold": "valproic acid",
+   "answer": "valproic acid",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0022",
+   "hops": 1,
+   "dep": false,
+   "gold": "valproic acid",
+   "answer": "valproic acid",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0023",
+   "hops": 1,
+   "dep": false,
+   "gold": "Kebruba Ward",
+   "answer": "Kebruba Ward",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0024",
+   "hops": 1,
+   "dep": false,
+   "gold": "Kabrim Unit",
+   "answer": "Kabrim Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0025",
+   "hops": 1,
+   "dep": false,
+   "gold": "Tusakler Unit",
+   "answer": "Tusakler Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0026",
+   "hops": 1,
+   "dep": false,
+   "gold": "Kebruba Ward",
+   "answer": "Kebruba Ward",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0027",
+   "hops": 1,
+   "dep": false,
+   "gold": "spironolactone",
+   "answer": "spironolactone",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0028",
+   "hops": 1,
+   "dep": true,
+   "gold": "Kabrim Unit",
+   "answer": "Kabrim Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0029",
+   "hops": 1,
+   "dep": false,
+   "gold": "tacrolimus",
+   "answer": "tacrolimus",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0030",
+   "hops": 1,
+   "dep": true,
+   "gold": "Natrix Unit",
+   "answer": "Natrix Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0031",
+   "hops": 1,
+   "dep": true,
+   "gold": "isoniazid",
+   "answer": "isoniazid",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0032",
+   "hops": 1,
+   "dep": true,
+   "gold": "Kumuavaes Unit",
+   "answer": "Kumuavaes Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0033",
+   "hops": 1,
+   "dep": true,
+   "gold": "Kabrim Unit",
+   "answer": "Kabrim Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0034",
+   "hops": 1,
+   "dep": true,
+   "gold": "gentamicin",
+   "answer": "gentamicin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0035",
+   "hops": 1,
+   "dep": true,
+   "gold": "valproic acid",
+   "answer": "valproic acid",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0036",
+   "hops": 1,
+   "dep": true,
+   "gold": "Kedustaem Unit",
+   "answer": "Kedustaem Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0037",
+   "hops": 1,
+   "dep": true,
+   "gold": "Kumuavaes Unit",
+   "answer": "Kumuavaes Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0038",
+   "hops": 1,
+   "dep": true,
+   "gold": "levothyroxine",
+   "answer": "levothyroxine",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0039",
+   "hops": 1,
+   "dep": true,
+   "gold": "clozapine",
+   "answer": "clozapine",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0040",
+   "hops": 1,
+   "dep": true,
+   "gold": "Kedustaem Unit",
+   "answer": "Kedustaem Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0041",
+   "hops": 1,
+   "dep": true,
+   "gold": "Natrix Unit",
+   "answer": "Natrix Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0042",
+   "hops": 1,
+   "dep": true,
+   "gold": "Lotioklaen Unit",
+   "answer": "Lotioklaen Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0043",
+   "hops": 1,
+   "dep": true,
+   "gold": "tacrolimus",
+   "answer": "tacrolimus",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0044",
+   "hops": 1,
+   "dep": true,
+   "gold": "Kedustaem Unit",
+   "answer": "Kedustaem Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0045",
+   "hops": 1,
+   "dep": true,
+   "gold": "theophylline",
+   "answer": "theophylline",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0046",
+   "hops": 1,
+   "dep": true,
+   "gold": "Tusakler Unit",
+   "answer": "Tusakler Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0047",
+   "hops": 1,
+   "dep": true,
+   "gold": "Kabrim Unit",
+   "answer": "Kabrim Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0048",
+   "hops": 1,
+   "dep": true,
+   "gold": "vancomycin",
+   "answer": "vancomycin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0049",
+   "hops": 1,
+   "dep": true,
+   "gold": "Rezol Unit",
+   "answer": "Rezol Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0050",
+   "hops": 2,
+   "dep": false,
+   "gold": "tacrolimus whole blood trough concentration",
+   "answer": "tacrolimus whole blood trough concentration",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0051",
+   "hops": 2,
+   "dep": false,
+   "gold": "Taevubraer Hospital",
+   "answer": "Taevubraer Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0052",
+   "hops": 2,
+   "dep": true,
+   "gold": "tacrolimus whole blood trough concentration",
+   "answer": "tacrolimus whole blood trough concentration",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0053",
+   "hops": 2,
+   "dep": false,
+   "gold": "Vlagugos Hospital",
+   "answer": "Vlagugos Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0054",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum uric acid",
+   "answer": "serum uric acid",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0055",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum gentamicin peak and trough concentrations",
+   "answer": "serum gentamicin peak and trough concentrations",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0056",
+   "hops": 2,
+   "dep": true,
+   "gold": "absolute neutrophil count",
+   "answer": "absolute neutrophil count",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0057",
+   "hops": 2,
+   "dep": true,
+   "gold": "cyclosporine blood concentration",
+   "answer": "cyclosporine blood concentration",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0058",
+   "hops": 2,
+   "dep": false,
+   "gold": "Vlagugos Hospital",
+   "answer": "Vlagugos Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0059",
+   "hops": 2,
+   "dep": false,
+   "gold": "platelet count",
+   "answer": "platelet count",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0060",
+   "hops": 2,
+   "dep": true,
+   "gold": "Potrin Hospital",
+   "answer": "Potrin Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0061",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum vancomycin concentration",
+   "answer": "serum vancomycin concentration",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0062",
+   "hops": 2,
+   "dep": false,
+   "gold": "thyroid-stimulating hormone",
+   "answer": "thyroid-stimulating hormone",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0063",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum gentamicin peak and trough concentrations",
+   "answer": "serum gentamicin peak and trough concentrations",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0064",
+   "hops": 2,
+   "dep": false,
+   "gold": "Drunovlual Medical Centre",
+   "answer": "Drunovlual Medical Centre",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0065",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum phenytoin concentration",
+   "answer": "serum phenytoin concentration",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0066",
+   "hops": 2,
+   "dep": true,
+   "gold": "serum vancomycin concentration",
+   "answer": "serum vancomycin concentration",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0067",
+   "hops": 2,
+   "dep": false,
+   "gold": "absolute neutrophil count",
+   "answer": "absolute neutrophil count",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0068",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum vancomycin concentration",
+   "answer": "serum vancomycin concentration",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0069",
+   "hops": 2,
+   "dep": true,
+   "gold": "absolute neutrophil count",
+   "answer": "absolute neutrophil count",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0070",
+   "hops": 2,
+   "dep": false,
+   "gold": "Todrepiol Hospital",
+   "answer": "Todrepiol Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0071",
+   "hops": 2,
+   "dep": false,
+   "gold": "Drunovlual Medical Centre",
+   "answer": "Drunovlual Medical Centre",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0072",
+   "hops": 2,
+   "dep": true,
+   "gold": "Drunovlual Medical Centre",
+   "answer": "Drunovlual Medical Centre",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0073",
+   "hops": 2,
+   "dep": false,
+   "gold": "Todrepiol Hospital",
+   "answer": "Todrepiol Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0074",
+   "hops": 2,
+   "dep": false,
+   "gold": "Fakakluas Hospital",
+   "answer": "Fakakluas Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0075",
+   "hops": 2,
+   "dep": false,
+   "gold": "Drunovlual Medical Centre",
+   "answer": "Drunovlual Medical Centre",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0076",
+   "hops": 2,
+   "dep": true,
+   "gold": "Potrin Hospital",
+   "answer": "Potrin Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0077",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum gentamicin peak and trough concentrations",
+   "answer": "serum gentamicin peak and trough concentrations",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0078",
+   "hops": 2,
+   "dep": false,
+   "gold": "Taevubraer Hospital",
+   "answer": "Taevubraer Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0079",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum phenytoin concentration",
+   "answer": "serum phenytoin concentration",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0080",
+   "hops": 2,
+   "dep": false,
+   "gold": "Drunovlual Medical Centre",
+   "answer": "Drunovlual Medical Centre",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0081",
+   "hops": 2,
+   "dep": false,
+   "gold": "activated partial thromboplastin time",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "fallback",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0082",
+   "hops": 2,
+   "dep": false,
+   "gold": "Fakakluas Hospital",
+   "answer": "Fakakluas Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0083",
+   "hops": 2,
+   "dep": true,
+   "gold": "Vlagugos Hospital",
+   "answer": "Vlagugos Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0084",
+   "hops": 2,
+   "dep": true,
+   "gold": "Todrepiol Hospital",
+   "answer": "Todrepiol Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0085",
+   "hops": 2,
+   "dep": true,
+   "gold": "serum lithium concentration",
+   "answer": "serum lithium concentration",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0086",
+   "hops": 2,
+   "dep": true,
+   "gold": "Potrin Hospital",
+   "answer": "Potrin Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0087",
+   "hops": 2,
+   "dep": true,
+   "gold": "Vlagugos Hospital",
+   "answer": "Vlagugos Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0088",
+   "hops": 2,
+   "dep": true,
+   "gold": "Fakakluas Hospital",
+   "answer": "Fakakluas Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0089",
+   "hops": 2,
+   "dep": true,
+   "gold": "serum gentamicin peak and trough concentrations",
+   "answer": "serum gentamicin peak and trough concentrations",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0090",
+   "hops": 2,
+   "dep": true,
+   "gold": "INR",
+   "answer": "INR",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0091",
+   "hops": 2,
+   "dep": true,
+   "gold": "Potrin Hospital",
+   "answer": "Potrin Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0092",
+   "hops": 2,
+   "dep": true,
+   "gold": "Potrin Hospital",
+   "answer": "Potrin Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0093",
+   "hops": 2,
+   "dep": true,
+   "gold": "Todrepiol Hospital",
+   "answer": "Todrepiol Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0094",
+   "hops": 2,
+   "dep": true,
+   "gold": "Potrin Hospital",
+   "answer": "Potrin Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0095",
+   "hops": 2,
+   "dep": true,
+   "gold": "platelet count",
+   "answer": "platelet count",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0096",
+   "hops": 2,
+   "dep": true,
+   "gold": "Fakakluas Hospital",
+   "answer": "Fakakluas Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0097",
+   "hops": 2,
+   "dep": true,
+   "gold": "Todrepiol Hospital",
+   "answer": "Todrepiol Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0098",
+   "hops": 2,
+   "dep": true,
+   "gold": "Taevubraer Hospital",
+   "answer": "Taevubraer Hospital",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0099",
+   "hops": 2,
+   "dep": true,
+   "gold": "serum electrolytes",
+   "answer": "serum electrolytes",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0100",
+   "hops": 3,
+   "dep": false,
+   "gold": "Tuasiobreth Diagnostics",
+   "answer": "Tuasiobreth Diagnostics",
+   "label": "correct",
+   "path": "fallback",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0101",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Suadraen",
+   "answer": "Dr Suadraen",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0102",
+   "hops": 3,
+   "dep": false,
+   "gold": "Gaele Zaepavliom",
+   "answer": "Gaele Zaepavliom",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0103",
+   "hops": 3,
+   "dep": true,
+   "gold": "Zibis Diagnostics",
+   "answer": "Zibis Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0104",
+   "hops": 3,
+   "dep": true,
+   "gold": "Borastes Diagnostics",
+   "answer": "Borastes Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0105",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Suadraen",
+   "answer": "Dr Suadraen",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0106",
+   "hops": 3,
+   "dep": false,
+   "gold": "Vaeraeth Vlidaen",
+   "answer": "Vaeraeth Vlidaen",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0107",
+   "hops": 3,
+   "dep": false,
+   "gold": "Gaele Zaepavliom",
+   "answer": "Gaele Zaepavliom",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0108",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Nestatrin",
+   "answer": "Dr Nestatrin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0109",
+   "hops": 3,
+   "dep": true,
+   "gold": "Borastes Diagnostics",
+   "answer": "Borastes Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0110",
+   "hops": 3,
+   "dep": true,
+   "gold": "Stopar Zuzios",
+   "answer": "Stopar Zuzios",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0111",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Suadraen",
+   "answer": "Dr Suadraen",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0112",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Stuarel",
+   "answer": "Dr Stuarel",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0113",
+   "hops": 3,
+   "dep": false,
+   "gold": "Febios Diagnostics",
+   "answer": "Febios Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0114",
+   "hops": 3,
+   "dep": true,
+   "gold": "Zuaveth Kibioze",
+   "answer": "Zuaveth Kibioze",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0115",
+   "hops": 3,
+   "dep": false,
+   "gold": "Tuasiobreth Diagnostics",
+   "answer": "Tuasiobreth Diagnostics",
+   "label": "correct",
+   "path": "fallback",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0116",
+   "hops": 3,
+   "dep": true,
+   "gold": "Tuasiobreth Diagnostics",
+   "answer": "Tuasiobreth Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0117",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Suadraen",
+   "answer": "Dr Suadraen",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0118",
+   "hops": 3,
+   "dep": false,
+   "gold": "Tristuam Feka",
+   "answer": "Tristuam Feka",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0119",
+   "hops": 3,
+   "dep": true,
+   "gold": "Zibis Diagnostics",
+   "answer": "Zibis Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0120",
+   "hops": 3,
+   "dep": true,
+   "gold": "Tuasiobreth Diagnostics",
+   "answer": "Tuasiobreth Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0121",
+   "hops": 3,
+   "dep": false,
+   "gold": "Vaeraeth Vlidaen",
+   "answer": "Vaeraeth Vlidaen",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0122",
+   "hops": 3,
+   "dep": false,
+   "gold": "Tristuam Feka",
+   "answer": "Tristuam Feka",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0123",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Nestatrin",
+   "answer": "Dr Nestatrin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0124",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Zikul",
+   "answer": "Dr Zikul",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0125",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Pukluth",
+   "answer": "Dr Pukluth",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0126",
+   "hops": 3,
+   "dep": false,
+   "gold": "Tristuam Feka",
+   "answer": "Tristuam Feka",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0127",
+   "hops": 3,
+   "dep": false,
+   "gold": "Vaeraeth Vlidaen",
+   "answer": "Vaeraeth Vlidaen",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0128",
+   "hops": 3,
+   "dep": false,
+   "gold": "Borastes Diagnostics",
+   "answer": "Borastes Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0129",
+   "hops": 3,
+   "dep": false,
+   "gold": "Tristuam Feka",
+   "answer": "Tristuam Feka",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0130",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Vibem",
+   "answer": "Dr Vibem",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0131",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Nestatrin",
+   "answer": "Dr Nestatrin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0132",
+   "hops": 3,
+   "dep": true,
+   "gold": "Zuaveth Kibioze",
+   "answer": "Zuaveth Kibioze",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0133",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Stuarel",
+   "answer": "Dr Stuarel",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0134",
+   "hops": 3,
+   "dep": false,
+   "gold": "Vaeraeth Vlidaen",
+   "answer": "Vaeraeth Vlidaen",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0135",
+   "hops": 3,
+   "dep": true,
+   "gold": "Lionel Sobruatual",
+   "answer": "Lionel Sobruatual",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0136",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Suadraen",
+   "answer": "Dr Suadraen",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0137",
+   "hops": 3,
+   "dep": true,
+   "gold": "Febios Diagnostics",
+   "answer": "Febios Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0138",
+   "hops": 3,
+   "dep": false,
+   "gold": "Tristuam Feka",
+   "answer": "Tristuam Feka",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0139",
+   "hops": 3,
+   "dep": true,
+   "gold": "Tuasiobreth Diagnostics",
+   "answer": "Tuasiobreth Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0140",
+   "hops": 3,
+   "dep": true,
+   "gold": "Lionel Sobruatual",
+   "answer": "Lionel Sobruatual",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0141",
+   "hops": 3,
+   "dep": true,
+   "gold": "Febios Diagnostics",
+   "answer": "Febios Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0142",
+   "hops": 3,
+   "dep": true,
+   "gold": "Zuaveth Kibioze",
+   "answer": "Zuaveth Kibioze",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0143",
+   "hops": 3,
+   "dep": true,
+   "gold": "Tuasiobreth Diagnostics",
+   "answer": "Tuasiobreth Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0144",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Pukluth",
+   "answer": "Dr Pukluth",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0145",
+   "hops": 3,
+   "dep": true,
+   "gold": "Borastes Diagnostics",
+   "answer": "Borastes Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0146",
+   "hops": 3,
+   "dep": true,
+   "gold": "Tristuam Feka",
+   "answer": "Tristuam Feka",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0147",
+   "hops": 3,
+   "dep": true,
+   "gold": "Tuasiobreth Diagnostics",
+   "answer": "Tuasiobreth Diagnostics",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0148",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Pukluth",
+   "answer": "Dr Pukluth",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0149",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Pukluth",
+   "answer": "Dr Pukluth",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  }
+ ],
+ "stream_rows": [
+  {
+   "t": 267,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 269,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 271,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 272,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 274,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 275,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 276,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 277,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 279,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 280,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 281,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 283,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 284,
+   "label": "correct",
+   "path": "fallback"
+  },
+  {
+   "t": 285,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 289,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 290,
+   "label": "other",
+   "path": "route"
+  },
+  {
+   "t": 293,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 295,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 296,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 297,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 301,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 303,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 308,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 311,
+   "label": "correct",
+   "path": "fallback"
+  },
+  {
+   "t": 315,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 317,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 318,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 320,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 321,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 322,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 324,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 325,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 327,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 330,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 332,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 333,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 334,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 335,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 336,
+   "label": "other",
+   "path": "fallback"
+  },
+  {
+   "t": 341,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 343,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 344,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 347,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 349,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 351,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 352,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 354,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 357,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 360,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 362,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 364,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 367,
+   "label": "other",
+   "path": "route"
+  },
+  {
+   "t": 368,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 370,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 371,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 374,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 375,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 376,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 378,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 381,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 383,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 386,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 389,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 394,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 395,
+   "label": "other",
+   "path": "route"
+  },
+  {
+   "t": 396,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 398,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 399,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 404,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 408,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 409,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 410,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 416,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 417,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 418,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 419,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 420,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 423,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 424,
+   "label": "correct",
+   "path": "fallback"
+  },
+  {
+   "t": 425,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 426,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 429,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 430,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 431,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 432,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 433,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 434,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 436,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 437,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 438,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 439,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 440,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 443,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 448,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 449,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 450,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 452,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 456,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 457,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 461,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 463,
+   "label": "other",
+   "path": "fallback"
+  },
+  {
+   "t": 466,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 467,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 471,
+   "label": "other",
+   "path": "route"
+  },
+  {
+   "t": 475,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 477,
+   "label": "correct",
+   "path": "fallback"
+  },
+  {
+   "t": 479,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 480,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 482,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 484,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 486,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 490,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 494,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 495,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 496,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 500,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 501,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 502,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 509,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 515,
+   "label": "correct",
+   "path": "route"
+  }
+ ],
+ "store_audit": {
+  "facts": 341,
+  "correct": 337,
+  "outdated": 0,
+  "corrupted": 0,
+  "lost": 4,
+  "spurious": 2,
+  "by_field": {
+   "medicine": {
+    "facts": 130,
+    "correct": 128,
+    "outdated": 0,
+    "corrupted": 0,
+    "lost": 2
+   },
+   "ward": {
+    "facts": 140,
+    "correct": 139,
+    "outdated": 0,
+    "corrupted": 0,
+    "lost": 1
+   },
+   "monitoring": {
+    "facts": 20,
+    "correct": 20,
+    "outdated": 0,
+    "corrupted": 0,
+    "lost": 0
+   },
+   "lab": {
+    "facts": 20,
+    "correct": 19,
+    "outdated": 0,
+    "corrupted": 0,
+    "lost": 1
+   },
+   "site": {
+    "facts": 15,
+    "correct": 15,
+    "outdated": 0,
+    "corrupted": 0,
+    "lost": 0
+   },
+   "lead": {
+    "facts": 8,
+    "correct": 8,
+    "outdated": 0,
+    "corrupted": 0,
+    "lost": 0
+   },
+   "pharmacist": {
+    "facts": 8,
+    "correct": 8,
+    "outdated": 0,
+    "corrupted": 0,
+    "lost": 0
+   }
+  },
+  "changed_facts": {
+   "facts": 47,
+   "correct": 47,
+   "outdated": 0,
+   "corrupted": 0,
+   "lost": 0
+  },
+  "rejected_by_gate": 1,
+  "entries_with_no_field": 0,
+  "question_subjects": 60
+ },
+ "ledger": {
+  "paths": {
+   "route": 261,
+   "shadowed": 2,
+   "fallback": 9,
+   "unknown": 0
+  },
+  "rejected": [
+   {
+    "ep": 181,
+    "t": 181,
+    "proposal": {
+     "subject": "Laruau Stiokaeluam",
+     "field": "medicine",
+     "value": "spironolactone"
+    },
+    "why": "the subject and the value must be copied exactly from the entry"
+   }
+  ],
+  "no_field": [],
+  "repaired": 2,
+  "unfiled": [
+   181
+  ]
+ },
+ "final_paths": {
+  "route": 147,
+  "fallback": 3,
+  "unknown": 0
+ },
+ "accuracy_by_path": {
+  "route": 1.0,
+  "fallback": 0.6667,
+  "unknown": 0.0
+ }
+}

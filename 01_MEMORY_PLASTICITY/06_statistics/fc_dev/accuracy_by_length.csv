@@ -1,0 +1,14 @@
+backbone,temperature,seed,hop,label,budget,length,mean,sum,count
+qwen2.5:7b,0.0,0,sh,CONS,250,6k,0.67,67,100
+qwen2.5:7b,0.0,0,sh,CONS,1000,6k,0.69,69,100
+qwen2.5:7b,0.0,0,sh,EPI,250,6k,0.42,42,100
+qwen2.5:7b,0.0,0,sh,EPI,500,6k,0.42,42,100
+qwen2.5:7b,0.0,0,sh,EPI,1000,6k,0.38,38,100
+qwen2.5:7b,0.0,0,sh,EPI,2000,6k,0.36,36,100
+qwen2.5:7b,0.0,0,sh,EPI-R,250,6k,0.54,54,100
+qwen2.5:7b,0.0,0,sh,EPI-R,1000,6k,0.5,50,100
+qwen2.5:7b,0.0,0,sh,GATE,250,6k,0.756,378,500
+qwen2.5:7b,0.0,0,sh,GATE,1000,6k,0.73,365,500
+qwen2.5:7b,0.0,0,sh,GATE-llmV,1000,6k,0.82,82,100
+qwen2.5:7b,0.0,0,sh,HYB,250,6k,0.64,64,100
+qwen2.5:7b,0.0,0,sh,HYB,1000,6k,0.63,63,100

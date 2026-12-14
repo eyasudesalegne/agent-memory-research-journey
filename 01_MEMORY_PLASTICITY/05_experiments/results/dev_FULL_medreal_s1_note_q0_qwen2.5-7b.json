@@ -1,0 +1,821 @@
+{
+ "header": {
+  "started_utc": "2026-11-26T11:40:20Z",
+  "git_commit": "2c91e7c4616d54c0467860c012bdab648c4e0551",
+  "config_hash": "11867c7878d8",
+  "python": "3.12.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "config": {
+   "script": "run_stream.py",
+   "arm": "FULL",
+   "seed": 1,
+   "model": "qwen2.5:7b",
+   "style": "note",
+   "qvar": 0,
+   "dep_share": 0.5,
+   "sleep_budget": 1000000000.0,
+   "write_cap": Infinity,
+   "limit_final": 12,
+   "policy_seed": 0,
+   "config": {
+    "name": "FULL",
+    "notes": true,
+    "write": "tag",
+    "sleep": "ng",
+    "recall": "gated",
+    "rounds": 4,
+    "resolve": true,
+    "links": true,
+    "tags": "structural",
+    "k_ep": 8,
+    "k_note": 3,
+    "sim_tau": 0.55,
+    "rare_df": 6,
+    "max_suspects": 2,
+    "early_window": 48,
+    "resolve_rounds": 4,
+    "max_checks_at_recall": 4,
+    "write_cap": Infinity,
+    "seed": 0
+   },
+   "data": "development stream"
+  }
+ },
+ "seconds": 180.1,
+ "arm": "FULL",
+ "n_final": 12,
+ "accuracy": 1.0,
+ "accuracy_dep": 1.0,
+ "accuracy_nodep": 1.0,
+ "accuracy_by_hops": {
+  "1": 1.0,
+  "2": null,
+  "3": null
+ },
+ "stale_errors": 0,
+ "stream_accuracy": 0.275,
+ "tokens": {
+  "write": 0,
+  "sleep": 106696,
+  "stream_q": 87166,
+  "final_q": 8082
+ },
+ "calls": {
+  "write": 0,
+  "sleep": 629,
+  "stream_q": 143,
+  "final_q": 12
+ },
+ "total_tokens": 201944,
+ "tokens_before_final": 193862,
+ "store": {
+  "episodes": 400,
+  "notes": 70,
+  "stale_notes": 0,
+  "superseded": 28,
+  "suspect_pairs": 653,
+  "checks": 651
+ },
+ "bookkeeping": {
+  "true_replacements": 59,
+  "suspect_recall": 0.8814,
+  "suspect_precision": 0.0796,
+  "marked": 28,
+  "marked_wrong": 15,
+  "notes_truly_stale": 9,
+  "notes_truly_stale_still_ok": 9,
+  "regen": 1,
+  "regen_changed": 1,
+  "regen_rejected": 0,
+  "final_paths": {
+   "plain": 12,
+   "confirm": 0,
+   "edit": 0,
+   "fork": 0
+  }
+ },
+ "rows": [
+  {
+   "qid": "q0000",
+   "hops": 1,
+   "dep": false,
+   "gold": "gentamicin",
+   "answer": "gentamicin",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0001",
+   "hops": 1,
+   "dep": true,
+   "gold": "Kumuavaes Unit",
+   "answer": "Kumuavaes Unit",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0002",
+   "hops": 1,
+   "dep": true,
+   "gold": "valproic acid",
+   "answer": "valproic acid",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0003",
+   "hops": 1,
+   "dep": false,
+   "gold": "furosemide",
+   "answer": "furosemide",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0004",
+   "hops": 1,
+   "dep": false,
+   "gold": "valproic acid",
+   "answer": "valproic acid",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0005",
+   "hops": 1,
+   "dep": false,
+   "gold": "Tusakler Unit",
+   "answer": "Tusakler Unit",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0006",
+   "hops": 1,
+   "dep": false,
+   "gold": "Tiostom Ward",
+   "answer": "Tiostom Ward",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0007",
+   "hops": 1,
+   "dep": false,
+   "gold": "Lotioklaen Unit",
+   "answer": "Lotioklaen Unit",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0008",
+   "hops": 1,
+   "dep": false,
+   "gold": "Vlepigi Ward",
+   "answer": "Vlepigi Ward",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0009",
+   "hops": 1,
+   "dep": false,
+   "gold": "levothyroxine",
+   "answer": "levothyroxine",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0010",
+   "hops": 1,
+   "dep": false,
+   "gold": "Klufux Ward",
+   "answer": "Klufux Ward",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0011",
+   "hops": 1,
+   "dep": false,
+   "gold": "vancomycin",
+   "answer": "vancomycin",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  }
+ ],
+ "stream_rows": [
+  {
+   "t": 267,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 269,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 271,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 272,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 274,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 275,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 276,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 277,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 279,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 280,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 281,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 283,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 284,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 285,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 289,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 290,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 293,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 295,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 296,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 297,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 301,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 303,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 308,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 311,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 315,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 317,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 318,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 320,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 321,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 322,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 324,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 325,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 327,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 330,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 332,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 333,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 334,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 335,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 336,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 341,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 343,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 344,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 347,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 349,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 351,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 352,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 354,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 357,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 360,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 362,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 364,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 367,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 368,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 370,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 371,
+   "label": "other",
+   "path": "edit"
+  },
+  {
+   "t": 374,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 375,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 376,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 378,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 381,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 383,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 386,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 389,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 394,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 395,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 396,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 398,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 399,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 404,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 408,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 409,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 410,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 416,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 417,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 418,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 419,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 420,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 423,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 424,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 425,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 426,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 429,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 430,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 431,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 432,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 433,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 434,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 436,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 437,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 438,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 439,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 440,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 443,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 448,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 449,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 450,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 452,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 456,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 457,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 461,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 463,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 466,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 467,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 471,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 475,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 477,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 479,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 480,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 482,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 484,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 486,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 490,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 494,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 495,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 496,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 500,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 501,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 502,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 509,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 515,
+   "label": "correct",
+   "path": "plain"
+  }
+ ]
+}

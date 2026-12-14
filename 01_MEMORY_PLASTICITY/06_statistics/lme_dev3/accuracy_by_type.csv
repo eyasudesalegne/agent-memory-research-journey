@@ -1,0 +1,7 @@
+judge,variant,question_type,mean,sum,count
+llama3.1:8b,GATE,knowledge-update,1.0,5,5
+llama3.1:8b,GATE,multi-session,0.75,3,4
+llama3.1:8b,GATE,single-session-assistant,1.0,2,2
+llama3.1:8b,GATE,single-session-preference,1.0,2,2
+llama3.1:8b,GATE,single-session-user,1.0,3,3
+llama3.1:8b,GATE,temporal-reasoning,0.25,1,4

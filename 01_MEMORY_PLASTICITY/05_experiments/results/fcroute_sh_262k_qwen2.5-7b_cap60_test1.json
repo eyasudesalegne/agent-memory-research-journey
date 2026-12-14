@@ -1,0 +1,2471 @@
+{
+ "header": {
+  "started_utc": "2026-12-01T13:51:57Z",
+  "git_commit": "77ac4502d01841fd6cd31f347a0de882bc54add4-dirty",
+  "config_hash": "c25a1eb423cf",
+  "python": "3.12.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "config": {
+   "script": "run_fc_route.py",
+   "rows": "mh_6k,mh_32k,mh_64k,mh_262k,sh_6k,sh_32k,sh_64k,sh_262k",
+   "model": "qwen2.5:7b",
+   "cap": 60,
+   "num_ctx": 8192,
+   "workers": 4,
+   "limit": 0,
+   "newest_by_code": true,
+   "label": "test1",
+   "row": "sh_262k",
+   "data": "MemoryAgentBench Conflict_Resolution"
+  }
+ },
+ "row": "sh_262k",
+ "n": 100,
+ "facts": 18332,
+ "accuracy": 0.79,
+ "accuracy_route": 0.8767,
+ "paths": {
+  "route": 73,
+  "fallback": 27
+ },
+ "total_tokens": 72242,
+ "calls": 244,
+ "tokens_per_question": 722,
+ "ingest_tokens": 0,
+ "seconds": 23.4,
+ "rows": [
+  {
+   "q": "Which university was Adam Putnam educated at?",
+   "gold": [
+    "Federal University of Rio de Janeiro"
+   ],
+   "answer": "University of Florida",
+   "path": "fallback",
+   "plan": {
+    "start": "Adam Putnam",
+    "steps": [
+     "education",
+     "university"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Adam Putnam",
+     "step": "education",
+     "facts": 6,
+     "value": "University of Florida"
+    },
+    {
+     "entity": "University of Florida",
+     "step": "university",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What type of music does Tito Nieves play?",
+   "gold": [
+    "salsa"
+   ],
+   "answer": "salsa",
+   "path": "route",
+   "plan": {
+    "start": "Tito Nieves",
+    "steps": [
+     "genre"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Tito Nieves",
+     "step": "genre",
+     "facts": 1,
+     "value": "salsa"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which country was Sigur Rós created in?",
+   "gold": [
+    "Israel"
+   ],
+   "answer": "Asia",
+   "path": "route",
+   "plan": {
+    "start": "Sigur Rós",
+    "steps": [
+     "origin",
+     "country"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Sigur Rós",
+     "step": "origin",
+     "facts": 3,
+     "value": "Israel"
+    },
+    {
+     "entity": "Israel",
+     "step": "country",
+     "facts": 53,
+     "value": "Asia"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who is the developer of AppleWorks?",
+   "gold": [
+    "Boeing"
+   ],
+   "answer": "Boeing",
+   "path": "route",
+   "plan": {
+    "start": "AppleWorks",
+    "steps": [
+     "developer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "AppleWorks",
+     "step": "developer",
+     "facts": 2,
+     "value": "Boeing"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What language does Jasper Fforde speak?",
+   "gold": [
+    "Kannada"
+   ],
+   "answer": "English",
+   "path": "fallback",
+   "plan": {
+    "start": "Jasper Fforde",
+    "steps": [
+     "国籍",
+     "官方语言"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Jasper Fforde",
+     "step": "国籍",
+     "facts": 3,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which religion is Benedict XIII affiliated with?",
+   "gold": [
+    "Methodism"
+   ],
+   "answer": "Methodism",
+   "path": "route",
+   "plan": {
+    "start": "Benedict XIII",
+    "steps": [
+     "religion"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Benedict XIII",
+     "step": "religion",
+     "facts": 2,
+     "value": "Methodism"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What language does Shane Meadows speak?",
+   "gold": [
+    "English"
+   ],
+   "answer": "English",
+   "path": "fallback",
+   "plan": {
+    "start": "Shane Meadows",
+    "steps": [
+     "nationality",
+     "language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Shane Meadows",
+     "step": "nationality",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What position does Lou Gehrig play?",
+   "gold": [
+    "placekicker"
+   ],
+   "answer": "placekicker",
+   "path": "route",
+   "plan": {
+    "start": "Lou Gehrig",
+    "steps": [
+     "position"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Lou Gehrig",
+     "step": "position",
+     "facts": 2,
+     "value": "placekicker"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who founded Shingon Buddhism?",
+   "gold": [
+    "Kūkai"
+   ],
+   "answer": "William Waynflete",
+   "path": "route",
+   "plan": {
+    "start": "Shingon Buddhism",
+    "steps": [
+     "founder"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Shingon Buddhism",
+     "step": "founder",
+     "facts": 3,
+     "value": "William Waynflete"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who is the developer of Extensible Markup Language?",
+   "gold": [
+    "Sega AM2"
+   ],
+   "answer": "Sega AM2",
+   "path": "route",
+   "plan": {
+    "start": "Extensible Markup Language",
+    "steps": [
+     "developer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Extensible Markup Language",
+     "step": "developer",
+     "facts": 2,
+     "value": "Sega AM2"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Cy Young?",
+   "gold": [
+    "Russia"
+   ],
+   "answer": "Russia",
+   "path": "route",
+   "plan": {
+    "start": "Cy Young",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Cy Young",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Russia"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Davina McCall?",
+   "gold": [
+    "Kingdom of the Netherlands"
+   ],
+   "answer": "Kingdom of the Netherlands",
+   "path": "route",
+   "plan": {
+    "start": "Davina McCall",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Davina McCall",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Kingdom of the Netherlands"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which country was Witches of East End created in?",
+   "gold": [
+    "United Kingdom"
+   ],
+   "answer": "United Kingdom",
+   "path": "fallback",
+   "plan": {
+    "start": "Witches of East End",
+    "steps": [
+     "creator",
+     "country"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Witches of East End",
+     "step": "creator",
+     "facts": 2,
+     "value": "United Kingdom"
+    },
+    {
+     "entity": "United Kingdom",
+     "step": "country",
+     "facts": 60,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the chief executive officer of Oculus VR, LLC?",
+   "gold": [
+    "Marc Benioff"
+   ],
+   "answer": "Marc Benioff",
+   "path": "route",
+   "plan": {
+    "start": "Oculus VR, LLC",
+    "steps": [
+     "chief executive officer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Oculus VR, LLC",
+     "step": "chief executive officer",
+     "facts": 3,
+     "value": "Marc Benioff"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who was Bart Simpson created by?",
+   "gold": [
+    "Ray Bradbury"
+   ],
+   "answer": "Ray Bradbury",
+   "path": "route",
+   "plan": {
+    "start": "Bart Simpson",
+    "steps": [
+     "created by"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Bart Simpson",
+     "step": "created by",
+     "facts": 2,
+     "value": "Ray Bradbury"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which religion is Albert of Saxony affiliated with?",
+   "gold": [
+    "The Church of Jesus Christ of Latter-day Saints"
+   ],
+   "answer": "The Church of Jesus Christ of Latter-day Saints",
+   "path": "route",
+   "plan": {
+    "start": "Albert of Saxony",
+    "steps": [
+     "religion"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Albert of Saxony",
+     "step": "religion",
+     "facts": 2,
+     "value": "The Church of Jesus Christ of Latter-day Saints"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who was The IT Crowd created by?",
+   "gold": [
+    "Graham Linehan"
+   ],
+   "answer": "Graham Linehan",
+   "path": "route",
+   "plan": {
+    "start": "The IT Crowd",
+    "steps": [
+     "creator"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "The IT Crowd",
+     "step": "creator",
+     "facts": 1,
+     "value": "Graham Linehan"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What language does Queen Victoria I speak?",
+   "gold": [
+    "Dutch"
+   ],
+   "answer": "English",
+   "path": "route",
+   "plan": {
+    "start": "Queen Victoria I",
+    "steps": [
+     "native language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Queen Victoria I",
+     "step": "native language",
+     "facts": 15,
+     "value": "English"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which company is Windows Vista produced by?",
+   "gold": [
+    "Raytheon"
+   ],
+   "answer": "Microsoft",
+   "path": "fallback",
+   "plan": {
+    "start": "Windows Vista",
+    "steps": [
+     "developer",
+     "headquarters country"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Windows Vista",
+     "step": "developer",
+     "facts": 3,
+     "value": "Microsoft"
+    },
+    {
+     "entity": "Microsoft",
+     "step": "headquarters country",
+     "facts": 60,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which sport is Indiana Mr. Basketball associated with?",
+   "gold": [
+    "association football"
+   ],
+   "answer": "basketball",
+   "path": "route",
+   "plan": {
+    "start": "Indiana Mr. Basketball",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Indiana Mr. Basketball",
+     "step": "sport",
+     "facts": 2,
+     "value": "basketball"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the country of citizenship of Laura Bush?",
+   "gold": [
+    "United States of America"
+   ],
+   "answer": "United States of America",
+   "path": "route",
+   "plan": {
+    "start": "Laura Bush",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Laura Bush",
+     "step": "country of citizenship",
+     "facts": 5,
+     "value": "United States of America"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the employer of Helen Vendler?",
+   "gold": [
+    "Yale University"
+   ],
+   "answer": "Yale University",
+   "path": "route",
+   "plan": {
+    "start": "Helen Vendler",
+    "steps": [
+     "employer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Helen Vendler",
+     "step": "employer",
+     "facts": 2,
+     "value": "Yale University"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of C. S. Forester?",
+   "gold": [
+    "United Kingdom"
+   ],
+   "answer": "United Kingdom",
+   "path": "route",
+   "plan": {
+    "start": "C. S. Forester",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "C. S. Forester",
+     "step": "country of citizenship",
+     "facts": 4,
+     "value": "United Kingdom"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Tom Simpson?",
+   "gold": [
+    "United States of America"
+   ],
+   "answer": "United States of America",
+   "path": "route",
+   "plan": {
+    "start": "Tom Simpson",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Tom Simpson",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "United States of America"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is Diego Simeone associated with?",
+   "gold": [
+    "auto racing"
+   ],
+   "answer": "auto racing",
+   "path": "route",
+   "plan": {
+    "start": "Diego Simeone",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Diego Simeone",
+     "step": "sport",
+     "facts": 5,
+     "value": "auto racing"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which country was go-go created in?",
+   "gold": [
+    "United States of America"
+   ],
+   "answer": "United States of America",
+   "path": "fallback",
+   "plan": {
+    "start": "go-go",
+    "steps": [
+     "origin",
+     "country"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "go-go",
+     "step": "origin",
+     "facts": 2,
+     "value": "United States of America"
+    },
+    {
+     "entity": "United States of America",
+     "step": "country",
+     "facts": 60,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Arthur Miller?",
+   "gold": [
+    "United States of America"
+   ],
+   "answer": "United States of America",
+   "path": "route",
+   "plan": {
+    "start": "Arthur Miller",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Arthur Miller",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "United States of America"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the Prime Minister of Albania?",
+   "gold": [
+    "Edi Rama"
+   ],
+   "answer": "Edi Rama",
+   "path": "fallback",
+   "plan": {
+    "start": "Albania",
+    "steps": [
+     "capital",
+     "country",
+     "Prime Minister"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Albania",
+     "step": "capital",
+     "facts": 13,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Liz Lochhead?",
+   "gold": [
+    "Singapore"
+   ],
+   "answer": "Singapore",
+   "path": "route",
+   "plan": {
+    "start": "Liz Lochhead",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Liz Lochhead",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Singapore"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is Texas Collegiate League associated with?",
+   "gold": [
+    "baseball"
+   ],
+   "answer": "baseball",
+   "path": "route",
+   "plan": {
+    "start": "Texas Collegiate League",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Texas Collegiate League",
+     "step": "sport",
+     "facts": 1,
+     "value": "baseball"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who performed Vogue?",
+   "gold": [
+    "Madonna"
+   ],
+   "answer": "Madonna",
+   "path": "fallback",
+   "plan": {
+    "start": "Vogue",
+    "steps": [
+     "lyrics",
+     "performed"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Vogue",
+     "step": "lyrics",
+     "facts": 4,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is Wilma Flintstone's child?",
+   "gold": [
+    "Eric Garcetti"
+   ],
+   "answer": "Eric Garcetti",
+   "path": "route",
+   "plan": {
+    "start": "Wilma Flintstone",
+    "steps": [
+     "child"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Wilma Flintstone",
+     "step": "child",
+     "facts": 4,
+     "value": "Eric Garcetti"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city did Abraham Ortelius work in?",
+   "gold": [
+    "Berlin"
+   ],
+   "answer": "Antwerp",
+   "path": "fallback",
+   "plan": {
+    "start": "Abraham Ortelius",
+    "steps": [
+     "place of birth",
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Abraham Ortelius",
+     "step": "place of birth",
+     "facts": 3,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who founded Armani?",
+   "gold": [
+    "Pál Teleki"
+   ],
+   "answer": "Giorgio Armani",
+   "path": "route",
+   "plan": {
+    "start": "Armani",
+    "steps": [
+     "founder"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Armani",
+     "step": "founder",
+     "facts": 8,
+     "value": "Giorgio Armani"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What position does Mathieu Flamini play?",
+   "gold": [
+    "midfielder"
+   ],
+   "answer": "midfielder",
+   "path": "route",
+   "plan": {
+    "start": "Mathieu Flamini",
+    "steps": [
+     "position"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Mathieu Flamini",
+     "step": "position",
+     "facts": 1,
+     "value": "midfielder"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the original broadcaster of The Wonder Years?",
+   "gold": [
+    "British Broadcasting Corporation"
+   ],
+   "answer": "British Broadcasting Corporation",
+   "path": "fallback",
+   "plan": {
+    "start": "The Wonder Years",
+    "steps": [
+     "original network",
+     "headquarters location",
+     "parent company"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "The Wonder Years",
+     "step": "original network",
+     "facts": 2,
+     "value": "British Broadcasting Corporation"
+    },
+    {
+     "entity": "British Broadcasting Corporation",
+     "step": "headquarters location",
+     "facts": 60,
+     "value": "Red Bank"
+    },
+    {
+     "entity": "Red Bank",
+     "step": "parent company",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which company is M1895 Colt-Browning machine gun produced by?",
+   "gold": [
+    "Ford Motor Company"
+   ],
+   "answer": "Ford Motor Company",
+   "path": "route",
+   "plan": {
+    "start": "M1895 Colt-Browning machine gun",
+    "steps": [
+     "manufacturer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "M1895 Colt-Browning machine gun",
+     "step": "manufacturer",
+     "facts": 2,
+     "value": "Ford Motor Company"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which religion is Pius IX affiliated with?",
+   "gold": [
+    "Catholic Church"
+   ],
+   "answer": "Catholic Church",
+   "path": "route",
+   "plan": {
+    "start": "Pius IX",
+    "steps": [
+     "religion"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Pius IX",
+     "step": "religion",
+     "facts": 1,
+     "value": "Catholic Church"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the original broadcaster of Morning Joe?",
+   "gold": [
+    "MSNBC"
+   ],
+   "answer": "MSNBC",
+   "path": "route",
+   "plan": {
+    "start": "Morning Joe",
+    "steps": [
+     "original broadcaster"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Morning Joe",
+     "step": "original broadcaster",
+     "facts": 1,
+     "value": "MSNBC"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is Herodias's child?",
+   "gold": [
+    "Francis Russell, 4th Earl of Bedford"
+   ],
+   "answer": "Francis Russell, 4th Earl of Bedford",
+   "path": "route",
+   "plan": {
+    "start": "Herodias",
+    "steps": [
+     "child"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Herodias",
+     "step": "child",
+     "facts": 2,
+     "value": "Francis Russell, 4th Earl of Bedford"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who was The Dark Knight created by?",
+   "gold": [
+    "Stephen Hillenburg"
+   ],
+   "answer": "William Shakespeare",
+   "path": "fallback",
+   "plan": {
+    "start": "The Dark Knight",
+    "steps": [
+     "creator",
+     "created by"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "The Dark Knight",
+     "step": "creator",
+     "facts": 4,
+     "value": "William Shakespeare"
+    },
+    {
+     "entity": "William Shakespeare",
+     "step": "created by",
+     "facts": 60,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which country was Jeune Afrique created in?",
+   "gold": [
+    "Israel"
+   ],
+   "answer": "Israel",
+   "path": "route",
+   "plan": {
+    "start": "Jeune Afrique",
+    "steps": [
+     "country of origin"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Jeune Afrique",
+     "step": "country of origin",
+     "facts": 2,
+     "value": "Israel"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Anna Ancher?",
+   "gold": [
+    "Ecuador"
+   ],
+   "answer": "Ecuador",
+   "path": "route",
+   "plan": {
+    "start": "Anna Ancher",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Anna Ancher",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Ecuador"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What type of music does Andy Griffith play?",
+   "gold": [
+    "post-punk"
+   ],
+   "answer": "post-punk",
+   "path": "fallback",
+   "plan": {
+    "start": "Andy Griffith",
+    "steps": [
+     "occupation",
+     "music genre"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Andy Griffith",
+     "step": "occupation",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city did Jerry Lee Lewis work in?",
+   "gold": [
+    "Helsinki"
+   ],
+   "answer": "Memphis",
+   "path": "fallback",
+   "plan": {
+    "start": "Jerry Lee Lewis",
+    "steps": [
+     "birth place",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Jerry Lee Lewis",
+     "step": "birth place",
+     "facts": 3,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What language does William Shakespeare speak?",
+   "gold": [
+    "French"
+   ],
+   "answer": "French",
+   "path": "route",
+   "plan": {
+    "start": "William Shakespeare",
+    "steps": [
+     "language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "William Shakespeare",
+     "step": "language",
+     "facts": 60,
+     "value": "French"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which religion is Joseph Lyons affiliated with?",
+   "gold": [
+    "The Church of Jesus Christ of Latter-day Saints"
+   ],
+   "answer": "The Church of Jesus Christ of Latter-day Saints",
+   "path": "route",
+   "plan": {
+    "start": "Joseph Lyons",
+    "steps": [
+     "religion"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Joseph Lyons",
+     "step": "religion",
+     "facts": 2,
+     "value": "The Church of Jesus Christ of Latter-day Saints"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is 2014 CollegeInsider.com Postseason Tournament associated with?",
+   "gold": [
+    "basketball"
+   ],
+   "answer": "basketball",
+   "path": "route",
+   "plan": {
+    "start": "2014 CollegeInsider.com Postseason Tournament",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "2014 CollegeInsider.com Postseason Tournament",
+     "step": "sport",
+     "facts": 1,
+     "value": "basketball"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Harry Judd?",
+   "gold": [
+    "France"
+   ],
+   "answer": "France",
+   "path": "route",
+   "plan": {
+    "start": "Harry Judd",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Harry Judd",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "France"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city did H. P. Lovecraft work in?",
+   "gold": [
+    "Providence"
+   ],
+   "answer": "Providence",
+   "path": "fallback",
+   "plan": {
+    "start": "H. P. Lovecraft",
+    "steps": [
+     "place of birth",
+     "current city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "H. P. Lovecraft",
+     "step": "place of birth",
+     "facts": 32,
+     "value": "Rising Sun"
+    },
+    {
+     "entity": "Rising Sun",
+     "step": "current city",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is Grêmio Barueri Futebol associated with?",
+   "gold": [
+    "association football"
+   ],
+   "answer": "association football",
+   "path": "route",
+   "plan": {
+    "start": "Grêmio Barueri Futebol",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Grêmio Barueri Futebol",
+     "step": "sport",
+     "facts": 1,
+     "value": "association football"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which religion is Pius VI affiliated with?",
+   "gold": [
+    "Jainism"
+   ],
+   "answer": "Jainism",
+   "path": "route",
+   "plan": {
+    "start": "Pius VI",
+    "steps": [
+     "religion"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Pius VI",
+     "step": "religion",
+     "facts": 2,
+     "value": "Jainism"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which university was Frank Norris educated at?",
+   "gold": [
+    "University of Mississippi"
+   ],
+   "answer": "University of California, Berkeley",
+   "path": "fallback",
+   "plan": {
+    "start": "Frank Norris",
+    "steps": [
+     "education",
+     "name"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Frank Norris",
+     "step": "education",
+     "facts": 3,
+     "value": "University of Mississippi"
+    },
+    {
+     "entity": "University of Mississippi",
+     "step": "name",
+     "facts": 3,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What language does Theodor Herzl speak?",
+   "gold": [
+    "French"
+   ],
+   "answer": "French",
+   "path": "fallback",
+   "plan": {
+    "start": "Theodor Herzl",
+    "steps": [
+     "birth place",
+     "language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Theodor Herzl",
+     "step": "birth place",
+     "facts": 4,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the official language of Spain?",
+   "gold": [
+    "Walloon"
+   ],
+   "answer": "Spanish",
+   "path": "route",
+   "plan": {
+    "start": "Spain",
+    "steps": [
+     "official language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Spain",
+     "step": "official language",
+     "facts": 60,
+     "value": "Spanish"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the country of citizenship of Glenn L. Martin?",
+   "gold": [
+    "Denmark"
+   ],
+   "answer": "Denmark",
+   "path": "route",
+   "plan": {
+    "start": "Glenn L. Martin",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Glenn L. Martin",
+     "step": "country of citizenship",
+     "facts": 9,
+     "value": "Denmark"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which continent is Kingdom of Italy located in?",
+   "gold": [
+    "Asia"
+   ],
+   "answer": "Asia",
+   "path": "fallback",
+   "plan": {
+    "start": "Kingdom of Italy",
+    "steps": [
+     "location",
+     "continent"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Kingdom of Italy",
+     "step": "location",
+     "facts": 15,
+     "value": "Asia"
+    },
+    {
+     "entity": "Asia",
+     "step": "continent",
+     "facts": 60,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is squeeze play associated with?",
+   "gold": [
+    "basketball"
+   ],
+   "answer": "basketball",
+   "path": "fallback",
+   "plan": {
+    "start": "squeeze play",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "squeeze play",
+     "step": "sport",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is Worksop Town F.C. associated with?",
+   "gold": [
+    "association football"
+   ],
+   "answer": "association football",
+   "path": "route",
+   "plan": {
+    "start": "Worksop Town F.C.",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Worksop Town F.C.",
+     "step": "sport",
+     "facts": 1,
+     "value": "association football"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the original language of Gunsmoke?",
+   "gold": [
+    "Hindi"
+   ],
+   "answer": "Hindi",
+   "path": "route",
+   "plan": {
+    "start": "Gunsmoke",
+    "steps": [
+     "original language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Gunsmoke",
+     "step": "original language",
+     "facts": 5,
+     "value": "Hindi"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is Helen Fielding famous for?",
+   "gold": [
+    "Bridget Jones's Diary"
+   ],
+   "answer": "Bridget Jones's Diary",
+   "path": "fallback",
+   "plan": {
+    "start": "Helen Fielding",
+    "steps": [
+     "work",
+     "subject"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Helen Fielding",
+     "step": "work",
+     "facts": 1,
+     "value": "Bridget Jones's Diary"
+    },
+    {
+     "entity": "Bridget Jones's Diary",
+     "step": "subject",
+     "facts": 4,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the employer of Milan Stojadinović?",
+   "gold": [
+    "WWE"
+   ],
+   "answer": "WWE",
+   "path": "route",
+   "plan": {
+    "start": "Milan Stojadinović",
+    "steps": [
+     "employer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Milan Stojadinović",
+     "step": "employer",
+     "facts": 3,
+     "value": "WWE"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which continent is Cuba located in?",
+   "gold": [
+    "North America"
+   ],
+   "answer": "North America",
+   "path": "route",
+   "plan": {
+    "start": "Cuba",
+    "steps": [
+     "continent"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Cuba",
+     "step": "continent",
+     "facts": 8,
+     "value": "North America"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which language was 9/11 Commission Report written in?",
+   "gold": [
+    "Spanish"
+   ],
+   "answer": "Spanish",
+   "path": "route",
+   "plan": {
+    "start": "9/11 Commission Report",
+    "steps": [
+     "language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "9/11 Commission Report",
+     "step": "language",
+     "facts": 3,
+     "value": "Spanish"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Gianni Morbidelli?",
+   "gold": [
+    "Denmark"
+   ],
+   "answer": "Denmark",
+   "path": "route",
+   "plan": {
+    "start": "Gianni Morbidelli",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Gianni Morbidelli",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Denmark"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the name of the current head of the Nova Scotia government?",
+   "gold": [
+    "Khalifa bin Zayed Al Nahyan"
+   ],
+   "answer": "Stephen McNeil",
+   "path": "route",
+   "plan": {
+    "start": "Nova Scotia",
+    "steps": [
+     "current head of government"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Nova Scotia",
+     "step": "current head of government",
+     "facts": 5,
+     "value": "Stephen McNeil"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which city did Lucan die in?",
+   "gold": [
+    "Lancaster"
+   ],
+   "answer": "Lancaster",
+   "path": "fallback",
+   "plan": {
+    "start": "Lucan",
+    "steps": [
+     "birth place",
+     "city of death"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Lucan",
+     "step": "birth place",
+     "facts": 3,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the developer of Windows XP?",
+   "gold": [
+    "Netscape Comunications Corporation"
+   ],
+   "answer": "Netscape Comunications Corporation",
+   "path": "route",
+   "plan": {
+    "start": "Windows XP",
+    "steps": [
+     "developer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Windows XP",
+     "step": "developer",
+     "facts": 2,
+     "value": "Netscape Comunications Corporation"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the employer of Aldrich Ames?",
+   "gold": [
+    "British Broadcasting Corporation"
+   ],
+   "answer": "British Broadcasting Corporation",
+   "path": "route",
+   "plan": {
+    "start": "Aldrich Ames",
+    "steps": [
+     "employer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Aldrich Ames",
+     "step": "employer",
+     "facts": 2,
+     "value": "British Broadcasting Corporation"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which country was The Unit created in?",
+   "gold": [
+    "Nepal"
+   ],
+   "answer": "Asia",
+   "path": "route",
+   "plan": {
+    "start": "The Unit",
+    "steps": [
+     "origin",
+     "country"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "The Unit",
+     "step": "origin",
+     "facts": 4,
+     "value": "Nepal"
+    },
+    {
+     "entity": "Nepal",
+     "step": "country",
+     "facts": 9,
+     "value": "Asia"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the country of citizenship of Jason Motte?",
+   "gold": [
+    "Ireland"
+   ],
+   "answer": "Ireland",
+   "path": "route",
+   "plan": {
+    "start": "Jason Motte",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Jason Motte",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Ireland"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the official language of Nokia?",
+   "gold": [
+    "Finnish"
+   ],
+   "answer": "Finnish",
+   "path": "fallback",
+   "plan": {
+    "start": "Nokia",
+    "steps": [
+     "headquarters location",
+     "country of citizenship",
+     "official language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Nokia",
+     "step": "headquarters location",
+     "facts": 9,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the original broadcaster of Fantasy Island?",
+   "gold": [
+    "British Broadcasting Corporation"
+   ],
+   "answer": "British Broadcasting Corporation",
+   "path": "route",
+   "plan": {
+    "start": "Fantasy Island",
+    "steps": [
+     "original broadcaster"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Fantasy Island",
+     "step": "original broadcaster",
+     "facts": 2,
+     "value": "British Broadcasting Corporation"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What kind of work does N. Chandrababu Naidu do?",
+   "gold": [
+    "basketball player"
+   ],
+   "answer": "basketball player",
+   "path": "route",
+   "plan": {
+    "start": "N. Chandrababu Naidu",
+    "steps": [
+     "occupation"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "N. Chandrababu Naidu",
+     "step": "occupation",
+     "facts": 7,
+     "value": "basketball player"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of George R. R. Martin?",
+   "gold": [
+    "United Kingdom"
+   ],
+   "answer": "United Kingdom",
+   "path": "route",
+   "plan": {
+    "start": "George R. R. Martin",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "George R. R. Martin",
+     "step": "country of citizenship",
+     "facts": 14,
+     "value": "United Kingdom"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What position does Shay Given play?",
+   "gold": [
+    "quarterback"
+   ],
+   "answer": "quarterback",
+   "path": "route",
+   "plan": {
+    "start": "Shay Given",
+    "steps": [
+     "position"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Shay Given",
+     "step": "position",
+     "facts": 2,
+     "value": "quarterback"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Glenn Miller?",
+   "gold": [
+    "United Kingdom"
+   ],
+   "answer": "United Kingdom",
+   "path": "route",
+   "plan": {
+    "start": "Glenn Miller",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Glenn Miller",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "United Kingdom"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is Florentino Pérez associated with?",
+   "gold": [
+    "Muay Thai"
+   ],
+   "answer": "Muay Thai",
+   "path": "route",
+   "plan": {
+    "start": "Florentino Pérez",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Florentino Pérez",
+     "step": "sport",
+     "facts": 7,
+     "value": "Muay Thai"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city is the headquarter of University of Washington located in?",
+   "gold": [
+    "Nuapada"
+   ],
+   "answer": "Seattle",
+   "path": "fallback",
+   "plan": {
+    "start": "University of Washington",
+    "steps": [
+     "headquarters",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "University of Washington",
+     "step": "headquarters",
+     "facts": 4,
+     "value": "Nuapada"
+    },
+    {
+     "entity": "Nuapada",
+     "step": "city",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What position does Jerzy Dudek play?",
+   "gold": [
+    "defenceman"
+   ],
+   "answer": "defenceman",
+   "path": "route",
+   "plan": {
+    "start": "Jerzy Dudek",
+    "steps": [
+     "position"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Jerzy Dudek",
+     "step": "position",
+     "facts": 2,
+     "value": "defenceman"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city did Ibn Saud work in?",
+   "gold": [
+    "Riyadh Region"
+   ],
+   "answer": "London",
+   "path": "fallback",
+   "plan": {
+    "start": "Ibn Saud",
+    "steps": [
+     "work",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Ibn Saud",
+     "step": "work",
+     "facts": 5,
+     "value": "London"
+    },
+    {
+     "entity": "London",
+     "step": "city",
+     "facts": 60,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the country of citizenship of Lonnie Mack?",
+   "gold": [
+    "United States of America"
+   ],
+   "answer": "United States of America",
+   "path": "route",
+   "plan": {
+    "start": "Lonnie Mack",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Lonnie Mack",
+     "step": "country of citizenship",
+     "facts": 1,
+     "value": "United States of America"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What language does Néstor Kirchner speak?",
+   "gold": [
+    "Russian"
+   ],
+   "answer": "Russian",
+   "path": "route",
+   "plan": {
+    "start": "Néstor Kirchner",
+    "steps": [
+     "native language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Néstor Kirchner",
+     "step": "native language",
+     "facts": 6,
+     "value": "Russian"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is Larry Bird associated with?",
+   "gold": [
+    "association football"
+   ],
+   "answer": "association football",
+   "path": "route",
+   "plan": {
+    "start": "Larry Bird",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Larry Bird",
+     "step": "sport",
+     "facts": 2,
+     "value": "association football"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who performed Jessica Jones?",
+   "gold": [
+    "Krysten Ritter"
+   ],
+   "answer": "Krysten Ritter",
+   "path": "route",
+   "plan": {
+    "start": "Jessica Jones",
+    "steps": [
+     "performer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Jessica Jones",
+     "step": "performer",
+     "facts": 1,
+     "value": "Krysten Ritter"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city did Gordon Jackson die in?",
+   "gold": [
+    "Flensburg"
+   ],
+   "answer": "Flensburg",
+   "path": "route",
+   "plan": {
+    "start": "Gordon Jackson",
+    "steps": [
+     "place of death"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Gordon Jackson",
+     "step": "place of death",
+     "facts": 3,
+     "value": "Flensburg"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is Alexander Hamilton famous for?",
+   "gold": [
+    "De re militari"
+   ],
+   "answer": "Federalist Papers",
+   "path": "route",
+   "plan": {
+    "start": "Alexander Hamilton",
+    "steps": [
+     "contributions"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Alexander Hamilton",
+     "step": "contributions",
+     "facts": 7,
+     "value": "Federalist Papers"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which university was Pablo Neruda educated at?",
+   "gold": [
+    "The Wharton School"
+   ],
+   "answer": "University of Chile",
+   "path": "fallback",
+   "plan": {
+    "start": "Pablo Neruda",
+    "steps": [
+     "education",
+     "name"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Pablo Neruda",
+     "step": "education",
+     "facts": 2,
+     "value": "The Wharton School"
+    },
+    {
+     "entity": "The Wharton School",
+     "step": "name",
+     "facts": 6,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who is the Minister for Home Affairs?",
+   "gold": [
+    "Danny Danon"
+   ],
+   "answer": "Danny Danon",
+   "path": "fallback",
+   "plan": {
+    "start": "Minister for Home Affairs",
+    "steps": [
+     "government department",
+     "head of department"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Minister for Home Affairs",
+     "step": "government department",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the developer of Purification Rundown?",
+   "gold": [
+    "L. Ron Hubbard"
+   ],
+   "answer": "L. Ron Hubbard",
+   "path": "route",
+   "plan": {
+    "start": "Purification Rundown",
+    "steps": [
+     "developer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Purification Rundown",
+     "step": "developer",
+     "facts": 1,
+     "value": "L. Ron Hubbard"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city is the headquarter of Canadian Broadcasting Corporation located in?",
+   "gold": [
+    "Universal City"
+   ],
+   "answer": "Ottawa",
+   "path": "fallback",
+   "plan": {
+    "start": "Canadian Broadcasting Corporation",
+    "steps": [
+     "headquarters location",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Canadian Broadcasting Corporation",
+     "step": "headquarters location",
+     "facts": 3,
+     "value": "Universal City"
+    },
+    {
+     "entity": "Universal City",
+     "step": "city",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who is Chiang Kai-shek's child?",
+   "gold": [
+    "Christopher Monck, 2nd Duke of Albemarle"
+   ],
+   "answer": "Christopher Monck, 2nd Duke of Albemarle",
+   "path": "route",
+   "plan": {
+    "start": "Chiang Kai-shek",
+    "steps": [
+     "child"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Chiang Kai-shek",
+     "step": "child",
+     "facts": 3,
+     "value": "Christopher Monck, 2nd Duke of Albemarle"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which company is Big Mac produced by?",
+   "gold": [
+    "McDonald's"
+   ],
+   "answer": "McDonald's",
+   "path": "route",
+   "plan": {
+    "start": "Big Mac",
+    "steps": [
+     "produced by"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Big Mac",
+     "step": "produced by",
+     "facts": 1,
+     "value": "McDonald's"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the author of Micrographia?",
+   "gold": [
+    "Brothers Grimm"
+   ],
+   "answer": "Brothers Grimm",
+   "path": "route",
+   "plan": {
+    "start": "Micrographia",
+    "steps": [
+     "author"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Micrographia",
+     "step": "author",
+     "facts": 2,
+     "value": "Brothers Grimm"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the head coach of San Francisco Giants?",
+   "gold": [
+    "Thiago Motta"
+   ],
+   "answer": "Thiago Motta",
+   "path": "route",
+   "plan": {
+    "start": "San Francisco Giants",
+    "steps": [
+     "head coach"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "San Francisco Giants",
+     "step": "head coach",
+     "facts": 3,
+     "value": "Thiago Motta"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Lorenzo Lamas?",
+   "gold": [
+    "United Kingdom"
+   ],
+   "answer": "United Kingdom",
+   "path": "route",
+   "plan": {
+    "start": "Lorenzo Lamas",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Lorenzo Lamas",
+     "step": "country of citizenship",
+     "facts": 3,
+     "value": "United Kingdom"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is Charaka famous for?",
+   "gold": [
+    "A Wrinkle in Time"
+   ],
+   "answer": "A Wrinkle in Time",
+   "path": "route",
+   "plan": {
+    "start": "Charaka",
+    "steps": [
+     "famous for"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Charaka",
+     "step": "famous for",
+     "facts": 3,
+     "value": "A Wrinkle in Time"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which religion is Jadranka Kosor affiliated with?",
+   "gold": [
+    "Church of Scotland"
+   ],
+   "answer": "Church of Scotland",
+   "path": "route",
+   "plan": {
+    "start": "Jadranka Kosor",
+    "steps": [
+     "religion"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Jadranka Kosor",
+     "step": "religion",
+     "facts": 2,
+     "value": "Church of Scotland"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What position does Sam Cassell play?",
+   "gold": [
+    "shooting guard"
+   ],
+   "answer": "shooting guard",
+   "path": "route",
+   "plan": {
+    "start": "Sam Cassell",
+    "steps": [
+     "position"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Sam Cassell",
+     "step": "position",
+     "facts": 3,
+     "value": "shooting guard"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the official language of Tampere?",
+   "gold": [
+    "Esperanto"
+   ],
+   "answer": "Finnish",
+   "path": "fallback",
+   "plan": {
+    "start": "Tampere",
+    "steps": [
+     "country",
+     "official language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Tampere",
+     "step": "country",
+     "facts": 4,
+     "value": null
+    }
+   ],
+   "correct": false
+  }
+ ]
+}

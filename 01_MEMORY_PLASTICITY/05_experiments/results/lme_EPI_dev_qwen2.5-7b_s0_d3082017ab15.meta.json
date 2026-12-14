@@ -1,0 +1,35 @@
+{
+ "run_id": "lme_EPI_dev_qwen2.5-7b_s0_d3082017ab15",
+ "started_utc": "2026-11-20T17:19:50Z",
+ "git_commit": "ae2c2f9083aa79c210be7e86eb6794e1efaab7ed-dirty",
+ "config_hash": "d3082017ab15",
+ "python": "3.12.8",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "config": {
+  "benchmark": "longmemeval_s_cleaned",
+  "split": "dev",
+  "system": "EPI",
+  "backbone": "qwen2.5:7b",
+  "seed": 0,
+  "temperature": 0.0,
+  "budget": 3000,
+  "limit": null,
+  "tag": "dev",
+  "sys": {
+   "mode": "epi",
+   "tau": 0.75,
+   "m": 3,
+   "use_R": true,
+   "use_C": true,
+   "use_V": true,
+   "use_S": true,
+   "random_rate": null,
+   "rand_seed": 0,
+   "cross_group_only": true,
+   "batch_items": 3,
+   "cons_sim": 0.5,
+   "cons_k": 3,
+   "lexical_verify": true
+  }
+ }
+}

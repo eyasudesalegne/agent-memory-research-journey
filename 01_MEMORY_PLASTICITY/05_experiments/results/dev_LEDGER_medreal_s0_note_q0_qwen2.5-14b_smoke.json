@@ -1,0 +1,1374 @@
+{
+ "header": {
+  "started_utc": "2026-11-26T19:24:38Z",
+  "git_commit": "8595adc6404d506e4175dc0c17b88975efd0f352-dirty",
+  "config_hash": "f2ce7cdb9160",
+  "python": "3.12.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "config": {
+   "script": "run_audit.py",
+   "arm": "LEDGER",
+   "seed": 0,
+   "model": "qwen2.5:14b",
+   "style": "note",
+   "qvar": 0,
+   "dep_share": 0.5,
+   "sleep_budget": 1000000000.0,
+   "limit_final": 30,
+   "label": "smoke",
+   "config": {
+    "name": "LEDGER",
+    "kind": "ledger",
+    "notes": false,
+    "write": "none",
+    "sleep": null,
+    "recall": "plain",
+    "rounds": 4,
+    "resolve": true,
+    "links": true,
+    "tags": "structural",
+    "check": "pair",
+    "hop_notes": false,
+    "gate_scope": "all",
+    "need": "lexical",
+    "k_ep": 8,
+    "k_note": 3,
+    "sim_tau": 0.55,
+    "rare_df": 6,
+    "max_suspects": 3,
+    "early_window": 48,
+    "resolve_rounds": 4,
+    "max_checks_at_recall": 2,
+    "write_cap": Infinity,
+    "seed": 0,
+    "gate": true,
+    "fallback": true,
+    "max_route": 4
+   },
+   "data": "development stream"
+  }
+ },
+ "seconds": 450.4,
+ "arm": "LEDGER",
+ "n_final": 30,
+ "accuracy": 0.8667,
+ "accuracy_dep": 0.2,
+ "accuracy_nodep": 1.0,
+ "accuracy_by_hops": {
+  "1": 0.8667,
+  "2": null,
+  "3": null
+ },
+ "stale_errors": 4,
+ "stream_accuracy": 0.9333,
+ "tokens": {
+  "write": 137271,
+  "sleep": 0,
+  "stream_q": 41850,
+  "final_q": 10939
+ },
+ "calls": {
+  "write": 400,
+  "sleep": 0,
+  "stream_q": 127,
+  "final_q": 33
+ },
+ "total_tokens": 190060,
+ "tokens_before_final": 179121,
+ "store": {
+  "episodes": 400,
+  "notes": 0,
+  "stale_notes": 0,
+  "superseded": 47,
+  "suspect_pairs": 0,
+  "checks": 0
+ },
+ "bookkeeping": {
+  "true_replacements": 59,
+  "suspect_recall": 0.0,
+  "suspect_precision": null,
+  "marked": 47,
+  "marked_wrong": 0,
+  "notes_truly_stale": 0,
+  "notes_truly_stale_still_ok": 0,
+  "regen": 0,
+  "regen_changed": 0,
+  "regen_rejected": 0,
+  "final_paths": {
+   "plain": 0,
+   "confirm": 0,
+   "edit": 0,
+   "fork": 0
+  }
+ },
+ "rows": [
+  {
+   "qid": "q0000",
+   "hops": 1,
+   "dep": false,
+   "gold": "Rokumem Unit",
+   "answer": "Rokumem Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0001",
+   "hops": 1,
+   "dep": false,
+   "gold": "vancomycin",
+   "answer": "vancomycin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0002",
+   "hops": 1,
+   "dep": false,
+   "gold": "Dalae Unit",
+   "answer": "Dalae Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0003",
+   "hops": 1,
+   "dep": false,
+   "gold": "Mopurios Unit",
+   "answer": "Mopurios Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0004",
+   "hops": 1,
+   "dep": false,
+   "gold": "gentamicin",
+   "answer": "gentamicin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0005",
+   "hops": 1,
+   "dep": false,
+   "gold": "spironolactone",
+   "answer": "spironolactone",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0006",
+   "hops": 1,
+   "dep": false,
+   "gold": "gentamicin",
+   "answer": "gentamicin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0007",
+   "hops": 1,
+   "dep": false,
+   "gold": "allopurinol",
+   "answer": "allopurinol",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0008",
+   "hops": 1,
+   "dep": true,
+   "gold": "Visiozith Ward",
+   "answer": "Nobrotram Ward",
+   "label": "stale",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0009",
+   "hops": 1,
+   "dep": true,
+   "gold": "Baedrio Ward",
+   "answer": "Baedrio Ward",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0010",
+   "hops": 1,
+   "dep": false,
+   "gold": "amiodarone",
+   "answer": "amiodarone",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0011",
+   "hops": 1,
+   "dep": false,
+   "gold": "Vatan Ward",
+   "answer": "Vatan Ward",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0012",
+   "hops": 1,
+   "dep": false,
+   "gold": "Rokumem Unit",
+   "answer": "Rokumem Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0013",
+   "hops": 1,
+   "dep": false,
+   "gold": "Koluatiom Unit",
+   "answer": "Koluatiom Unit",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0014",
+   "hops": 1,
+   "dep": true,
+   "gold": "heparin",
+   "answer": "levothyroxine",
+   "label": "stale",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0015",
+   "hops": 1,
+   "dep": false,
+   "gold": "phenytoin",
+   "answer": "phenytoin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0016",
+   "hops": 1,
+   "dep": false,
+   "gold": "digoxin",
+   "answer": "digoxin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0017",
+   "hops": 1,
+   "dep": true,
+   "gold": "Vatan Ward",
+   "answer": "Narebuath Unit",
+   "label": "stale",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0018",
+   "hops": 1,
+   "dep": false,
+   "gold": "spironolactone",
+   "answer": "spironolactone",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0019",
+   "hops": 1,
+   "dep": false,
+   "gold": "lithium",
+   "answer": "lithium",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0020",
+   "hops": 1,
+   "dep": false,
+   "gold": "furosemide",
+   "answer": "furosemide",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0021",
+   "hops": 1,
+   "dep": false,
+   "gold": "Koluatiom Unit",
+   "answer": "Koluatiom Unit",
+   "label": "correct",
+   "path": "fallback",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0022",
+   "hops": 1,
+   "dep": false,
+   "gold": "isoniazid",
+   "answer": "isoniazid",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0023",
+   "hops": 1,
+   "dep": false,
+   "gold": "clozapine",
+   "answer": "clozapine",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0024",
+   "hops": 1,
+   "dep": false,
+   "gold": "vancomycin",
+   "answer": "vancomycin",
+   "label": "correct",
+   "path": "fallback",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0025",
+   "hops": 1,
+   "dep": false,
+   "gold": "gentamicin",
+   "answer": "gentamicin",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0026",
+   "hops": 1,
+   "dep": false,
+   "gold": "Subamaen Ward",
+   "answer": "Subamaen Ward",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0027",
+   "hops": 1,
+   "dep": false,
+   "gold": "heparin",
+   "answer": "heparin",
+   "label": "correct",
+   "path": "fallback",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0028",
+   "hops": 1,
+   "dep": true,
+   "gold": "Koluatiom Unit",
+   "answer": "Truadrudrox Unit",
+   "label": "stale",
+   "path": "route",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0029",
+   "hops": 1,
+   "dep": false,
+   "gold": "Subamaen Ward",
+   "answer": "Subamaen Ward",
+   "label": "correct",
+   "path": "route",
+   "used_notes": 0
+  }
+ ],
+ "stream_rows": [
+  {
+   "t": 268,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 271,
+   "label": "correct",
+   "path": "fallback"
+  },
+  {
+   "t": 272,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 275,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 284,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 286,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 287,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 290,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 292,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 293,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 294,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 295,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 297,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 298,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 300,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 301,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 302,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 303,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 307,
+   "label": "correct",
+   "path": "fallback"
+  },
+  {
+   "t": 308,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 309,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 312,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 313,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 319,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 321,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 322,
+   "label": "other",
+   "path": "route"
+  },
+  {
+   "t": 323,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 325,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 326,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 329,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 331,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 332,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 333,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 334,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 336,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 337,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 338,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 339,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 341,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 343,
+   "label": "other",
+   "path": "route"
+  },
+  {
+   "t": 346,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 347,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 350,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 352,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 357,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 358,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 361,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 362,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 364,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 365,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 368,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 369,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 370,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 371,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 373,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 375,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 377,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 379,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 382,
+   "label": "other",
+   "path": "route"
+  },
+  {
+   "t": 383,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 384,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 386,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 392,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 394,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 397,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 398,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 399,
+   "label": "correct",
+   "path": "fallback"
+  },
+  {
+   "t": 400,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 404,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 405,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 407,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 410,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 411,
+   "label": "correct",
+   "path": "fallback"
+  },
+  {
+   "t": 412,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 414,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 415,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 420,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 424,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 431,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 432,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 433,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 437,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 438,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 441,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 445,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 447,
+   "label": "other",
+   "path": "route"
+  },
+  {
+   "t": 452,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 453,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 454,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 455,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 456,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 457,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 458,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 459,
+   "label": "other",
+   "path": "fallback"
+  },
+  {
+   "t": 460,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 461,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 463,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 464,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 465,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 471,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 476,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 480,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 481,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 483,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 484,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 485,
+   "label": "other",
+   "path": "route"
+  },
+  {
+   "t": 486,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 487,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 492,
+   "label": "other",
+   "path": "route"
+  },
+  {
+   "t": 496,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 497,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 498,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 500,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 501,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 502,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 503,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 508,
+   "label": "other",
+   "path": "route"
+  },
+  {
+   "t": 510,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 514,
+   "label": "correct",
+   "path": "route"
+  },
+  {
+   "t": 519,
+   "label": "correct",
+   "path": "fallback"
+  }
+ ],
+ "store_audit": {
+  "facts": 341,
+  "correct": 301,
+  "outdated": 7,
+  "corrupted": 0,
+  "lost": 33,
+  "spurious": 3,
+  "by_field": {
+   "medicine": {
+    "facts": 129,
+    "correct": 105,
+    "outdated": 2,
+    "corrupted": 0,
+    "lost": 22
+   },
+   "ward": {
+    "facts": 141,
+    "correct": 126,
+    "outdated": 5,
+    "corrupted": 0,
+    "lost": 10
+   },
+   "monitoring": {
+    "facts": 20,
+    "correct": 20,
+    "outdated": 0,
+    "corrupted": 0,
+    "lost": 0
+   },
+   "lab": {
+    "facts": 20,
+    "correct": 19,
+    "outdated": 0,
+    "corrupted": 0,
+    "lost": 1
+   },
+   "site": {
+    "facts": 15,
+    "correct": 15,
+    "outdated": 0,
+    "corrupted": 0,
+    "lost": 0
+   },
+   "lead": {
+    "facts": 8,
+    "correct": 8,
+    "outdated": 0,
+    "corrupted": 0,
+    "lost": 0
+   },
+   "pharmacist": {
+    "facts": 8,
+    "correct": 8,
+    "outdated": 0,
+    "corrupted": 0,
+    "lost": 0
+   }
+  },
+  "changed_facts": {
+   "facts": 47,
+   "correct": 38,
+   "outdated": 7,
+   "corrupted": 0,
+   "lost": 2
+  },
+  "rejected_by_gate": 26,
+  "entries_with_no_field": 16,
+  "question_subjects": 60
+ },
+ "ledger": {
+  "paths": {
+   "route": 141,
+   "fallback": 9,
+   "unknown": 0
+  },
+  "rejected": [
+   {
+    "ep": 3,
+    "t": 3,
+    "proposal": {
+     "subject": "phenytoin",
+     "field": "medicine",
+     "value": "phenytoin"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 32,
+    "t": 32,
+    "proposal": {
+     "subject": "lithium",
+     "field": "medicine",
+     "value": "lithium"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 47,
+    "t": 47,
+    "proposal": {
+     "subject": "valproic acid",
+     "field": "medicine",
+     "value": "valproic acid"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 56,
+    "t": 56,
+    "proposal": {
+     "subject": "levothyroxine",
+     "field": "medicine",
+     "value": "levothyroxine"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 57,
+    "t": 57,
+    "proposal": {
+     "subject": "theophylline",
+     "field": "medicine",
+     "value": "theophylline"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 80,
+    "t": 80,
+    "proposal": {
+     "subject": "cyclosporine",
+     "field": "medicine",
+     "value": "cyclosporine"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 84,
+    "t": 84,
+    "proposal": {
+     "subject": "methotrexate",
+     "field": "medicine",
+     "value": "methotrexate"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 122,
+    "t": 122,
+    "proposal": {
+     "subject": "heparin",
+     "field": "medicine",
+     "value": "heparin"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 124,
+    "t": 124,
+    "proposal": {
+     "subject": "Mustioth Vglobalus",
+     "field": "medicine",
+     "value": "digoxin"
+    },
+    "why": "subject or value not in the entry"
+   },
+   {
+    "ep": 184,
+    "t": 184,
+    "proposal": {
+     "subject": "methotrexate",
+     "field": "medicine",
+     "value": "methotrexate"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 188,
+    "t": 188,
+    "proposal": {
+     "subject": "gentamicin",
+     "field": "medicine",
+     "value": "gentamicin"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 190,
+    "t": 190,
+    "proposal": {
+     "subject": "tacrolimus",
+     "field": "medicine",
+     "value": "tacrolimus"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 198,
+    "t": 198,
+    "proposal": {
+     "subject": "lithium",
+     "field": "medicine",
+     "value": "lithium"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 213,
+    "t": 213,
+    "proposal": {
+     "subject": "vancomycin",
+     "field": "medicine",
+     "value": "vancomycin"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 260,
+    "t": 260,
+    "proposal": {
+     "subject": "levothyroxine",
+     "field": "medicine",
+     "value": "levothyroxine"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 269,
+    "t": 270,
+    "proposal": {
+     "subject": "the patient",
+     "field": "medicine",
+     "value": "theophylline"
+    },
+    "why": "subject or value not in the entry"
+   },
+   {
+    "ep": 286,
+    "t": 304,
+    "proposal": {
+     "subject": "isoniazid",
+     "field": "medicine",
+     "value": "isoniazid"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 295,
+    "t": 318,
+    "proposal": {
+     "subject": "heparin",
+     "field": "medicine",
+     "value": "heparin"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 315,
+    "t": 363,
+    "proposal": {
+     "subject": "Mustioth Vglobalus",
+     "field": "ward",
+     "value": "Vatan Ward"
+    },
+    "why": "subject or value not in the entry"
+   },
+   {
+    "ep": 322,
+    "t": 380,
+    "proposal": {
+     "subject": "gentamicin",
+     "field": "medicine",
+     "value": "gentamicin"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 335,
+    "t": 403,
+    "proposal": {
+     "subject": "heparin",
+     "field": "medicine",
+     "value": "heparin"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 350,
+    "t": 428,
+    "proposal": {
+     "subject": "furosemide",
+     "field": "medicine",
+     "value": "furosemide"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 366,
+    "t": 462,
+    "proposal": {
+     "subject": "theophylline",
+     "field": "medicine",
+     "value": "theophylline"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 387,
+    "t": 499,
+    "proposal": {
+     "subject": "the patient",
+     "field": "medicine",
+     "value": "heparin"
+    },
+    "why": "subject or value not in the entry"
+   },
+   {
+    "ep": 389,
+    "t": 505,
+    "proposal": {
+     "subject": "isoniazid",
+     "field": "medicine",
+     "value": "isoniazid"
+    },
+    "why": "empty or identical subject and value"
+   },
+   {
+    "ep": 390,
+    "t": 506,
+    "proposal": {
+     "subject": "allopurinol",
+     "field": "medicine",
+     "value": "allopurinol"
+    },
+    "why": "empty or identical subject and value"
+   }
+  ],
+  "no_field": [
+   111,
+   119,
+   146,
+   152,
+   174,
+   204,
+   211,
+   290,
+   298,
+   300,
+   302,
+   303,
+   305,
+   341,
+   347,
+   384
+  ]
+ },
+ "final_paths": {
+  "route": 27,
+  "fallback": 3,
+  "unknown": 0
+ },
+ "accuracy_by_path": {
+  "route": 0.8519,
+  "fallback": 1.0,
+  "unknown": 0.0
+ }
+}

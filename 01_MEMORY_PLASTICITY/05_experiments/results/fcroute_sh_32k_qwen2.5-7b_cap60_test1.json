@@ -1,0 +1,2456 @@
+{
+ "header": {
+  "started_utc": "2026-12-01T13:51:13Z",
+  "git_commit": "77ac4502d01841fd6cd31f347a0de882bc54add4-dirty",
+  "config_hash": "b0ae3c1f53d9",
+  "python": "3.12.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "config": {
+   "script": "run_fc_route.py",
+   "rows": "mh_6k,mh_32k,mh_64k,mh_262k,sh_6k,sh_32k,sh_64k,sh_262k",
+   "model": "qwen2.5:7b",
+   "cap": 60,
+   "num_ctx": 8192,
+   "workers": 4,
+   "limit": 0,
+   "newest_by_code": true,
+   "label": "test1",
+   "row": "sh_32k",
+   "data": "MemoryAgentBench Conflict_Resolution"
+  }
+ },
+ "row": "sh_32k",
+ "n": 100,
+ "facts": 2310,
+ "accuracy": 0.81,
+ "accuracy_route": 0.9103,
+ "paths": {
+  "route": 78,
+  "fallback": 22
+ },
+ "total_tokens": 57021,
+ "calls": 238,
+ "tokens_per_question": 570,
+ "ingest_tokens": 0,
+ "seconds": 18.6,
+ "rows": [
+  {
+   "q": "Which sport is Salem-Keizer Volcanoes associated with?",
+   "gold": [
+    "basketball"
+   ],
+   "answer": "basketball",
+   "path": "route",
+   "plan": {
+    "start": "Salem-Keizer Volcanoes",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Salem-Keizer Volcanoes",
+     "step": "sport",
+     "facts": 2,
+     "value": "basketball"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What position does Nick Rimando play?",
+   "gold": [
+    "flanker"
+   ],
+   "answer": "flanker",
+   "path": "route",
+   "plan": {
+    "start": "Nick Rimando",
+    "steps": [
+     "position"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Nick Rimando",
+     "step": "position",
+     "facts": 2,
+     "value": "flanker"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is power forward associated with?",
+   "gold": [
+    "rugby"
+   ],
+   "answer": "basketball",
+   "path": "fallback",
+   "plan": {
+    "start": "power forward",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "power forward",
+     "step": "sport",
+     "facts": 4,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which religion is Morris Iemma affiliated with?",
+   "gold": [
+    "Methodism"
+   ],
+   "answer": "Methodism",
+   "path": "route",
+   "plan": {
+    "start": "Morris Iemma",
+    "steps": [
+     "religion"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Morris Iemma",
+     "step": "religion",
+     "facts": 2,
+     "value": "Methodism"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is FC Slutsk associated with?",
+   "gold": [
+    "association football"
+   ],
+   "answer": "association football",
+   "path": "route",
+   "plan": {
+    "start": "FC Slutsk",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "FC Slutsk",
+     "step": "sport",
+     "facts": 1,
+     "value": "association football"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the capital of United Kingdom?",
+   "gold": [
+    "Rupnagar"
+   ],
+   "answer": "Rupnagar",
+   "path": "route",
+   "plan": {
+    "start": "United Kingdom",
+    "steps": [
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "United Kingdom",
+     "step": "capital",
+     "facts": 58,
+     "value": "Rupnagar"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Dan Christensen?",
+   "gold": [
+    "United States of America"
+   ],
+   "answer": "United States of America",
+   "path": "route",
+   "plan": {
+    "start": "Dan Christensen",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Dan Christensen",
+     "step": "country of citizenship",
+     "facts": 1,
+     "value": "United States of America"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who founded Montanism?",
+   "gold": [
+    "Montanus of Phrygia"
+   ],
+   "answer": "Montanus of Phrygia",
+   "path": "route",
+   "plan": {
+    "start": "Montanism",
+    "steps": [
+     "founded by"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Montanism",
+     "step": "founded by",
+     "facts": 2,
+     "value": "Montanus of Phrygia"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city did Noel Pemberton Billing work in?",
+   "gold": [
+    "London"
+   ],
+   "answer": "Washington, D.C.",
+   "path": "fallback",
+   "plan": {
+    "start": "Noel Pemberton Billing",
+    "steps": [
+     "place of birth",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Noel Pemberton Billing",
+     "step": "place of birth",
+     "facts": 3,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the capital of Papal States?",
+   "gold": [
+    "Rome"
+   ],
+   "answer": "Watertown",
+   "path": "route",
+   "plan": {
+    "start": "Papal States",
+    "steps": [
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Papal States",
+     "step": "capital",
+     "facts": 3,
+     "value": "Watertown"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the country of citizenship of Edmund Burke?",
+   "gold": [
+    "Kingdom of Ireland"
+   ],
+   "answer": "Kingdom of Ireland",
+   "path": "route",
+   "plan": {
+    "start": "Edmund Burke",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Edmund Burke",
+     "step": "country of citizenship",
+     "facts": 1,
+     "value": "Kingdom of Ireland"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Colin Irwin?",
+   "gold": [
+    "Israel"
+   ],
+   "answer": "Israel",
+   "path": "route",
+   "plan": {
+    "start": "Colin Irwin",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Colin Irwin",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Israel"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the developer of Apple DOS?",
+   "gold": [
+    "Apple Inc."
+   ],
+   "answer": "Apple Inc.",
+   "path": "route",
+   "plan": {
+    "start": "Apple DOS",
+    "steps": [
+     "developer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Apple DOS",
+     "step": "developer",
+     "facts": 1,
+     "value": "Apple Inc."
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is Gary SouthShore RailCats associated with?",
+   "gold": [
+    "baseball"
+   ],
+   "answer": "baseball",
+   "path": "route",
+   "plan": {
+    "start": "Gary SouthShore RailCats",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Gary SouthShore RailCats",
+     "step": "sport",
+     "facts": 1,
+     "value": "baseball"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city was Bachir Gemayel born in?",
+   "gold": [
+    "Beirut"
+   ],
+   "answer": "Beirut",
+   "path": "fallback",
+   "plan": {
+    "start": "Bachir Gemayel",
+    "steps": [
+     "birth place",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Bachir Gemayel",
+     "step": "birth place",
+     "facts": 2,
+     "value": "Beirut"
+    },
+    {
+     "entity": "Beirut",
+     "step": "city",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Rick Remender?",
+   "gold": [
+    "Italy"
+   ],
+   "answer": "Italy",
+   "path": "route",
+   "plan": {
+    "start": "Rick Remender",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Rick Remender",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Italy"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is Jeff Hornacek associated with?",
+   "gold": [
+    "association football"
+   ],
+   "answer": "association football",
+   "path": "route",
+   "plan": {
+    "start": "Jeff Hornacek",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Jeff Hornacek",
+     "step": "sport",
+     "facts": 3,
+     "value": "association football"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is Charles Darwin married to?",
+   "gold": [
+    "Amala Paul"
+   ],
+   "answer": "Amala Paul",
+   "path": "route",
+   "plan": {
+    "start": "Charles Darwin",
+    "steps": [
+     "spouse"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Charles Darwin",
+     "step": "spouse",
+     "facts": 4,
+     "value": "Amala Paul"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the author of David Copperfield?",
+   "gold": [
+    "Charles Darwin"
+   ],
+   "answer": "Charles Darwin",
+   "path": "route",
+   "plan": {
+    "start": "David Copperfield",
+    "steps": [
+     "author"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "David Copperfield",
+     "step": "author",
+     "facts": 2,
+     "value": "Charles Darwin"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which religion is Maria Amalia of Naples and Sicily affiliated with?",
+   "gold": [
+    "Church of Greece"
+   ],
+   "answer": "Church of Greece",
+   "path": "route",
+   "plan": {
+    "start": "Maria Amalia of Naples and Sicily",
+    "steps": [
+     "religion"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Maria Amalia of Naples and Sicily",
+     "step": "religion",
+     "facts": 3,
+     "value": "Church of Greece"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What position does Tony Parker play?",
+   "gold": [
+    "shooting guard"
+   ],
+   "answer": "shooting guard",
+   "path": "route",
+   "plan": {
+    "start": "Tony Parker",
+    "steps": [
+     "position"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Tony Parker",
+     "step": "position",
+     "facts": 2,
+     "value": "shooting guard"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is flanker associated with?",
+   "gold": [
+    "rugby"
+   ],
+   "answer": "rugby",
+   "path": "route",
+   "plan": {
+    "start": "flanker",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "flanker",
+     "step": "sport",
+     "facts": 5,
+     "value": "rugby"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What language does Federico García Lorca speak?",
+   "gold": [
+    "Spanish"
+   ],
+   "answer": "Spanish",
+   "path": "fallback",
+   "plan": {
+    "start": "Federico García Lorca",
+    "steps": [
+     "nationality",
+     "language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Federico García Lorca",
+     "step": "nationality",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is Stephen Crane famous for?",
+   "gold": [
+    "Charlie Hebdo"
+   ],
+   "answer": "The Red Badge of Courage",
+   "path": "fallback",
+   "plan": {
+    "start": "Stephen Crane",
+    "steps": [
+     "works",
+     "genre"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Stephen Crane",
+     "step": "works",
+     "facts": 3,
+     "value": "The Red Badge of Courage"
+    },
+    {
+     "entity": "The Red Badge of Courage",
+     "step": "genre",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who is Igor of Kiev married to?",
+   "gold": [
+    "Olga of Kiev"
+   ],
+   "answer": "Olga of Kiev",
+   "path": "route",
+   "plan": {
+    "start": "Igor of Kiev",
+    "steps": [
+     "spouse"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Igor of Kiev",
+     "step": "spouse",
+     "facts": 1,
+     "value": "Olga of Kiev"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Robert Wisdom?",
+   "gold": [
+    "United States of America"
+   ],
+   "answer": "United States of America",
+   "path": "route",
+   "plan": {
+    "start": "Robert Wisdom",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Robert Wisdom",
+     "step": "country of citizenship",
+     "facts": 1,
+     "value": "United States of America"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Renaud Lavillenie?",
+   "gold": [
+    "Ireland"
+   ],
+   "answer": "Ireland",
+   "path": "route",
+   "plan": {
+    "start": "Renaud Lavillenie",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Renaud Lavillenie",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Ireland"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is midfielder associated with?",
+   "gold": [
+    "sumo"
+   ],
+   "answer": "sumo",
+   "path": "route",
+   "plan": {
+    "start": "midfielder",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "midfielder",
+     "step": "sport",
+     "facts": 18,
+     "value": "sumo"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of James Badge Dale?",
+   "gold": [
+    "United States of America"
+   ],
+   "answer": "United States of America",
+   "path": "route",
+   "plan": {
+    "start": "James Badge Dale",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "James Badge Dale",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "United States of America"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is Darryl Strawberry associated with?",
+   "gold": [
+    "baseball"
+   ],
+   "answer": "baseball",
+   "path": "route",
+   "plan": {
+    "start": "Darryl Strawberry",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Darryl Strawberry",
+     "step": "sport",
+     "facts": 1,
+     "value": "baseball"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which company is Apple TV produced by?",
+   "gold": [
+    "Apple Inc."
+   ],
+   "answer": "Apple Inc.",
+   "path": "route",
+   "plan": {
+    "start": "Apple TV",
+    "steps": [
+     "producer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Apple TV",
+     "step": "producer",
+     "facts": 1,
+     "value": "Apple Inc."
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city is the headquarter of Microsoft located in?",
+   "gold": [
+    "Beverly Hills"
+   ],
+   "answer": "Redmond",
+   "path": "fallback",
+   "plan": {
+    "start": "Microsoft",
+    "steps": [
+     "headquarters location",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Microsoft",
+     "step": "headquarters location",
+     "facts": 17,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which religion is Catholic bishop affiliated with?",
+   "gold": [
+    "Catholicism"
+   ],
+   "answer": "Catholicism",
+   "path": "route",
+   "plan": {
+    "start": "Catholic bishop",
+    "steps": [
+     "religion"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Catholic bishop",
+     "step": "religion",
+     "facts": 3,
+     "value": "Catholicism"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city did William Holman Hunt die in?",
+   "gold": [
+    "Washington, D.C."
+   ],
+   "answer": "London",
+   "path": "fallback",
+   "plan": {
+    "start": "William Holman Hunt",
+    "steps": [
+     "place of death",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "William Holman Hunt",
+     "step": "place of death",
+     "facts": 3,
+     "value": "Washington, D.C."
+    },
+    {
+     "entity": "Washington, D.C.",
+     "step": "city",
+     "facts": 10,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the country of citizenship of Travis Barker?",
+   "gold": [
+    "United States of America"
+   ],
+   "answer": "United States of America",
+   "path": "route",
+   "plan": {
+    "start": "Travis Barker",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Travis Barker",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "United States of America"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is Burleigh Grimes associated with?",
+   "gold": [
+    "baseball"
+   ],
+   "answer": "baseball",
+   "path": "route",
+   "plan": {
+    "start": "Burleigh Grimes",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Burleigh Grimes",
+     "step": "sport",
+     "facts": 1,
+     "value": "baseball"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which university was Hrishikesh Mukherjee educated at?",
+   "gold": [
+    "University of Calcutta"
+   ],
+   "answer": "Kolkata",
+   "path": "route",
+   "plan": {
+    "start": "Hrishikesh Mukherjee",
+    "steps": [
+     "education",
+     "name"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Hrishikesh Mukherjee",
+     "step": "education",
+     "facts": 1,
+     "value": "University of Calcutta"
+    },
+    {
+     "entity": "University of Calcutta",
+     "step": "name",
+     "facts": 3,
+     "value": "Kolkata"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who is the original broadcaster of Parenthood?",
+   "gold": [
+    "NBC"
+   ],
+   "answer": "NBC",
+   "path": "fallback",
+   "plan": {
+    "start": "Parenthood",
+    "steps": [
+     "original network",
+     "broadcaster"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Parenthood",
+     "step": "original network",
+     "facts": 1,
+     "value": "NBC"
+    },
+    {
+     "entity": "NBC",
+     "step": "broadcaster",
+     "facts": 3,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What position does Lisa Leslie play?",
+   "gold": [
+    "goaltender"
+   ],
+   "answer": "goaltender",
+   "path": "route",
+   "plan": {
+    "start": "Lisa Leslie",
+    "steps": [
+     "position"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Lisa Leslie",
+     "step": "position",
+     "facts": 2,
+     "value": "goaltender"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the capital of Iran?",
+   "gold": [
+    "Tehran"
+   ],
+   "answer": "Tehran",
+   "path": "route",
+   "plan": {
+    "start": "Iran",
+    "steps": [
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Iran",
+     "step": "capital",
+     "facts": 2,
+     "value": "Tehran"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the original broadcaster of The Drew Carey Show?",
+   "gold": [
+    "American Broadcasting Company"
+   ],
+   "answer": "American Broadcasting Company",
+   "path": "fallback",
+   "plan": {
+    "start": "The Drew Carey Show",
+    "steps": [
+     "original network",
+     "broadcaster"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "The Drew Carey Show",
+     "step": "original network",
+     "facts": 1,
+     "value": "American Broadcasting Company"
+    },
+    {
+     "entity": "American Broadcasting Company",
+     "step": "broadcaster",
+     "facts": 16,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the chief executive officer of Apple Inc.?",
+   "gold": [
+    "Vijay Mallya"
+   ],
+   "answer": "Vijay Mallya",
+   "path": "route",
+   "plan": {
+    "start": "Apple Inc.",
+    "steps": [
+     "chief executive officer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Apple Inc.",
+     "step": "chief executive officer",
+     "facts": 12,
+     "value": "Vijay Mallya"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What kind of work does Sabbatai Zevi do?",
+   "gold": [
+    "superhero"
+   ],
+   "answer": "rabbi",
+   "path": "fallback",
+   "plan": {
+    "start": "Sabbatai Zevi",
+    "steps": [
+     "religion",
+     "occupation"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Sabbatai Zevi",
+     "step": "religion",
+     "facts": 3,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the country of citizenship of Lionel Richie?",
+   "gold": [
+    "Ghana"
+   ],
+   "answer": "Ghana",
+   "path": "route",
+   "plan": {
+    "start": "Lionel Richie",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Lionel Richie",
+     "step": "country of citizenship",
+     "facts": 3,
+     "value": "Ghana"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which religion is Tom Cruise affiliated with?",
+   "gold": [
+    "Scientology"
+   ],
+   "answer": "Scientology",
+   "path": "route",
+   "plan": {
+    "start": "Tom Cruise",
+    "steps": [
+     "religion"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Tom Cruise",
+     "step": "religion",
+     "facts": 1,
+     "value": "Scientology"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which company is Ford F-Series produced by?",
+   "gold": [
+    "Ford Motor Company"
+   ],
+   "answer": "Ford Motor Company",
+   "path": "route",
+   "plan": {
+    "start": "Ford F-Series",
+    "steps": [
+     "manufacturer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Ford F-Series",
+     "step": "manufacturer",
+     "facts": 1,
+     "value": "Ford Motor Company"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the author of Inuyasha?",
+   "gold": [
+    "Terrance Dicks"
+   ],
+   "answer": "Terrance Dicks",
+   "path": "route",
+   "plan": {
+    "start": "Inuyasha",
+    "steps": [
+     "author"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Inuyasha",
+     "step": "author",
+     "facts": 2,
+     "value": "Terrance Dicks"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which continent is San Francisco located in?",
+   "gold": [
+    "Africa"
+   ],
+   "answer": "North America",
+   "path": "fallback",
+   "plan": {
+    "start": "San Francisco",
+    "steps": [
+     "country",
+     "continent"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "San Francisco",
+     "step": "country",
+     "facts": 5,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which sport is Terry Collins associated with?",
+   "gold": [
+    "baseball"
+   ],
+   "answer": "baseball",
+   "path": "route",
+   "plan": {
+    "start": "Terry Collins",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Terry Collins",
+     "step": "sport",
+     "facts": 1,
+     "value": "baseball"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is 2009 Six Nations Championship associated with?",
+   "gold": [
+    "association football"
+   ],
+   "answer": "association football",
+   "path": "route",
+   "plan": {
+    "start": "2009 Six Nations Championship",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "2009 Six Nations Championship",
+     "step": "sport",
+     "facts": 2,
+     "value": "association football"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What position does Vernon Davis play?",
+   "gold": [
+    "defensive end"
+   ],
+   "answer": "defensive end",
+   "path": "route",
+   "plan": {
+    "start": "Vernon Davis",
+    "steps": [
+     "position"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Vernon Davis",
+     "step": "position",
+     "facts": 2,
+     "value": "defensive end"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the name of the current head of state in Ireland?",
+   "gold": [
+    "Roch Marc Christian Kaboré"
+   ],
+   "answer": "Michael D. Higgins",
+   "path": "route",
+   "plan": {
+    "start": "Ireland",
+    "steps": [
+     "current head of state"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Ireland",
+     "step": "current head of state",
+     "facts": 25,
+     "value": "Michael D. Higgins"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who performed Past Masters?",
+   "gold": [
+    "Madonna"
+   ],
+   "answer": "Madonna",
+   "path": "route",
+   "plan": {
+    "start": "Past Masters",
+    "steps": [
+     "performer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Past Masters",
+     "step": "performer",
+     "facts": 2,
+     "value": "Madonna"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is Imran Khan associated with?",
+   "gold": [
+    "association football"
+   ],
+   "answer": "association football",
+   "path": "route",
+   "plan": {
+    "start": "Imran Khan",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Imran Khan",
+     "step": "sport",
+     "facts": 4,
+     "value": "association football"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Tomoyasu Hotei?",
+   "gold": [
+    "Germany"
+   ],
+   "answer": "Germany",
+   "path": "route",
+   "plan": {
+    "start": "Tomoyasu Hotei",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Tomoyasu Hotei",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Germany"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What language does Matti Vanhanen speak?",
+   "gold": [
+    "Finnish"
+   ],
+   "answer": "Finnish",
+   "path": "route",
+   "plan": {
+    "start": "Matti Vanhanen",
+    "steps": [
+     "native language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Matti Vanhanen",
+     "step": "native language",
+     "facts": 1,
+     "value": "Finnish"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who founded Transcendental Meditation movement?",
+   "gold": [
+    "Adalbert of Prague"
+   ],
+   "answer": "Maharishi Mahesh Yogi",
+   "path": "fallback",
+   "plan": {
+    "start": "Transcendental Meditation",
+    "steps": [
+     "founded by",
+     "founder"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Transcendental Meditation",
+     "step": "founded by",
+     "facts": 2,
+     "value": "Adalbert of Prague"
+    },
+    {
+     "entity": "Adalbert of Prague",
+     "step": "founder",
+     "facts": 3,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the name of the current head of state in United States of America?",
+   "gold": [
+    "Connachta"
+   ],
+   "answer": "Ole Johan Vierdal",
+   "path": "route",
+   "plan": {
+    "start": "United States of America",
+    "steps": [
+     "head of state"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "United States of America",
+     "step": "head of state",
+     "facts": 60,
+     "value": "Ole Johan Vierdal"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who is the developer of AppleScript?",
+   "gold": [
+    "Apple Inc."
+   ],
+   "answer": "Apple Inc.",
+   "path": "route",
+   "plan": {
+    "start": "AppleScript",
+    "steps": [
+     "developer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "AppleScript",
+     "step": "developer",
+     "facts": 1,
+     "value": "Apple Inc."
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which continent is Philippines located in?",
+   "gold": [
+    "Asia"
+   ],
+   "answer": "Asia",
+   "path": "fallback",
+   "plan": {
+    "start": "Philippines",
+    "steps": [
+     "continent"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Philippines",
+     "step": "continent",
+     "facts": 5,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the author of The Great Movies?",
+   "gold": [
+    "John Evelyn"
+   ],
+   "answer": "John Evelyn",
+   "path": "route",
+   "plan": {
+    "start": "The Great Movies",
+    "steps": [
+     "author"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "The Great Movies",
+     "step": "author",
+     "facts": 2,
+     "value": "John Evelyn"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which university was Chicago Boys educated at?",
+   "gold": [
+    "Yale University"
+   ],
+   "answer": "Yale University",
+   "path": "route",
+   "plan": {
+    "start": "Chicago Boys",
+    "steps": [
+     "alma mater"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Chicago Boys",
+     "step": "alma mater",
+     "facts": 2,
+     "value": "Yale University"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Andrew Carnegie?",
+   "gold": [
+    "United Kingdom"
+   ],
+   "answer": "United Kingdom",
+   "path": "route",
+   "plan": {
+    "start": "Andrew Carnegie",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Andrew Carnegie",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "United Kingdom"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is Kristen Bell married to?",
+   "gold": [
+    "Dax Shepard"
+   ],
+   "answer": "Dax Shepard",
+   "path": "route",
+   "plan": {
+    "start": "Kristen Bell",
+    "steps": [
+     "spouse"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Kristen Bell",
+     "step": "spouse",
+     "facts": 2,
+     "value": "Dax Shepard"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is William Gibson famous for?",
+   "gold": [
+    "Neuromancer"
+   ],
+   "answer": "Pattern Recognition",
+   "path": "fallback",
+   "plan": {
+    "start": "William Gibson",
+    "steps": [
+     "works",
+     "genre"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "William Gibson",
+     "step": "works",
+     "facts": 2,
+     "value": "Pattern Recognition"
+    },
+    {
+     "entity": "Pattern Recognition",
+     "step": "genre",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which religion is Bahawalpur State affiliated with?",
+   "gold": [
+    "Catholic Church"
+   ],
+   "answer": "Catholic Church",
+   "path": "route",
+   "plan": {
+    "start": "Bahawalpur State",
+    "steps": [
+     "religion"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Bahawalpur State",
+     "step": "religion",
+     "facts": 2,
+     "value": "Catholic Church"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the chief executive officer of Advanced Micro Devices?",
+   "gold": [
+    "Sundar Pichai"
+   ],
+   "answer": "Sundar Pichai",
+   "path": "route",
+   "plan": {
+    "start": "Advanced Micro Devices",
+    "steps": [
+     "chief executive officer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Advanced Micro Devices",
+     "step": "chief executive officer",
+     "facts": 6,
+     "value": "Sundar Pichai"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Sue Grafton?",
+   "gold": [
+    "Ukraine"
+   ],
+   "answer": "Ukraine",
+   "path": "route",
+   "plan": {
+    "start": "Sue Grafton",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Sue Grafton",
+     "step": "country of citizenship",
+     "facts": 3,
+     "value": "Ukraine"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the developer of Internet Explorer 5?",
+   "gold": [
+    "Google"
+   ],
+   "answer": "Google",
+   "path": "route",
+   "plan": {
+    "start": "Internet Explorer 5",
+    "steps": [
+     "developer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Internet Explorer 5",
+     "step": "developer",
+     "facts": 2,
+     "value": "Google"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the author of The Marriage of Figaro?",
+   "gold": [
+    "Thomas Kyd"
+   ],
+   "answer": "Pierre Beaumarchais",
+   "path": "fallback",
+   "plan": {
+    "start": "The Marriage of Figaro",
+    "steps": [
+     "composer",
+     "librettist"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "The Marriage of Figaro",
+     "step": "composer",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who is the author of The Age of Reason?",
+   "gold": [
+    "Allen Ginsberg"
+   ],
+   "answer": "Allen Ginsberg",
+   "path": "route",
+   "plan": {
+    "start": "The Age of Reason",
+    "steps": [
+     "author"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "The Age of Reason",
+     "step": "author",
+     "facts": 2,
+     "value": "Allen Ginsberg"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What language does Daphne du Maurier speak?",
+   "gold": [
+    "Arabic"
+   ],
+   "answer": "English",
+   "path": "route",
+   "plan": {
+    "start": "Daphne du Maurier",
+    "steps": [
+     "国籍",
+     "官方语言"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Daphne du Maurier",
+     "step": "国籍",
+     "facts": 5,
+     "value": "United Kingdom"
+    },
+    {
+     "entity": "United Kingdom",
+     "step": "官方语言",
+     "facts": 58,
+     "value": "English"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which city is the headquarter of MTV located in?",
+   "gold": [
+    "London"
+   ],
+   "answer": "London",
+   "path": "fallback",
+   "plan": {
+    "start": "MTV",
+    "steps": [
+     "headquarters",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "MTV",
+     "step": "headquarters",
+     "facts": 3,
+     "value": "London"
+    },
+    {
+     "entity": "London",
+     "step": "city",
+     "facts": 25,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who was Malvolio created by?",
+   "gold": [
+    "William Shakespeare"
+   ],
+   "answer": "William Shakespeare",
+   "path": "route",
+   "plan": {
+    "start": "Malvolio",
+    "steps": [
+     "created by"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Malvolio",
+     "step": "created by",
+     "facts": 1,
+     "value": "William Shakespeare"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What type of music does Nat King Cole play?",
+   "gold": [
+    "J-pop"
+   ],
+   "answer": "J-pop",
+   "path": "route",
+   "plan": {
+    "start": "Nat King Cole",
+    "steps": [
+     "genre"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Nat King Cole",
+     "step": "genre",
+     "facts": 5,
+     "value": "J-pop"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the developer of Unreal Tournament 2004?",
+   "gold": [
+    "Epic Games"
+   ],
+   "answer": "Epic Games",
+   "path": "route",
+   "plan": {
+    "start": "Unreal Tournament 2004",
+    "steps": [
+     "developer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Unreal Tournament 2004",
+     "step": "developer",
+     "facts": 1,
+     "value": "Epic Games"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which country was heartland rock created in?",
+   "gold": [
+    "Scotland"
+   ],
+   "answer": "Scotland",
+   "path": "fallback",
+   "plan": {
+    "start": "heartland rock",
+    "steps": [
+     "origin",
+     "country"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "heartland rock",
+     "step": "origin",
+     "facts": 3,
+     "value": "Scotland"
+    },
+    {
+     "entity": "Scotland",
+     "step": "country",
+     "facts": 15,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Cédric Klapisch?",
+   "gold": [
+    "Malaysia"
+   ],
+   "answer": "Malaysia",
+   "path": "route",
+   "plan": {
+    "start": "Cédric Klapisch",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Cédric Klapisch",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Malaysia"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who founded Jaguar Cars?",
+   "gold": [
+    "Eugène Schneider"
+   ],
+   "answer": "Eugène Schneider",
+   "path": "route",
+   "plan": {
+    "start": "Jaguar Cars",
+    "steps": [
+     "founded by"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Jaguar Cars",
+     "step": "founded by",
+     "facts": 3,
+     "value": "Eugène Schneider"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is Sports Interactive associated with?",
+   "gold": [
+    "basketball"
+   ],
+   "answer": "basketball",
+   "path": "route",
+   "plan": {
+    "start": "Sports Interactive",
+    "steps": [
+     "associated sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Sports Interactive",
+     "step": "associated sport",
+     "facts": 2,
+     "value": "basketball"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which country was Sigur Rós created in?",
+   "gold": [
+    "Israel"
+   ],
+   "answer": "Israel",
+   "path": "fallback",
+   "plan": {
+    "start": "Sigur Rós",
+    "steps": [
+     "origin",
+     "country"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Sigur Rós",
+     "step": "origin",
+     "facts": 2,
+     "value": "Israel"
+    },
+    {
+     "entity": "Israel",
+     "step": "country",
+     "facts": 10,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which country was pesäpallo created in?",
+   "gold": [
+    "Philippines"
+   ],
+   "answer": "Asia",
+   "path": "route",
+   "plan": {
+    "start": "pesäpallo",
+    "steps": [
+     "origin",
+     "country"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "pesäpallo",
+     "step": "origin",
+     "facts": 3,
+     "value": "Philippines"
+    },
+    {
+     "entity": "Philippines",
+     "step": "country",
+     "facts": 5,
+     "value": "Asia"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who was Kinsey Millhone created by?",
+   "gold": [
+    "Sue Grafton"
+   ],
+   "answer": "Sue Grafton",
+   "path": "route",
+   "plan": {
+    "start": "Kinsey Millhone",
+    "steps": [
+     "created by"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Kinsey Millhone",
+     "step": "created by",
+     "facts": 1,
+     "value": "Sue Grafton"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Madame du Barry?",
+   "gold": [
+    "Great Britain"
+   ],
+   "answer": "Great Britain",
+   "path": "route",
+   "plan": {
+    "start": "Madame du Barry",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Madame du Barry",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Great Britain"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which language was The Thorn Birds written in?",
+   "gold": [
+    "French"
+   ],
+   "answer": "French",
+   "path": "route",
+   "plan": {
+    "start": "The Thorn Birds",
+    "steps": [
+     "language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "The Thorn Birds",
+     "step": "language",
+     "facts": 3,
+     "value": "French"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the head coach of Los Angeles FC?",
+   "gold": [
+    "Bob Bradley"
+   ],
+   "answer": "Bob Bradley",
+   "path": "route",
+   "plan": {
+    "start": "Los Angeles FC",
+    "steps": [
+     "head coach"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Los Angeles FC",
+     "step": "head coach",
+     "facts": 1,
+     "value": "Bob Bradley"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which company is Buick Regal produced by?",
+   "gold": [
+    "Aston Martin Lagonda"
+   ],
+   "answer": "Aston Martin Lagonda",
+   "path": "route",
+   "plan": {
+    "start": "Buick Regal",
+    "steps": [
+     "manufacturer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Buick Regal",
+     "step": "manufacturer",
+     "facts": 2,
+     "value": "Aston Martin Lagonda"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which religion is Natalie Portman affiliated with?",
+   "gold": [
+    "interdenominational organization"
+   ],
+   "answer": "interdenominational organization",
+   "path": "route",
+   "plan": {
+    "start": "Natalie Portman",
+    "steps": [
+     "religion"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Natalie Portman",
+     "step": "religion",
+     "facts": 5,
+     "value": "interdenominational organization"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who was Finnish created by?",
+   "gold": [
+    "Stirling Silliphanta"
+   ],
+   "answer": "Mikael Agricola",
+   "path": "fallback",
+   "plan": {
+    "start": "Finnish",
+    "steps": [
+     "language",
+     "created by"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Finnish",
+     "step": "language",
+     "facts": 11,
+     "value": "Stirling Silliphanta"
+    },
+    {
+     "entity": "Stirling Silliphanta",
+     "step": "created by",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What position does Artur Boruc play?",
+   "gold": [
+    "midfielder"
+   ],
+   "answer": "midfielder",
+   "path": "route",
+   "plan": {
+    "start": "Artur Boruc",
+    "steps": [
+     "position"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Artur Boruc",
+     "step": "position",
+     "facts": 2,
+     "value": "midfielder"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Ada Wong?",
+   "gold": [
+    "United States of America"
+   ],
+   "answer": "United States of America",
+   "path": "route",
+   "plan": {
+    "start": "Ada Wong",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Ada Wong",
+     "step": "country of citizenship",
+     "facts": 1,
+     "value": "United States of America"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is Lalu Prasad Yadav married to?",
+   "gold": [
+    "Goldust"
+   ],
+   "answer": "Goldust",
+   "path": "route",
+   "plan": {
+    "start": "Lalu Prasad Yadav",
+    "steps": [
+     "spouse"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Lalu Prasad Yadav",
+     "step": "spouse",
+     "facts": 2,
+     "value": "Goldust"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which company is Ford S-Max produced by?",
+   "gold": [
+    "Blue Origin"
+   ],
+   "answer": "Blue Origin",
+   "path": "route",
+   "plan": {
+    "start": "Ford S-Max",
+    "steps": [
+     "producer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Ford S-Max",
+     "step": "producer",
+     "facts": 2,
+     "value": "Blue Origin"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which country was Orkneyinga saga created in?",
+   "gold": [
+    "Iceland"
+   ],
+   "answer": "Iceland",
+   "path": "fallback",
+   "plan": {
+    "start": "Orkneyinga saga",
+    "steps": [
+     "origin",
+     "country"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Orkneyinga saga",
+     "step": "origin",
+     "facts": 1,
+     "value": "Iceland"
+    },
+    {
+     "entity": "Iceland",
+     "step": "country",
+     "facts": 5,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which sport is shooting guard associated with?",
+   "gold": [
+    "rugby"
+   ],
+   "answer": "basketball",
+   "path": "fallback",
+   "plan": {
+    "start": "shooting guard",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "shooting guard",
+     "step": "sport",
+     "facts": 6,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the country of citizenship of Henri Grégoire?",
+   "gold": [
+    "India"
+   ],
+   "answer": "India",
+   "path": "route",
+   "plan": {
+    "start": "Henri Grégoire",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Henri Grégoire",
+     "step": "country of citizenship",
+     "facts": 5,
+     "value": "India"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city was Constantine VII born in?",
+   "gold": [
+    "Constantinople"
+   ],
+   "answer": "Constantinople",
+   "path": "fallback",
+   "plan": {
+    "start": "Constantine VII",
+    "steps": [
+     "birth place",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Constantine VII",
+     "step": "birth place",
+     "facts": 2,
+     "value": "Constantinople"
+    },
+    {
+     "entity": "Constantinople",
+     "step": "city",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of Wilhelm von Humboldt?",
+   "gold": [
+    "Germany"
+   ],
+   "answer": "Germany",
+   "path": "route",
+   "plan": {
+    "start": "Wilhelm von Humboldt",
+    "steps": [
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Wilhelm von Humboldt",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Germany"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the name of the current head of the South Korea government?",
+   "gold": [
+    "Mauro Carlesse"
+   ],
+   "answer": "Moon Jae-in",
+   "path": "route",
+   "plan": {
+    "start": "South Korea",
+    "steps": [
+     "head of government"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "South Korea",
+     "step": "head of government",
+     "facts": 9,
+     "value": "Moon Jae-in"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What position does David Seaman play?",
+   "gold": [
+    "midfielder"
+   ],
+   "answer": "midfielder",
+   "path": "route",
+   "plan": {
+    "start": "David Seaman",
+    "steps": [
+     "position"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "David Seaman",
+     "step": "position",
+     "facts": 2,
+     "value": "midfielder"
+    }
+   ],
+   "correct": true
+  }
+ ]
+}

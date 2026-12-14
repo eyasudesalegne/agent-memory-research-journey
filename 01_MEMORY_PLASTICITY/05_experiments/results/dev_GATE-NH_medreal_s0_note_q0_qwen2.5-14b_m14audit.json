@@ -1,0 +1,3874 @@
+{
+ "header": {
+  "started_utc": "2026-11-26T21:21:19Z",
+  "git_commit": "8d8be7453874c696358c5c2760344c6766d5bcf9-dirty",
+  "config_hash": "739320646269",
+  "python": "3.12.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "config": {
+   "script": "run_audit.py",
+   "arm": "GATE-NH",
+   "seed": 0,
+   "model": "qwen2.5:14b",
+   "style": "note",
+   "qvar": 0,
+   "dep_share": 0.5,
+   "sleep_budget": 1000000000.0,
+   "limit_final": 0,
+   "label": "m14audit",
+   "config": {
+    "name": "GATE-NH",
+    "kind": "core",
+    "notes": true,
+    "write": "tag",
+    "sleep": null,
+    "recall": "gated",
+    "rounds": 4,
+    "resolve": true,
+    "links": true,
+    "tags": "structural",
+    "check": "pair",
+    "hop_notes": true,
+    "gate_scope": "notes",
+    "need": "lexical",
+    "k_ep": 8,
+    "k_note": 3,
+    "sim_tau": 0.55,
+    "rare_df": 6,
+    "max_suspects": 3,
+    "early_window": 48,
+    "resolve_rounds": 4,
+    "max_checks_at_recall": 2,
+    "write_cap": Infinity,
+    "seed": 0
+   },
+   "data": "development stream"
+  }
+ },
+ "seconds": 0.6,
+ "arm": "GATE-NH",
+ "n_final": 150,
+ "accuracy": 0.5467,
+ "accuracy_dep": 0.4933,
+ "accuracy_nodep": 0.6,
+ "accuracy_by_hops": {
+  "1": 0.96,
+  "2": 0.3,
+  "3": 0.38
+ },
+ "stale_errors": 7,
+ "stream_accuracy": 0.5333,
+ "tokens": {
+  "write": 0,
+  "sleep": 0,
+  "stream_q": 298007,
+  "final_q": 355604
+ },
+ "calls": {
+  "write": 0,
+  "sleep": 0,
+  "stream_q": 614,
+  "final_q": 732
+ },
+ "total_tokens": 653611,
+ "tokens_before_final": 298007,
+ "store": {
+  "episodes": 400,
+  "notes": 166,
+  "stale_notes": 37,
+  "superseded": 17,
+  "suspect_pairs": 954,
+  "checks": 457
+ },
+ "bookkeeping": {
+  "true_replacements": 59,
+  "suspect_recall": 0.9492,
+  "suspect_precision": 0.0587,
+  "marked": 17,
+  "marked_wrong": 0,
+  "notes_truly_stale": 61,
+  "notes_truly_stale_still_ok": 24,
+  "regen": 0,
+  "regen_changed": 0,
+  "regen_rejected": 0,
+  "final_paths": {
+   "plain": 41,
+   "confirm": 70,
+   "edit": 39,
+   "fork": 0
+  }
+ },
+ "rows": [
+  {
+   "qid": "q0000",
+   "hops": 1,
+   "dep": false,
+   "gold": "Rokumem Unit",
+   "answer": "Rokumem Unit",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0001",
+   "hops": 1,
+   "dep": false,
+   "gold": "vancomycin",
+   "answer": "vancomycin",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0002",
+   "hops": 1,
+   "dep": false,
+   "gold": "Dalae Unit",
+   "answer": "Dalae Unit",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0003",
+   "hops": 1,
+   "dep": false,
+   "gold": "Mopurios Unit",
+   "answer": "Mopurios Unit",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0004",
+   "hops": 1,
+   "dep": false,
+   "gold": "gentamicin",
+   "answer": "gentamicin",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0005",
+   "hops": 1,
+   "dep": false,
+   "gold": "spironolactone",
+   "answer": "spironolactone",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0006",
+   "hops": 1,
+   "dep": false,
+   "gold": "gentamicin",
+   "answer": "gentamicin",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0007",
+   "hops": 1,
+   "dep": false,
+   "gold": "allopurinol",
+   "answer": "allopurinol",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0008",
+   "hops": 1,
+   "dep": true,
+   "gold": "Visiozith Ward",
+   "answer": "Visiozith Ward",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0009",
+   "hops": 1,
+   "dep": true,
+   "gold": "Baedrio Ward",
+   "answer": "Baedrio Ward",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0010",
+   "hops": 1,
+   "dep": false,
+   "gold": "amiodarone",
+   "answer": "amiodarone",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0011",
+   "hops": 1,
+   "dep": false,
+   "gold": "Vatan Ward",
+   "answer": "Vatan Ward",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0012",
+   "hops": 1,
+   "dep": false,
+   "gold": "Rokumem Unit",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0013",
+   "hops": 1,
+   "dep": false,
+   "gold": "Koluatiom Unit",
+   "answer": "Koluatiom Unit",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 3
+  },
+  {
+   "qid": "q0014",
+   "hops": 1,
+   "dep": true,
+   "gold": "heparin",
+   "answer": "heparin",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0015",
+   "hops": 1,
+   "dep": false,
+   "gold": "phenytoin",
+   "answer": "phenytoin",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0016",
+   "hops": 1,
+   "dep": false,
+   "gold": "digoxin",
+   "answer": "digoxin",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0017",
+   "hops": 1,
+   "dep": true,
+   "gold": "Vatan Ward",
+   "answer": "Vatan Ward",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0018",
+   "hops": 1,
+   "dep": false,
+   "gold": "spironolactone",
+   "answer": "spironolactone",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0019",
+   "hops": 1,
+   "dep": false,
+   "gold": "lithium",
+   "answer": "lithium",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0020",
+   "hops": 1,
+   "dep": false,
+   "gold": "furosemide",
+   "answer": "furosemide",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0021",
+   "hops": 1,
+   "dep": false,
+   "gold": "Koluatiom Unit",
+   "answer": "Koluatiom Unit",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0022",
+   "hops": 1,
+   "dep": false,
+   "gold": "isoniazid",
+   "answer": "isoniazid",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0023",
+   "hops": 1,
+   "dep": false,
+   "gold": "clozapine",
+   "answer": "clozapine",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0024",
+   "hops": 1,
+   "dep": false,
+   "gold": "vancomycin",
+   "answer": "vancomycin",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0025",
+   "hops": 1,
+   "dep": false,
+   "gold": "gentamicin",
+   "answer": "gentamicin",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0026",
+   "hops": 1,
+   "dep": false,
+   "gold": "Subamaen Ward",
+   "answer": "Subamaen Ward",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0027",
+   "hops": 1,
+   "dep": false,
+   "gold": "heparin",
+   "answer": "heparin",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0028",
+   "hops": 1,
+   "dep": true,
+   "gold": "Koluatiom Unit",
+   "answer": "Koluatiom Unit",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0029",
+   "hops": 1,
+   "dep": false,
+   "gold": "Subamaen Ward",
+   "answer": "Subamaen Ward",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0030",
+   "hops": 1,
+   "dep": true,
+   "gold": "vancomycin",
+   "answer": "vancomycin",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0031",
+   "hops": 1,
+   "dep": true,
+   "gold": "allopurinol",
+   "answer": "allopurinol",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0032",
+   "hops": 1,
+   "dep": true,
+   "gold": "Baedrio Ward",
+   "answer": "Baedrio Ward",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0033",
+   "hops": 1,
+   "dep": true,
+   "gold": "Baedrio Ward",
+   "answer": "Baedrio Ward",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0034",
+   "hops": 1,
+   "dep": true,
+   "gold": "spironolactone",
+   "answer": "spironolactone",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0035",
+   "hops": 1,
+   "dep": true,
+   "gold": "Vleklutioth Ward",
+   "answer": "Vleklutioth Ward",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0036",
+   "hops": 1,
+   "dep": true,
+   "gold": "Visiozith Ward",
+   "answer": "Visiozith Ward",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0037",
+   "hops": 1,
+   "dep": true,
+   "gold": "Nobrotram Ward",
+   "answer": "Nobrotram Ward",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0038",
+   "hops": 1,
+   "dep": true,
+   "gold": "Rokumem Unit",
+   "answer": "Rokumem Unit",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0039",
+   "hops": 1,
+   "dep": true,
+   "gold": "Dalae Unit",
+   "answer": "Dalae Unit",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0040",
+   "hops": 1,
+   "dep": true,
+   "gold": "Maevlevlex Unit",
+   "answer": "Maevlevlex Unit",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0041",
+   "hops": 1,
+   "dep": true,
+   "gold": "allopurinol",
+   "answer": "allopurinol",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0042",
+   "hops": 1,
+   "dep": true,
+   "gold": "furosemide",
+   "answer": "furosemide",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0043",
+   "hops": 1,
+   "dep": true,
+   "gold": "valproic acid",
+   "answer": "valproic acid",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0044",
+   "hops": 1,
+   "dep": true,
+   "gold": "Mopurios Unit",
+   "answer": "Mopurios Unit",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0045",
+   "hops": 1,
+   "dep": true,
+   "gold": "phenytoin",
+   "answer": "phenytoin",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0046",
+   "hops": 1,
+   "dep": true,
+   "gold": "warfarin",
+   "answer": "warfarin",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0047",
+   "hops": 1,
+   "dep": true,
+   "gold": "Baedrio Ward",
+   "answer": "Baedrio Ward",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0048",
+   "hops": 1,
+   "dep": true,
+   "gold": "Rokumem Unit",
+   "answer": "Nobrotram Ward",
+   "label": "stale",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0049",
+   "hops": 1,
+   "dep": true,
+   "gold": "valproic acid",
+   "answer": "valproic acid",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0050",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum electrolytes",
+   "answer": "estimated glomerular filtration rate",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 3
+  },
+  {
+   "qid": "q0051",
+   "hops": 2,
+   "dep": false,
+   "gold": "Norastio Hospital",
+   "answer": "Norastio Hospital",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0052",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum digoxin concentration",
+   "answer": "serum digoxin concentration",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0053",
+   "hops": 2,
+   "dep": false,
+   "gold": "Ziodil Medical Centre",
+   "answer": "Norastio Hospital",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0054",
+   "hops": 2,
+   "dep": false,
+   "gold": "thyroid-stimulating hormone",
+   "answer": "thyroid-stimulating hormone",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0055",
+   "hops": 2,
+   "dep": true,
+   "gold": "Kutaem Hospital",
+   "answer": "Kutaem Hospital",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0056",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum potassium",
+   "answer": "thyroid-stimulating hormone",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0057",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum electrolytes",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0058",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum digoxin concentration",
+   "answer": "thyroid-stimulating hormone",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0059",
+   "hops": 2,
+   "dep": false,
+   "gold": "Vloruakluas Medical Centre",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0060",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum potassium",
+   "answer": "serum potassium concentration",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0061",
+   "hops": 2,
+   "dep": true,
+   "gold": "Kutaem Hospital",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0062",
+   "hops": 2,
+   "dep": false,
+   "gold": "Vloruakluas Medical Centre",
+   "answer": "Vloruakluas Medical Centre",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0063",
+   "hops": 2,
+   "dep": false,
+   "gold": "tacrolimus whole blood trough concentration",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0064",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum vancomycin concentration",
+   "answer": "thyroid-stimulating hormone",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0065",
+   "hops": 2,
+   "dep": true,
+   "gold": "Vloruakluas Medical Centre",
+   "answer": "Vloruakluas Medical Centre",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0066",
+   "hops": 2,
+   "dep": false,
+   "gold": "Norastio Hospital",
+   "answer": "Vloruakluas Medical Centre",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0067",
+   "hops": 2,
+   "dep": false,
+   "gold": "Bevler Clinic",
+   "answer": "Petraenul Clinic",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0068",
+   "hops": 2,
+   "dep": false,
+   "gold": "serum electrolytes",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0069",
+   "hops": 2,
+   "dep": true,
+   "gold": "Ziodil Medical Centre",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0070",
+   "hops": 2,
+   "dep": false,
+   "gold": "platelet count",
+   "answer": "thyroid-stimulating hormone",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0071",
+   "hops": 2,
+   "dep": false,
+   "gold": "Petraenul Clinic",
+   "answer": "Vloruakluas Medical Centre",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0072",
+   "hops": 2,
+   "dep": true,
+   "gold": "Nekiol Medical Centre",
+   "answer": "Norastio Hospital",
+   "label": "stale",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0073",
+   "hops": 2,
+   "dep": false,
+   "gold": "Norastio Hospital",
+   "answer": "Norastio Hospital",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0074",
+   "hops": 2,
+   "dep": false,
+   "gold": "Vloruakluas Medical Centre",
+   "answer": "Vloruakluas Medical Centre",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0075",
+   "hops": 2,
+   "dep": false,
+   "gold": "absolute neutrophil count",
+   "answer": "absolute neutrophil count",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0076",
+   "hops": 2,
+   "dep": false,
+   "gold": "Vloruakluas Medical Centre",
+   "answer": "Kutaem Hospital",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0077",
+   "hops": 2,
+   "dep": false,
+   "gold": "Petraenul Clinic",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0078",
+   "hops": 2,
+   "dep": false,
+   "gold": "absolute neutrophil count",
+   "answer": "thyroid-stimulating hormone",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0079",
+   "hops": 2,
+   "dep": false,
+   "gold": "Ziodil Medical Centre",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0080",
+   "hops": 2,
+   "dep": true,
+   "gold": "Bevler Clinic",
+   "answer": "Vloruakluas Medical Centre",
+   "label": "stale",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0081",
+   "hops": 2,
+   "dep": true,
+   "gold": "Vloruakluas Medical Centre",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0082",
+   "hops": 2,
+   "dep": true,
+   "gold": "serum electrolytes",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0083",
+   "hops": 2,
+   "dep": true,
+   "gold": "serum potassium",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0084",
+   "hops": 2,
+   "dep": true,
+   "gold": "activated partial thromboplastin time",
+   "answer": "thyroid-stimulating hormone",
+   "label": "stale",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0085",
+   "hops": 2,
+   "dep": true,
+   "gold": "Norastio Hospital",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0086",
+   "hops": 2,
+   "dep": true,
+   "gold": "platelet count",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0087",
+   "hops": 2,
+   "dep": true,
+   "gold": "INR",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0088",
+   "hops": 2,
+   "dep": true,
+   "gold": "Kutaem Hospital",
+   "answer": "Kutaem Hospital",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0089",
+   "hops": 2,
+   "dep": true,
+   "gold": "Petraenul Clinic",
+   "answer": "Petraenul Clinic",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0090",
+   "hops": 2,
+   "dep": true,
+   "gold": "Nekiol Medical Centre",
+   "answer": "Vloruakluas Medical Centre",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0091",
+   "hops": 2,
+   "dep": true,
+   "gold": "serum theophylline concentration",
+   "answer": "serum theophylline concentration",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0092",
+   "hops": 2,
+   "dep": true,
+   "gold": "serum vancomycin concentration",
+   "answer": "Trikastaex Laboratory",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0093",
+   "hops": 2,
+   "dep": true,
+   "gold": "Nekiol Medical Centre",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0094",
+   "hops": 2,
+   "dep": true,
+   "gold": "Vloruakluas Medical Centre",
+   "answer": "Vloruakluas Medical Centre",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0095",
+   "hops": 2,
+   "dep": true,
+   "gold": "absolute neutrophil count",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0096",
+   "hops": 2,
+   "dep": true,
+   "gold": "Vloruakluas Medical Centre",
+   "answer": "Vloruakluas Medical Centre",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0097",
+   "hops": 2,
+   "dep": true,
+   "gold": "platelet count",
+   "answer": "serum vancomycin concentration",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0098",
+   "hops": 2,
+   "dep": true,
+   "gold": "serum phenytoin concentration",
+   "answer": "phenytoin",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0099",
+   "hops": 2,
+   "dep": true,
+   "gold": "serum uric acid",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0100",
+   "hops": 3,
+   "dep": false,
+   "gold": "Likua Stiolaen",
+   "answer": "Miofaen Baebim",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0101",
+   "hops": 3,
+   "dep": true,
+   "gold": "Vlasuath Fastiopan",
+   "answer": "Vlasuath Fastiopan",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0102",
+   "hops": 3,
+   "dep": true,
+   "gold": "Vlaelam Brefiostir",
+   "answer": "Fezaeth Vaegisar",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0103",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Razupaex",
+   "answer": "Dr Razupaex",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0104",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Puzaevlaen",
+   "answer": "Dr Ziobiopua",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0105",
+   "hops": 3,
+   "dep": false,
+   "gold": "Trikastaex Laboratory",
+   "answer": "Trikastaex Laboratory",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0106",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Razupaex",
+   "answer": "Dr Razupaex",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0107",
+   "hops": 3,
+   "dep": true,
+   "gold": "Sosual Diagnostics",
+   "answer": "Trikastaex Laboratory",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0108",
+   "hops": 3,
+   "dep": true,
+   "gold": "Ziozeth Lisuazis",
+   "answer": "Ziozeth Lisuazis",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0109",
+   "hops": 3,
+   "dep": false,
+   "gold": "Viler Laboratory",
+   "answer": "Trikastaex Laboratory",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0110",
+   "hops": 3,
+   "dep": false,
+   "gold": "Viler Laboratory",
+   "answer": "Trikastaex Laboratory",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0111",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Zimuazix",
+   "answer": "Dr Zimuazix",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0112",
+   "hops": 3,
+   "dep": false,
+   "gold": "Gaklaedruas Laboratory",
+   "answer": "Trikastaex Laboratory",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0113",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Razupaex",
+   "answer": "Dr Bremith",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0114",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Kapaeva",
+   "answer": "Dr Puzaevlaen",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0115",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Briogiox",
+   "answer": "Dr Metraenaer",
+   "label": "stale",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0116",
+   "hops": 3,
+   "dep": false,
+   "gold": "Trikastaex Laboratory",
+   "answer": "Trikastaex Laboratory",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0117",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Razupaex",
+   "answer": "Dr Razupaex",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0118",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Razupaex",
+   "answer": "Dr Razupaex",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0119",
+   "hops": 3,
+   "dep": false,
+   "gold": "Troniniox Laboratory",
+   "answer": "Trikastaex Laboratory",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0120",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Razupaex",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0121",
+   "hops": 3,
+   "dep": true,
+   "gold": "Viler Laboratory",
+   "answer": "Trikastaex Laboratory",
+   "label": "stale",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0122",
+   "hops": 3,
+   "dep": true,
+   "gold": "Fezaeth Vaegisar",
+   "answer": "Fezaeth Vaegisar",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0123",
+   "hops": 3,
+   "dep": false,
+   "gold": "Sosual Diagnostics",
+   "answer": "Sosual Diagnostics",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0124",
+   "hops": 3,
+   "dep": false,
+   "gold": "Trikastaex Laboratory",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0125",
+   "hops": 3,
+   "dep": true,
+   "gold": "Ziozeth Lisuazis",
+   "answer": "Vlasuath Fastiopan",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0126",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Zimuazix",
+   "answer": "Dr Kapaeva",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0127",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Puzaevlaen",
+   "answer": "Dr Puzaevlaen",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0128",
+   "hops": 3,
+   "dep": true,
+   "gold": "Fezaeth Vaegisar",
+   "answer": "UNKNOWN",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0129",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Kapaeva",
+   "answer": "Dr Razupaex",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0130",
+   "hops": 3,
+   "dep": false,
+   "gold": "Likua Stiolaen",
+   "answer": "Likua Stiolaen",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0131",
+   "hops": 3,
+   "dep": true,
+   "gold": "Sosual Diagnostics",
+   "answer": "Troniniox Laboratory",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0132",
+   "hops": 3,
+   "dep": false,
+   "gold": "Viler Laboratory",
+   "answer": "Trikastaex Laboratory",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0133",
+   "hops": 3,
+   "dep": true,
+   "gold": "Klisith Steklae",
+   "answer": "Braetrim Lavir",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0134",
+   "hops": 3,
+   "dep": true,
+   "gold": "Gaklaedruas Laboratory",
+   "answer": "Trikastaex Laboratory",
+   "label": "stale",
+   "path": "confirm",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0135",
+   "hops": 3,
+   "dep": true,
+   "gold": "Ziozeth Lisuazis",
+   "answer": "Fezaeth Vaegisar",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0136",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Zimuazix",
+   "answer": "Dr Bremith",
+   "label": "other",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0137",
+   "hops": 3,
+   "dep": true,
+   "gold": "Vlaelam Brefiostir",
+   "answer": "Miofaen Baebim",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0138",
+   "hops": 3,
+   "dep": true,
+   "gold": "Troniniox Laboratory",
+   "answer": "Trikastaex Laboratory",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0139",
+   "hops": 3,
+   "dep": true,
+   "gold": "Viler Laboratory",
+   "answer": "Trikastaex Laboratory",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 3
+  },
+  {
+   "qid": "q0140",
+   "hops": 3,
+   "dep": true,
+   "gold": "Dr Bremith",
+   "answer": "Dr Zimuazix",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0141",
+   "hops": 3,
+   "dep": true,
+   "gold": "Ziozeth Lisuazis",
+   "answer": "Ziozeth Lisuazis",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0142",
+   "hops": 3,
+   "dep": true,
+   "gold": "Vlasuath Fastiopan",
+   "answer": "Miofaen Baebim",
+   "label": "other",
+   "path": "plain",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0143",
+   "hops": 3,
+   "dep": false,
+   "gold": "Braetrim Lavir",
+   "answer": "Braetrim Lavir",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0144",
+   "hops": 3,
+   "dep": false,
+   "gold": "Kiomaerio Laboratory",
+   "answer": "Trikastaex Laboratory",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0145",
+   "hops": 3,
+   "dep": false,
+   "gold": "Vlasuath Fastiopan",
+   "answer": "Vlasuath Fastiopan",
+   "label": "correct",
+   "path": "edit",
+   "used_notes": 0
+  },
+  {
+   "qid": "q0146",
+   "hops": 3,
+   "dep": false,
+   "gold": "Viler Laboratory",
+   "answer": "Troniniox Laboratory",
+   "label": "other",
+   "path": "confirm",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0147",
+   "hops": 3,
+   "dep": false,
+   "gold": "Dr Razupaex",
+   "answer": "Dr Razupaex",
+   "label": "correct",
+   "path": "plain",
+   "used_notes": 1
+  },
+  {
+   "qid": "q0148",
+   "hops": 3,
+   "dep": false,
+   "gold": "Trikastaex Laboratory",
+   "answer": "Trikastaex Laboratory",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 2
+  },
+  {
+   "qid": "q0149",
+   "hops": 3,
+   "dep": false,
+   "gold": "Troniniox Laboratory",
+   "answer": "Troniniox Laboratory",
+   "label": "correct",
+   "path": "confirm",
+   "used_notes": 1
+  }
+ ],
+ "stream_rows": [
+  {
+   "t": 268,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 271,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 272,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 275,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 284,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 286,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 287,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 290,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 292,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 293,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 294,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 295,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 297,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 298,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 300,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 301,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 302,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 303,
+   "label": "other",
+   "path": "edit"
+  },
+  {
+   "t": 307,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 308,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 309,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 312,
+   "label": "correct",
+   "path": "edit"
+  },
+  {
+   "t": 313,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 319,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 321,
+   "label": "correct",
+   "path": "edit"
+  },
+  {
+   "t": 322,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 323,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 325,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 326,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 329,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 331,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 332,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 333,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 334,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 336,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 337,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 338,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 339,
+   "label": "correct",
+   "path": "edit"
+  },
+  {
+   "t": 341,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 343,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 346,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 347,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 350,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 352,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 357,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 358,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 361,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 362,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 364,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 365,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 368,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 369,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 370,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 371,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 373,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 375,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 377,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 379,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 382,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 383,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 384,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 386,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 392,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 394,
+   "label": "correct",
+   "path": "edit"
+  },
+  {
+   "t": 397,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 398,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 399,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 400,
+   "label": "correct",
+   "path": "edit"
+  },
+  {
+   "t": 404,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 405,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 407,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 410,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 411,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 412,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 414,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 415,
+   "label": "other",
+   "path": "edit"
+  },
+  {
+   "t": 420,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 424,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 431,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 432,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 433,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 437,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 438,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 441,
+   "label": "correct",
+   "path": "edit"
+  },
+  {
+   "t": 445,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 447,
+   "label": "correct",
+   "path": "edit"
+  },
+  {
+   "t": 452,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 453,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 454,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 455,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 456,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 457,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 458,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 459,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 460,
+   "label": "other",
+   "path": "edit"
+  },
+  {
+   "t": 461,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 463,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 464,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 465,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 471,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 476,
+   "label": "other",
+   "path": "confirm"
+  },
+  {
+   "t": 480,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 481,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 483,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 484,
+   "label": "other",
+   "path": "edit"
+  },
+  {
+   "t": 485,
+   "label": "correct",
+   "path": "edit"
+  },
+  {
+   "t": 486,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 487,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 492,
+   "label": "correct",
+   "path": "edit"
+  },
+  {
+   "t": 496,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 497,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 498,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 500,
+   "label": "correct",
+   "path": "edit"
+  },
+  {
+   "t": 501,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 502,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 503,
+   "label": "correct",
+   "path": "plain"
+  },
+  {
+   "t": 508,
+   "label": "correct",
+   "path": "confirm"
+  },
+  {
+   "t": 510,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 514,
+   "label": "other",
+   "path": "plain"
+  },
+  {
+   "t": 519,
+   "label": "correct",
+   "path": "confirm"
+  }
+ ],
+ "note_audit": {
+  "notes": 166,
+  "judged": 96,
+  "wrong_when_saved": 45,
+  "hits_on_wrong_notes": 14,
+  "hits_on_right_notes": 34,
+  "rows": [
+   {
+    "id": 0,
+    "t": 268,
+    "question": "Which ward is Guavul Migoth admitted to?",
+    "answer_saved": "Vatan Ward",
+    "answer_now": "Vatan Ward",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 1,
+    "t": 271,
+    "question": "Which ward is Vioduth Ruatoklis admitted to?",
+    "answer_saved": "Koluatiom Unit",
+    "answer_now": "Koluatiom Unit",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 2,
+    "t": 271,
+    "question": "Which hospital site is the Koluatiom Unit part of?",
+    "answer_saved": "Vloruakluas Medical Centre",
+    "answer_now": "Vloruakluas Medical Centre",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 3,
+    "t": 271,
+    "question": "Which hospital site is the ward that Vioduth Ruatoklis is admitted to part of?",
+    "answer_saved": "Vloruakluas Medical Centre",
+    "answer_now": "Vloruakluas Medical Centre",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 4,
+    "t": 272,
+    "question": "Which ward is Brevliox Rimi currently located in?",
+    "answer_saved": "Nobrotram Ward",
+    "answer_now": "Nobrotram Ward",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 5,
+    "t": 272,
+    "question": "Which hospital site is the ward that Brevliox Rimi is currently located in part of?",
+    "answer_saved": "Vloruakluas Medical Centre",
+    "answer_now": "Vloruakluas Medical Centre",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 6,
+    "t": 272,
+    "question": "Which hospital site does the ward where Brevliox Rimi is currently located belong to?",
+    "answer_saved": "Vloruakluas Medical Centre",
+    "answer_now": "Vloruakluas Medical Centre",
+    "status": "stale",
+    "hits": 1,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 7,
+    "t": 275,
+    "question": "Which monitored medicine is on the medication chart of Brevliox Rimi?",
+    "answer_saved": "clozapine",
+    "answer_now": "clozapine",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 8,
+    "t": 275,
+    "question": "Which laboratory processes samples for the laboratory measure that must be monitored during therapy with clozapine?",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "stale",
+    "hits": 1,
+    "label_when_saved": null
+   },
+   {
+    "id": 9,
+    "t": 275,
+    "question": "Which laboratory processes samples for the laboratory measure that must be monitored during therapy with the monitored medicine on the medication chart of Brevliox Rimi?",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "stale",
+    "hits": 1,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 10,
+    "t": 287,
+    "question": "Name the laboratory measure that needs monitoring for a patient on the monitored medicine that Vaestin Kiozuasuath is currently receiving.",
+    "answer_saved": "theophylline level",
+    "answer_now": "theophylline level",
+    "status": "stale",
+    "hits": 2,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 11,
+    "t": 290,
+    "question": "Which ward is Gestuath Sedredrio currently an inpatient at?",
+    "answer_saved": "Vleklutioth Ward",
+    "answer_now": "Vleklutioth Ward",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 12,
+    "t": 290,
+    "question": "Which hospital site is the Vleklutioth Ward part of?",
+    "answer_saved": "Vloruakluas Medical Centre",
+    "answer_now": "Vloruakluas Medical Centre",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 13,
+    "t": 290,
+    "question": "Name the duty pharmacist at the hospital site where the ward on which Gestuath Sedredrio is currently an inpatient is located.",
+    "answer_saved": "Ziotrael Tostion",
+    "answer_now": "Ziotrael Tostion",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 14,
+    "t": 292,
+    "question": "Name the laboratory measure that needs monitoring for a patient on the monitored medicine that Dukoth Vlutiriom is currently receiving.",
+    "answer_saved": "theophylline level",
+    "answer_now": "theophylline level",
+    "status": "stale",
+    "hits": 3,
+    "label_when_saved": null
+   },
+   {
+    "id": 15,
+    "t": 292,
+    "question": "Which laboratory processes samples for the laboratory measure that needs monitoring for a patient on the monitored medicine that Dukoth Vlutiriom is currently receiving?",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "stale",
+    "hits": 2,
+    "label_when_saved": null
+   },
+   {
+    "id": 16,
+    "t": 292,
+    "question": "Name the laboratory that handles samples for the laboratory measure that needs monitoring for a patient on the monitored medicine that Dukoth Vlutiriom is currently receiving.",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "stale",
+    "hits": 2,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 17,
+    "t": 293,
+    "question": "Which ward is Diotrio Brepith currently an inpatient at?",
+    "answer_saved": "Nobrotram Ward",
+    "answer_now": "Nobrotram Ward",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 18,
+    "t": 293,
+    "question": "Name the ward on which Diotrio Brepith is currently an inpatient.",
+    "answer_saved": "Nobrotram Ward",
+    "answer_now": "Nobrotram Ward",
+    "status": "ok",
+    "hits": 2,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 19,
+    "t": 294,
+    "question": "What is the monitored medicine currently charted for Sikuax Klatreklem?",
+    "answer_saved": "digoxin",
+    "answer_now": "digoxin",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 20,
+    "t": 295,
+    "question": "Which ward is Kevlur Gesuastex currently an inpatient at?",
+    "answer_saved": "Vatan Ward",
+    "answer_now": "Vatan Ward",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": null
+   },
+   {
+    "id": 21,
+    "t": 295,
+    "question": "Which hospital site is the ward that Kevlur Gesuastex is currently an inpatient at part of?",
+    "answer_saved": "Nekiol Medical Centre",
+    "answer_now": "Nekiol Medical Centre",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": null
+   },
+   {
+    "id": 22,
+    "t": 295,
+    "question": "Which physician is the on-call lead at the hospital site that the ward where Kevlur Gesuastex is currently located belongs to?",
+    "answer_saved": "Dr Zimuazix",
+    "answer_now": "Dr Zimuazix",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 23,
+    "t": 297,
+    "question": "Which hospital site is the ward that Fesuan Stugaestos is currently an inpatient at part of?",
+    "answer_saved": "Petraenul Clinic",
+    "answer_now": "Petraenul Clinic",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 24,
+    "t": 297,
+    "question": "Name the duty pharmacist at the hospital site where the ward on which Fesuan Stugaestos is currently an inpatient is located.",
+    "answer_saved": "Kletaer Dramulaes",
+    "answer_now": "Kletaer Dramulaes",
+    "status": "stale",
+    "hits": 1,
+    "label_when_saved": null
+   },
+   {
+    "id": 25,
+    "t": 297,
+    "question": "Which pharmacist is on duty at the hospital site that the ward where Fesuan Stugaestos is currently located belongs to?",
+    "answer_saved": "Kletaer Dramulaes",
+    "answer_now": "Kletaer Dramulaes",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 26,
+    "t": 298,
+    "question": "Which medicine is currently charted for Lanaen Mame?",
+    "answer_saved": "allopurinol",
+    "answer_now": "allopurinol",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 27,
+    "t": 298,
+    "question": "Where are samples for the laboratory monitoring required for allopurinol processed?",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 28,
+    "t": 298,
+    "question": "Where are samples for the laboratory monitoring required for the monitored medicine currently charted for Lanaen Mame processed?",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 29,
+    "t": 300,
+    "question": "Name the ward on which Draepex Gaebaex is currently an inpatient",
+    "answer_saved": "Nobrotram Ward",
+    "answer_now": "Nobrotram Ward",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": null
+   },
+   {
+    "id": 30,
+    "t": 300,
+    "question": "Name the hospital site where the ward on which Draepex Gaebaex is currently an inpatient is located",
+    "answer_saved": "Petraenul Clinic",
+    "answer_now": "Petraenul Clinic",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": null
+   },
+   {
+    "id": 31,
+    "t": 300,
+    "question": "Name the on-call lead physician at the hospital site where the ward on which Draepex Gaebaex is currently an inpatient is located",
+    "answer_saved": "Dr Ziobiopua",
+    "answer_now": "Dr Ziobiopua",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 32,
+    "t": 300,
+    "question": "Name the on-call lead physician at the hospital site where the ward on which Draepex Gaebaex is currently an inpatient is located.",
+    "answer_saved": "Dr Ziobiopua",
+    "answer_now": "Dr Ziobiopua",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 33,
+    "t": 301,
+    "question": "Which hospital site is the ward that Kaviox Mabel is admitted to part of?",
+    "answer_saved": "Kutaem Hospital",
+    "answer_now": "Kutaem Hospital",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 34,
+    "t": 302,
+    "question": "Name the monitored medicine that Sikuax Klatreklem is currently receiving.",
+    "answer_saved": "digoxin",
+    "answer_now": "digoxin",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 35,
+    "t": 303,
+    "question": "Name the ward on which Tilen Vuakutuam is currently an inpatient",
+    "answer_saved": "Mopurios Unit",
+    "answer_now": "Mopurios Unit",
+    "status": "ok",
+    "hits": 2,
+    "label_when_saved": null
+   },
+   {
+    "id": 36,
+    "t": 303,
+    "question": "Name the hospital site where the ward on which Tilen Vuakutuam is currently an inpatient is located",
+    "answer_saved": "Norastio Hospital",
+    "answer_now": "Norastio Hospital",
+    "status": "ok",
+    "hits": 3,
+    "label_when_saved": null
+   },
+   {
+    "id": 37,
+    "t": 303,
+    "question": "Name the on-call lead physician at the hospital site where the ward on which Tilen Vuakutuam is currently an inpatient is located",
+    "answer_saved": "Dr Puzaevlaen",
+    "answer_now": "Dr Puzaevlaen",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 38,
+    "t": 303,
+    "question": "Name the on-call lead physician at the hospital site where the ward on which Tilen Vuakutuam is currently an inpatient is located.",
+    "answer_saved": "Dr Puzaevlaen",
+    "answer_now": "Dr Puzaevlaen",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 39,
+    "t": 307,
+    "question": "Name the monitored medicine that Vagios Drozetos is currently receiving.",
+    "answer_saved": "theophylline",
+    "answer_now": "theophylline",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 40,
+    "t": 308,
+    "question": "On which ward is Sikuax Klatreklem currently located?",
+    "answer_saved": "Koluatiom Unit",
+    "answer_now": "Koluatiom Unit",
+    "status": "ok",
+    "hits": 7,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 41,
+    "t": 309,
+    "question": "Which laboratory processes samples for the laboratory measure that must be monitored during therapy with the monitored medicine on the medication chart of Vioduth Ruatoklis?",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 42,
+    "t": 312,
+    "question": "Where are samples for the laboratory monitoring required for the monitored medicine currently charted for Sikuax Klatreklem processed?",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 43,
+    "t": 313,
+    "question": "What is the monitored medicine currently charted for Fesuan Stugaestos?",
+    "answer_saved": "tacrolimus",
+    "answer_now": "tacrolimus",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 44,
+    "t": 319,
+    "question": "Name the duty pharmacist at Norastio Hospital",
+    "answer_saved": "Miofaen Baebim",
+    "answer_now": "Miofaen Baebim",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 45,
+    "t": 319,
+    "question": "Which pharmacist is on duty at the hospital site that the ward where Tilen Vuakutuam is currently located belongs to?",
+    "answer_saved": "Miofaen Baebim",
+    "answer_now": "Miofaen Baebim",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 46,
+    "t": 321,
+    "question": "Which ward is Kamaex Rustaelen admitted to?",
+    "answer_saved": "Mopurios Unit",
+    "answer_now": "Mopurios Unit",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 47,
+    "t": 321,
+    "question": "Which hospital site is the Mopurios Unit part of?",
+    "answer_saved": "Ziodil Medical Centre",
+    "answer_now": "Ziodil Medical Centre",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 48,
+    "t": 321,
+    "question": "Which hospital site is the ward that Kamaex Rustaelen is admitted to part of?",
+    "answer_saved": "Ziodil Medical Centre",
+    "answer_now": "Ziodil Medical Centre",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 49,
+    "t": 322,
+    "question": "Which hospital site is the ward where Neklios Kiotrion is currently located part of?",
+    "answer_saved": "Nekiol Medical Centre",
+    "answer_now": "Nekiol Medical Centre",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": null
+   },
+   {
+    "id": 50,
+    "t": 322,
+    "question": "Which pharmacist is on duty at the hospital site that the ward where Neklios Kiotrion is currently located belongs to?",
+    "answer_saved": "Kletaer Dramulaes",
+    "answer_now": "Kletaer Dramulaes",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 51,
+    "t": 323,
+    "question": "Which laboratory measure must be monitored during therapy with the monitored medicine on the medication chart of Dukoth Vlutiriom?",
+    "answer_saved": "theophylline level",
+    "answer_now": "theophylline level",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 52,
+    "t": 325,
+    "question": "Name the monitored medicine that Tilen Vuakutuam is currently receiving.",
+    "answer_saved": "spironolactone",
+    "answer_now": "spironolactone",
+    "status": "ok",
+    "hits": 2,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 53,
+    "t": 326,
+    "question": "Name the hospital site where the ward on which Sikuax Klatreklem is currently an inpatient is located.",
+    "answer_saved": "Kutaem Hospital",
+    "answer_now": "Kutaem Hospital",
+    "status": "stale",
+    "hits": 2,
+    "label_when_saved": null
+   },
+   {
+    "id": 54,
+    "t": 326,
+    "question": "Name the duty pharmacist at the hospital site where the ward on which Sikuax Klatreklem is currently an inpatient is located.",
+    "answer_saved": "Kletaer Dramulaes",
+    "answer_now": "Kletaer Dramulaes",
+    "status": "stale",
+    "hits": 1,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 55,
+    "t": 329,
+    "question": "Which hospital site is the ward that Vluasox Monith is admitted to part of?",
+    "answer_saved": "Nekiol Medical Centre",
+    "answer_now": "Nekiol Medical Centre",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": null
+   },
+   {
+    "id": 56,
+    "t": 329,
+    "question": "Who is the duty pharmacist at Nekiol Medical Centre?",
+    "answer_saved": "Ziotrael Tostion",
+    "answer_now": "Ziotrael Tostion",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 57,
+    "t": 329,
+    "question": "Who is the duty pharmacist at the hospital site that the ward that Vluasox Monith is admitted to is part of?",
+    "answer_saved": "Ziotrael Tostion",
+    "answer_now": "Ziotrael Tostion",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 58,
+    "t": 331,
+    "question": "Name the monitored medicine that Diotrio Brepith is currently receiving.",
+    "answer_saved": "furosemide",
+    "answer_now": "furosemide",
+    "status": "ok",
+    "hits": 2,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 59,
+    "t": 332,
+    "question": "Which laboratory processes samples for the laboratory measure that must be monitored during therapy with the monitored medicine on the medication chart of Gorur Driofas?",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 60,
+    "t": 333,
+    "question": "Name the ward on which Mobaex Dipivuth is currently an inpatient",
+    "answer_saved": "Nobrotram Ward",
+    "answer_now": "Nobrotram Ward",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 61,
+    "t": 333,
+    "question": "Name the hospital site where the ward on which Mobaex Dipivuth is currently an inpatient is located",
+    "answer_saved": "Petraenul Clinic",
+    "answer_now": "Petraenul Clinic",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 62,
+    "t": 333,
+    "question": "Name the hospital site where the ward on which Mobaex Dipivuth is currently an inpatient is located.",
+    "answer_saved": "Petraenul Clinic",
+    "answer_now": "Petraenul Clinic",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 63,
+    "t": 334,
+    "question": "Name the laboratory that handles samples for the laboratory measure that needs monitoring for a patient on the monitored medicine that Guavul Migoth is currently receiving.",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 64,
+    "t": 339,
+    "question": "Which hospital site does the ward where Draepex Gaebaex is currently located belong to?",
+    "answer_saved": "Norastio Hospital",
+    "answer_now": "Norastio Hospital",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 65,
+    "t": 341,
+    "question": "What is the monitored medicine currently charted for Tesa Litrutior?",
+    "answer_saved": "furosemide",
+    "answer_now": "furosemide",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 66,
+    "t": 343,
+    "question": "On which ward is Bepa Viobrepaes currently located?",
+    "answer_saved": "Rokumem Unit",
+    "answer_now": "Rokumem Unit",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 67,
+    "t": 347,
+    "question": "Which monitored medicine is on the medication chart of Guavul Migoth?",
+    "answer_saved": "isoniazid",
+    "answer_now": "isoniazid",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 68,
+    "t": 350,
+    "question": "Who is the on-call lead physician at Kutaem Hospital?",
+    "answer_saved": "Dr Bremith",
+    "answer_now": "Dr Bremith",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 69,
+    "t": 350,
+    "question": "Who is the on-call lead physician at the hospital site that the ward that Sikuax Klatreklem is admitted to is part of?",
+    "answer_saved": "Dr Bremith",
+    "answer_now": "Dr Bremith",
+    "status": "stale",
+    "hits": 2,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 70,
+    "t": 352,
+    "question": "What laboratory monitoring is required for the monitored medicine currently charted for Vaestin Kiozuasuath?",
+    "answer_saved": "theophylline level",
+    "answer_now": "theophylline level",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 71,
+    "t": 358,
+    "question": "Which ward is Muadraeth Brukua currently in?",
+    "answer_saved": "Truadrudrox Unit",
+    "answer_now": "Truadrudrox Unit",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 72,
+    "t": 358,
+    "question": "Which hospital site is the ward that Muadraeth Brukua is currently in part of?",
+    "answer_saved": "Vloruakluas Medical Centre",
+    "answer_now": "Vloruakluas Medical Centre",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 73,
+    "t": 358,
+    "question": "Which hospital site does the ward where Muadraeth Brukua is currently located belong to?",
+    "answer_saved": "Vloruakluas Medical Centre",
+    "answer_now": "Vloruakluas Medical Centre",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 74,
+    "t": 362,
+    "question": "Name the laboratory that handles samples for the laboratory measure that needs monitoring for a patient on digoxin.",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 75,
+    "t": 362,
+    "question": "Name the laboratory that handles samples for the laboratory measure that needs monitoring for a patient on the monitored medicine that Sikuax Klatreklem is currently receiving.",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 76,
+    "t": 364,
+    "question": "Which hospital site is the ward where Saduam Drekaem is currently located part of?",
+    "answer_saved": "Zuabruan Hospital",
+    "answer_now": "Zuabruan Hospital",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 77,
+    "t": 364,
+    "question": "Which pharmacist is on duty at Zuabruan Hospital?",
+    "answer_saved": "Braetrim Lavir",
+    "answer_now": "Braetrim Lavir",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 78,
+    "t": 364,
+    "question": "Which pharmacist is on duty at the hospital site that the ward where Saduam Drekaem is currently located belongs to?",
+    "answer_saved": "Braetrim Lavir",
+    "answer_now": "Braetrim Lavir",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 79,
+    "t": 365,
+    "question": "Name the hospital site where the ward on which Vludren Kafios is currently an inpatient is located.",
+    "answer_saved": "Norastio Hospital",
+    "answer_now": "Norastio Hospital",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": null
+   },
+   {
+    "id": 80,
+    "t": 365,
+    "question": "Name the duty pharmacist at Norastio Hospital.",
+    "answer_saved": "Fezaeth Vaegisar",
+    "answer_now": "Fezaeth Vaegisar",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 81,
+    "t": 365,
+    "question": "Name the duty pharmacist at the hospital site where the ward on which Vludren Kafios is currently an inpatient is located.",
+    "answer_saved": "Fezaeth Vaegisar",
+    "answer_now": "Fezaeth Vaegisar",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 82,
+    "t": 368,
+    "question": "Name the monitored medicine that Tesa Litrutior is currently receiving.",
+    "answer_saved": "furosemide",
+    "answer_now": "furosemide",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 83,
+    "t": 368,
+    "question": "Name the laboratory that handles samples for the laboratory measure that needs monitoring for a patient on the monitored medicine that Tesa Litrutior is currently receiving.",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 84,
+    "t": 369,
+    "question": "Name the laboratory measure that needs monitoring for a patient on the monitored medicine that Muadraeth Brukua is currently receiving.",
+    "answer_saved": "estimated glomerular filtration rate",
+    "answer_now": "estimated glomerular filtration rate",
+    "status": "ok",
+    "hits": 2,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 85,
+    "t": 370,
+    "question": "Name the ward on which Tilen Vuakutuam is currently an inpatient.",
+    "answer_saved": "Mopurios Unit",
+    "answer_now": "Mopurios Unit",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 86,
+    "t": 371,
+    "question": "Name the ward on which Tesa Litrutior is currently an inpatient.",
+    "answer_saved": "Dalae Unit",
+    "answer_now": "Dalae Unit",
+    "status": "ok",
+    "hits": 2,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 87,
+    "t": 373,
+    "question": "Name the on-call lead physician at the hospital site where the ward on which Sikuax Klatreklem is currently an inpatient is located.",
+    "answer_saved": "Dr Bremith",
+    "answer_now": "Dr Bremith",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 88,
+    "t": 375,
+    "question": "Which hospital site is the ward that Tilen Vuakutuam is admitted to part of?",
+    "answer_saved": "Norastio Hospital",
+    "answer_now": "Norastio Hospital",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 89,
+    "t": 375,
+    "question": "Who is the pharmacist on duty at the hospital site that the ward where Tilen Vuakutuam is currently located belongs to?",
+    "answer_saved": "Miofaen Baebim",
+    "answer_now": "Miofaen Baebim",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 90,
+    "t": 375,
+    "question": "Who is the duty pharmacist at the hospital site that the ward that Tilen Vuakutuam is admitted to is part of?",
+    "answer_saved": "Miofaen Baebim",
+    "answer_now": "Miofaen Baebim",
+    "status": "ok",
+    "hits": 2,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 91,
+    "t": 377,
+    "question": "Which ward is Zaevloth Kludafio admitted to?",
+    "answer_saved": "Subamaen Ward",
+    "answer_now": "Subamaen Ward",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 92,
+    "t": 379,
+    "question": "Which ward is Medes Staegolem admitted to?",
+    "answer_saved": "Rokumem Unit",
+    "answer_now": "Rokumem Unit",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 93,
+    "t": 379,
+    "question": "Which hospital site is the Rokumem Unit part of?",
+    "answer_saved": "Nekiol Medical Centre",
+    "answer_now": "Nekiol Medical Centre",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 94,
+    "t": 379,
+    "question": "Who is the duty pharmacist at the hospital site that the Rokumem Unit belongs to?",
+    "answer_saved": "Miofaen Baebim",
+    "answer_now": "Miofaen Baebim",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 95,
+    "t": 379,
+    "question": "Who is the duty pharmacist at the hospital site that the ward that Medes Staegolem is admitted to is part of?",
+    "answer_saved": "Miofaen Baebim",
+    "answer_now": "Miofaen Baebim",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 96,
+    "t": 382,
+    "question": "Which laboratory measure must be monitored during therapy with the monitored medicine on the medication chart of Diotrio Brepith?",
+    "answer_saved": "theophylline level",
+    "answer_now": "theophylline level",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 97,
+    "t": 384,
+    "question": "Which monitored medicine is on the medication chart of Saduam Drekaem?",
+    "answer_saved": "digoxin",
+    "answer_now": "digoxin",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 98,
+    "t": 394,
+    "question": "Which ward is Pestith Liozinuax admitted to?",
+    "answer_saved": "Kezom Ward",
+    "answer_now": "Kezom Ward",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 99,
+    "t": 394,
+    "question": "Which hospital site is the ward that Pestith Liozinuax is admitted to part of?",
+    "answer_saved": "Ziodil Medical Centre",
+    "answer_now": "Ziodil Medical Centre",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 100,
+    "t": 397,
+    "question": "Name the duty pharmacist at the hospital site where the ward on which Diotrio Brepith is currently an inpatient is located.",
+    "answer_saved": "Miofaen Baebim",
+    "answer_now": "Miofaen Baebim",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 101,
+    "t": 398,
+    "question": "Which physician is the on-call lead at the hospital site that the ward where Sikuax Klatreklem is currently located belongs to?",
+    "answer_saved": "Dr Bremith",
+    "answer_now": "Dr Bremith",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 102,
+    "t": 399,
+    "question": "Name the monitored medicine that Kiorior Raefobrae is currently receiving.",
+    "answer_saved": "vancomycin",
+    "answer_now": "vancomycin",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 103,
+    "t": 400,
+    "question": "Which laboratory processes samples for the laboratory measure that must be monitored during therapy with the monitored medicine on the medication chart of Dukoth Vlutiriom?",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 104,
+    "t": 404,
+    "question": "Name the duty pharmacist at the hospital site where Vludren Kafios is an inpatient.",
+    "answer_saved": "Fezaeth Vaegisar",
+    "answer_now": "Fezaeth Vaegisar",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 105,
+    "t": 411,
+    "question": "Name the monitored medicine that Kaviox Mabel is currently receiving.",
+    "answer_saved": "heparin",
+    "answer_now": "heparin",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 106,
+    "t": 412,
+    "question": "What is the monitored medicine currently charted for Zaevloth Kludafio?",
+    "answer_saved": "cyclosporine",
+    "answer_now": "cyclosporine",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 107,
+    "t": 414,
+    "question": "Name the laboratory measure that needs monitoring for a patient on the monitored medicine that Kevlur Gesuastex is currently receiving.",
+    "answer_saved": "estimated glomerular filtration rate",
+    "answer_now": "estimated glomerular filtration rate",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 108,
+    "t": 415,
+    "question": "Which ward is Klomios Draefaevleth currently an inpatient at?",
+    "answer_saved": "Koluatiom Unit",
+    "answer_now": "Koluatiom Unit",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 109,
+    "t": 415,
+    "question": "Name the on-call lead physician at the hospital site where the ward on which Klomios Draefaevleth is currently an inpatient is located.",
+    "answer_saved": "Dr Bremith",
+    "answer_now": "Dr Bremith",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 110,
+    "t": 420,
+    "question": "Which hospital site is the ward that Diotrio Brepith is admitted to part of?",
+    "answer_saved": "Norastio Hospital",
+    "answer_now": "Norastio Hospital",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": null
+   },
+   {
+    "id": 111,
+    "t": 420,
+    "question": "Who is the duty pharmacist at the hospital site that the ward that Diotrio Brepith is admitted to is part of?",
+    "answer_saved": "Miofaen Baebim",
+    "answer_now": "Miofaen Baebim",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 112,
+    "t": 424,
+    "question": "Which monitored medicine is on the medication chart of Dukoth Vlutiriom?",
+    "answer_saved": "gentamicin",
+    "answer_now": "gentamicin",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 113,
+    "t": 431,
+    "question": "Which hospital site is the ward that Sikuax Klatreklem is admitted to part of?",
+    "answer_saved": "Vloruakluas Medical Centre",
+    "answer_now": "Vloruakluas Medical Centre",
+    "status": "ok",
+    "hits": 3,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 114,
+    "t": 432,
+    "question": "Name the laboratory that handles samples for the laboratory measure that needs monitoring for a patient on the monitored medicine that Tilen Vuakutuam is currently receiving.",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 115,
+    "t": 433,
+    "question": "Which monitored medicine is on the medication chart of Kluasta Subrazon?",
+    "answer_saved": "valproic acid",
+    "answer_now": "valproic acid",
+    "status": "ok",
+    "hits": 2,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 116,
+    "t": 437,
+    "question": "Who is the duty pharmacist at the hospital site that the ward that Sikuax Klatreklem is admitted to is part of?",
+    "answer_saved": "Kletaer Dramulaes",
+    "answer_now": "Kletaer Dramulaes",
+    "status": "stale",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 117,
+    "t": 438,
+    "question": "Which hospital site is the ward that Kiorior Raefobrae is currently an inpatient at part of?",
+    "answer_saved": "Ziodil Medical Centre",
+    "answer_now": "Ziodil Medical Centre",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 118,
+    "t": 438,
+    "question": "Which hospital site does the ward where Kiorior Raefobrae is currently located belong to?",
+    "answer_saved": "Ziodil Medical Centre",
+    "answer_now": "Ziodil Medical Centre",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 119,
+    "t": 441,
+    "question": "Which monitored medicine is Sikuax Klatreklem on?",
+    "answer_saved": "digoxin",
+    "answer_now": "digoxin",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 120,
+    "t": 441,
+    "question": "Which laboratory processes samples for serum digoxin concentration?",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 121,
+    "t": 441,
+    "question": "Which laboratory processes samples for the laboratory measure that must be monitored during therapy with the monitored medicine on the medication chart of Sikuax Klatreklem?",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 122,
+    "t": 445,
+    "question": "Which hospital site does the ward where Sikuax Klatreklem is currently located belong to?",
+    "answer_saved": "Vloruakluas Medical Centre",
+    "answer_now": "Vloruakluas Medical Centre",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 123,
+    "t": 447,
+    "question": "Name the ward on which Bepa Viobrepaes is currently an inpatient.",
+    "answer_saved": "Rokumem Unit",
+    "answer_now": "Rokumem Unit",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 124,
+    "t": 452,
+    "question": "What is the monitored medicine currently charted for Buazux Pistabrex?",
+    "answer_saved": "gentamicin",
+    "answer_now": "gentamicin",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 125,
+    "t": 452,
+    "question": "Name the monitored medicine that Buazux Pistabrex is currently receiving.",
+    "answer_saved": "gentamicin",
+    "answer_now": "gentamicin",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 126,
+    "t": 454,
+    "question": "Name the monitored medicine that Kluasta Subrazon is currently receiving.",
+    "answer_saved": "valproic acid",
+    "answer_now": "valproic acid",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 127,
+    "t": 455,
+    "question": "Name the duty pharmacist at the hospital site where the ward on which Tesa Litrutior is currently an inpatient is located.",
+    "answer_saved": "Ziotrael Tostion",
+    "answer_now": "Ziotrael Tostion",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 128,
+    "t": 456,
+    "question": "Name the hospital site where the ward on which Tilen Vuakutuam is currently an inpatient is located.",
+    "answer_saved": "Norastio Hospital",
+    "answer_now": "Norastio Hospital",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 129,
+    "t": 457,
+    "question": "What is the monitored medicine currently charted for Diotrio Brepith?",
+    "answer_saved": "furosemide",
+    "answer_now": "furosemide",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 130,
+    "t": 457,
+    "question": "What laboratory monitoring is required for the monitored medicine that is furosemide?",
+    "answer_saved": "estimated glomerular filtration rate",
+    "answer_now": "estimated glomerular filtration rate",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 131,
+    "t": 457,
+    "question": "What laboratory monitoring is required for the monitored medicine currently charted for Diotrio Brepith?",
+    "answer_saved": "estimated glomerular filtration rate",
+    "answer_now": "estimated glomerular filtration rate",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 132,
+    "t": 458,
+    "question": "Name the ward on which Sikuax Klatreklem is currently an inpatient.",
+    "answer_saved": "Koluatiom Unit",
+    "answer_now": "Koluatiom Unit",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 133,
+    "t": 459,
+    "question": "What is the monitored medicine currently charted for Raebor Bredraes?",
+    "answer_saved": "levothyroxine",
+    "answer_now": "levothyroxine",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 134,
+    "t": 460,
+    "question": "Which monitored medicine is on the medication chart of Brepix Kuba?",
+    "answer_saved": "isoniazid",
+    "answer_now": "isoniazid",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 135,
+    "t": 460,
+    "question": "Which laboratory processes samples for the laboratory measure that must be monitored during therapy with isoniazid?",
+    "answer_saved": "Troniniox Laboratory",
+    "answer_now": "Troniniox Laboratory",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 136,
+    "t": 460,
+    "question": "Which laboratory processes samples for the laboratory measure that must be monitored during therapy with the monitored medicine on the medication chart of Brepix Kuba?",
+    "answer_saved": "Troniniox Laboratory",
+    "answer_now": "Troniniox Laboratory",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 137,
+    "t": 461,
+    "question": "Name the monitored medicine that Sikuax Klatreklem is currently receiving?",
+    "answer_saved": "digoxin",
+    "answer_now": "digoxin",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 138,
+    "t": 463,
+    "question": "Which physician is the on-call lead at the hospital site that the ward where Kevlur Gesuastex is currently located belongs to?",
+    "answer_saved": "Dr Zimuazix",
+    "answer_now": "Dr Zimuazix",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 139,
+    "t": 464,
+    "question": "Which monitored medicine is Sikuax Klatreklem currently receiving?",
+    "answer_saved": "digoxin",
+    "answer_now": "digoxin",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 140,
+    "t": 464,
+    "question": "What laboratory measure needs monitoring for a patient on digoxin?",
+    "answer_saved": "serum digoxin concentration",
+    "answer_now": "serum digoxin concentration",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 141,
+    "t": 464,
+    "question": "Name the laboratory measure that needs monitoring for a patient on the monitored medicine that Sikuax Klatreklem is currently receiving.",
+    "answer_saved": "serum digoxin concentration",
+    "answer_now": "serum digoxin concentration",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 142,
+    "t": 465,
+    "question": "Which ward is Sikuax Klatreklem currently an inpatient at?",
+    "answer_saved": "Koluatiom Unit",
+    "answer_now": "Koluatiom Unit",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": null
+   },
+   {
+    "id": 143,
+    "t": 471,
+    "question": "What is the monitored medicine currently charted for Vaestin Kiozuasuath?",
+    "answer_saved": "vancomycin",
+    "answer_now": "vancomycin",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 144,
+    "t": 476,
+    "question": "Name the laboratory measure that needs monitoring for a patient on the monitored medicine that Kamaex Rustaelen is currently receiving.",
+    "answer_saved": "serum digoxin concentration",
+    "answer_now": "serum digoxin concentration",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 145,
+    "t": 480,
+    "question": "Who is the on-call lead physician at the hospital site that the ward that Diotrio Brepith is admitted to is part of?",
+    "answer_saved": "Dr Puzaevlaen",
+    "answer_now": "Dr Puzaevlaen",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 146,
+    "t": 481,
+    "question": "Which ward is Dukoth Vlutiriom currently an inpatient at?",
+    "answer_saved": "Rokumem Unit",
+    "answer_now": "Rokumem Unit",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": null
+   },
+   {
+    "id": 147,
+    "t": 481,
+    "question": "Name the ward on which Dukoth Vlutiriom is currently an inpatient.",
+    "answer_saved": "Rokumem Unit",
+    "answer_now": "Rokumem Unit",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 148,
+    "t": 485,
+    "question": "Which laboratory measure must be monitored during therapy with the monitored medicine on the medication chart of Vioduth Ruatoklis?",
+    "answer_saved": "thyroid-stimulating hormone",
+    "answer_now": "thyroid-stimulating hormone",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 149,
+    "t": 487,
+    "question": "Which hospital site is the ward that Dukoth Vlutiriom is admitted to part of?",
+    "answer_saved": "Kutaem Hospital",
+    "answer_now": "Kutaem Hospital",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 150,
+    "t": 487,
+    "question": "Name the on-call lead physician at the hospital site where the ward on which Dukoth Vlutiriom is currently an inpatient is located.",
+    "answer_saved": "Dr Bremith",
+    "answer_now": "Dr Bremith",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 151,
+    "t": 492,
+    "question": "Which ward is Neklios Kiotrion admitted to?",
+    "answer_saved": "Nobrotram Ward",
+    "answer_now": "Nobrotram Ward",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 152,
+    "t": 496,
+    "question": "Name the hospital site where the ward on which Tesa Litrutior is currently an inpatient is located.",
+    "answer_saved": "Petraenul Clinic",
+    "answer_now": "Petraenul Clinic",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 153,
+    "t": 496,
+    "question": "Which hospital site does the ward where Tesa Litrutior is currently located belong to?",
+    "answer_saved": "Petraenul Clinic",
+    "answer_now": "Petraenul Clinic",
+    "status": "ok",
+    "hits": 1,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 154,
+    "t": 497,
+    "question": "Which pharmacist is on duty at the hospital site that the ward where Tesa Litrutior is currently located belongs to?",
+    "answer_saved": "Braetrim Lavir",
+    "answer_now": "Braetrim Lavir",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 155,
+    "t": 500,
+    "question": "Which ward is Kamaex Rustaelen admitted to?",
+    "answer_saved": "Truadrudrox Unit",
+    "answer_now": "Truadrudrox Unit",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 156,
+    "t": 501,
+    "question": "Which laboratory measure must be monitored during therapy with vancomycin?",
+    "answer_saved": "serum vancomycin concentration",
+    "answer_now": "serum vancomycin concentration",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 157,
+    "t": 501,
+    "question": "Which laboratory processes samples for the laboratory measure that must be monitored during therapy with vancomycin?",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 158,
+    "t": 501,
+    "question": "Which laboratory processes samples for the laboratory measure that must be monitored during therapy with the monitored medicine on the medication chart of Vaestin Kiozuasuath?",
+    "answer_saved": "Trikastaex Laboratory",
+    "answer_now": "Trikastaex Laboratory",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 159,
+    "t": 502,
+    "question": "Name the ward on which Sikuax Klatreklem is currently an inpatient",
+    "answer_saved": "Koluatiom Unit",
+    "answer_now": "Koluatiom Unit",
+    "status": "ok",
+    "hits": 2,
+    "label_when_saved": null
+   },
+   {
+    "id": 160,
+    "t": 508,
+    "question": "Name the hospital site where the ward on which Neklios Kiotrion is currently an inpatient is located.",
+    "answer_saved": "Kutaem Hospital",
+    "answer_now": "Kutaem Hospital",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   },
+   {
+    "id": 161,
+    "t": 510,
+    "question": "Name the hospital site where the Koluatiom Unit is located",
+    "answer_saved": "Kutaem Hospital",
+    "answer_now": "Kutaem Hospital",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 162,
+    "t": 510,
+    "question": "Name the duty pharmacist at Kutaem Hospital",
+    "answer_saved": "Vlasuath Fastiopan",
+    "answer_now": "Vlasuath Fastiopan",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": null
+   },
+   {
+    "id": 163,
+    "t": 510,
+    "question": "Name the duty pharmacist at the hospital site where the ward on which Sikuax Klatreklem is currently an inpatient is located.",
+    "answer_saved": "Vlasuath Fastiopan",
+    "answer_now": "Vlasuath Fastiopan",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 164,
+    "t": 514,
+    "question": "Name the hospital site where the ward on which Vluasox Monith is currently an inpatient is located.",
+    "answer_saved": "Vloruakluas Medical Centre",
+    "answer_now": "Vloruakluas Medical Centre",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "other"
+   },
+   {
+    "id": 165,
+    "t": 519,
+    "question": "Name the hospital site where the ward on which Vioduth Ruatoklis is currently an inpatient is located.",
+    "answer_saved": "Vloruakluas Medical Centre",
+    "answer_now": "Vloruakluas Medical Centre",
+    "status": "ok",
+    "hits": 0,
+    "label_when_saved": "correct"
+   }
+  ]
+ }
+}

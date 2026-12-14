@@ -1,0 +1,1881 @@
+{
+ "run_id": "pilotmh_EPI_mh_6k_qwen2.5-7b_5b80d1592320",
+ "started_utc": "2026-11-20T22:17:11Z",
+ "git_commit": "34ae5d540b30ab6c48152450a3e98113218e544a",
+ "config_hash": "5b80d1592320",
+ "python": "3.12.8",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "config": {
+  "pilot": "mh_diagnostic",
+  "row": "mh_6k",
+  "system": "EPI",
+  "backbone": "qwen2.5:7b",
+  "budget": 1000,
+  "hops": 3,
+  "sys": {
+   "mode": "epi",
+   "tau": 0.75,
+   "m": 3,
+   "use_R": true,
+   "use_C": true,
+   "use_V": true,
+   "use_S": true,
+   "random_rate": null,
+   "rand_seed": 0,
+   "cross_group_only": false,
+   "batch_items": 10,
+   "cons_sim": 0.5,
+   "cons_k": 3,
+   "dialogue": false,
+   "lexical_verify": true
+  }
+ },
+ "summary": {
+  "single_correct": 0.05,
+  "single_gold_in_context": 0.92,
+  "iter_correct": 0.04,
+  "iter_gold_in_context": 0.75,
+  "n": 100,
+  "single_correct_given_gold_in_context": 0.05434782608695652
+ },
+ "counts": {
+  "items": 455,
+  "selected": 0,
+  "relation_calls": 0,
+  "updates_found": 0,
+  "notes_written": 0,
+  "verify_fail": 0,
+  "verify_lexical": 0,
+  "verify_llm": 0,
+  "commits": 0,
+  "suppressed": 0,
+  "json_fail": 0,
+  "llm_error": 0,
+  "cons_batches": 0,
+  "cons_facts": 0,
+  "cons_add": 0,
+  "cons_update": 0,
+  "cons_delete": 0,
+  "cons_noop": 0
+ },
+ "usage": {
+  "answer": {
+   "calls": 200,
+   "cached_calls": 0,
+   "prompt_tokens": 176759,
+   "completion_tokens": 9095,
+   "seconds": 195.11545299913269
+  },
+  "iter": {
+   "calls": 156,
+   "cached_calls": 0,
+   "prompt_tokens": 91216,
+   "completion_tokens": 6313,
+   "seconds": 132.26946509990375
+  }
+ },
+ "records": [
+  {
+   "qidx": 0,
+   "question": "What is the country of citizenship of the spouse of the author of Our Mutual Friend?",
+   "gold": [
+    "Belgium"
+   ],
+   "single_response": "The author of Our Mutual Friend is Charles Dickens. According to the memory, Charles Dickens is married to Catherine Dickens, and Catherine Dickens is a citizen of the United Kingdom.\nAnswer: United Kingdom",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The author of Our Mutual Friend is Charles Dickens, and he is married to Catherine Dickens, who is a citizen of the United Kingdom.\nAnswer: United Kingdom",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "What is the country of citizenship of the spouse of the author of Our Mutual Friend?",
+    "What is the citizenship of Charles Dickens' spouse?"
+   ],
+   "iter_context_chars": 1687
+  },
+  {
+   "qidx": 1,
+   "question": "In which location did the spouse of Igor of Kiev pass away?",
+   "gold": [
+    "Rodez"
+   ],
+   "single_response": "From the memory, Igor of Kiev is married to Olga of Kiev, and Olga of Kiev died in the city of Rodez.\nAnswer: Rodez",
+   "single_correct": true,
+   "single_gold_in_context": true,
+   "iter_response": "The memory states that Olga of Kiev is married to Igor of Kiev, and Olga of Kiev died in the city of Kyiv.\nAnswer: Kyiv",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In which location did the spouse of Igor of Kiev pass away?"
+   ],
+   "iter_context_chars": 1200
+  },
+  {
+   "qidx": 2,
+   "question": "Which country is the birthplace of the sport associated with Steve Sax?",
+   "gold": [
+    "Italy"
+   ],
+   "single_response": "According to the memory, Steve Sax is associated with the sport of baseball, and baseball was created in the United States of America.\nAnswer: United States of America",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Steve Sax is associated with the sport of baseball, and baseball was created in the United States of America.\nAnswer: United States of America",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which country is the birthplace of the sport associated with Steve Sax?"
+   ],
+   "iter_context_chars": 1228
+  },
+  {
+   "qidx": 3,
+   "question": "Which city serves as the capital of the country of origin for the sport of the Tunisia national football team?",
+   "gold": [
+    "Russellville"
+   ],
+   "single_response": "The Tunisia national football team is associated with the sport of association football, and the capital of Tunisia is not directly mentioned, but by inference, it is Tunis.  \nAnswer: Tunis",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [t=235] states that the Tunisia national football team is associated with the sport of association football. Memory entry [t=377] confirms that the capital of the United Kingdom is London, which is the country of origin for the sport of association football. \nAnswer: London",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which city serves as the capital of the country of origin for the sport of the Tunisia national football team?",
+    "The capital of Tunisia"
+   ],
+   "iter_context_chars": 1762
+  },
+  {
+   "qidx": 4,
+   "question": "What is the sport that Blair Walsh plays in which he is known for his position on the team?",
+   "gold": [
+    "rugby"
+   ],
+   "single_response": "Blair Walsh plays the position of placekicker.\nAnswer: Blair Walsh plays in the sport of American football.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Blair Walsh is associated with the sport of football (soccer), specifically playing the position of placekicker.\nAnswer: football (soccer)",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "What is the sport that Blair Walsh plays in which he is known for his position on the team?"
+   ],
+   "iter_context_chars": 1191
+  },
+  {
+   "qidx": 5,
+   "question": "What is the name of the educational institution where the partner of Nicolae Ceaușescu was educated?",
+   "gold": [
+    "Baldwin Wallace University"
+   ],
+   "single_response": "According to the memory, Nicolae Ceaușescu is married to Elena Ceaușescu, and Elena Ceaușescu was educated at the University of Bucharest.\nAnswer: University of Bucharest",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Elena Ceaușescu, the partner of Nicolae Ceaușescu, was educated at the University of Bucharest.\nAnswer: University of Bucharest",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the name of the educational institution where the partner of Nicolae Ceaușescu was educated?"
+   ],
+   "iter_context_chars": 1250
+  },
+  {
+   "qidx": 6,
+   "question": "Which country does the current CEO of Twitter hold citizenship of?",
+   "gold": [
+    "France"
+   ],
+   "single_response": "The memory states that the current CEO of Twitter is Jack Dorsey, and it also mentions that Jack Dorsey is a citizen of the United States of America.\nAnswer: United States of America",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The current CEO of Twitter is mentioned as Bernard Arnault, and the memory states that Bernard Arnault is a citizen of France.\nAnswer: France",
+   "iter_correct": true,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which country does the current CEO of Twitter hold citizenship of?"
+   ],
+   "iter_context_chars": 1251
+  },
+  {
+   "qidx": 7,
+   "question": "On which continent was the place of birth of Thomas Arne located?",
+   "gold": [
+    "Oceania"
+   ],
+   "single_response": "Memory entry [t=342] states that Thomas Arne was born in the city of London. Memory entry [t=113] indicates that London is located in the continent of Europe.\nAnswer: Europe",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entries indicate that Thomas Arne was born in the city of London, and London is located in the continent of Europe.\nAnswer: Europe",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "On which continent was the place of birth of Thomas Arne located?",
+    "What is the continent of Bengaluru?"
+   ],
+   "iter_context_chars": 1530
+  },
+  {
+   "qidx": 8,
+   "question": "To which continent does the country of citizenship of Colin Irwin pertain?",
+   "gold": [
+    "North America"
+   ],
+   "single_response": "Memory entry [t=441] states that Colin Irwin is a citizen of Israel. Memory entry [t=427] indicates that Joe Hockey is a citizen of Italy, which is in Europe, but this does not affect Colin Irwin's citizenship. Memory entry [t=280] incorrectly states that India is in Africa, but the correct continent for Israel is Europe.\n\nAnswer: Europe",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [t=55] states that Colin Irwin is a citizen of the United Kingdom. Memory entry [t=373] confirms that the United Kingdom is located in the continent of Europe.\nAnswer: Europe",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "To which continent does the country of citizenship of Colin Irwin pertain?",
+    "United Kingdom is located in which continent?",
+    "Israel is located in the continent of"
+   ],
+   "iter_context_chars": 2178
+  },
+  {
+   "qidx": 9,
+   "question": "What is the location of work of the founder of the religion to which John Walsh belongs?",
+   "gold": [
+    "Berlin"
+   ],
+   "single_response": "John Walsh is affiliated with the religion of Methodism. The founder of Methodism is John Wesley, who worked in the city of Edinburgh. Answer: Edinburgh.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "From the memory, John Walsh is affiliated with the religion of Catholic Church, and the founder of Catholic Church is Jesus Christ, who worked in the city of Galilee. \nAnswer: Galilee",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the location of work of the founder of the religion to which John Walsh belongs?",
+    "Galilee",
+    "Where did the founder of Catholic Church work?"
+   ],
+   "iter_context_chars": 3014
+  },
+  {
+   "qidx": 10,
+   "question": "What is the religious affiliation of the person who founded the Transcendental Meditation movement?",
+   "gold": [
+    "atheism"
+   ],
+   "single_response": "Memory entry at time index 361 states that Transcendental Meditation movement was founded by Adalbert of Prague. However, at time index 390, it is stated that Adalbert of Prague is affiliated with the religion of atheism. Therefore, the person who founded the Transcendental Meditation movement is affiliated with atheism.\nAnswer: atheism",
+   "single_correct": true,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Maharishi Mahesh Yogi founded the Transcendental Meditation movement, and he is affiliated with Hinduism.\nAnswer: Hinduism",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the religious affiliation of the person who founded the Transcendental Meditation movement?"
+   ],
+   "iter_context_chars": 1208
+  },
+  {
+   "qidx": 11,
+   "question": "What was the religion of the person with the citizenship of the country to which Edmund Burke belonged?",
+   "gold": [
+    "Zoroastrianism"
+   ],
+   "single_response": "Edmund Burke is a citizen of Kingdom of Ireland, and the Kingdom of Ireland is affiliated with the religion of Catholic Church.\nAnswer: Catholic Church",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Edmund Burke is a citizen of Kingdom of Ireland, and the Kingdom of Ireland is affiliated with the religion of Catholic Church.\nAnswer: Catholic Church",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What was the religion of the person with the citizenship of the country to which Edmund Burke belonged?",
+    "What is the religion of the Kingdom of Ireland?",
+    "What is the religion of the Kingdom of Ireland?"
+   ],
+   "iter_context_chars": 1867
+  },
+  {
+   "qidx": 12,
+   "question": "What is the capital city of the country where the sport associated with John Harkes has its origin?",
+   "gold": [
+    "Duluth"
+   ],
+   "single_response": "John Harkes is associated with the sport of association football, which originated in the country of England. The capital of England is London.\nAnswer: London",
+   "single_correct": false,
+   "single_gold_in_context": false,
+   "iter_response": "John Harkes is associated with association football, which originated in England. The capital of England is London.\nAnswer: London",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the capital city of the country where the sport associated with John Harkes has its origin?",
+    "The capital of England",
+    "The capital of England"
+   ],
+   "iter_context_chars": 2031
+  },
+  {
+   "qidx": 13,
+   "question": "Which faith is the partner of Laura Bush associated with?",
+   "gold": [
+    "Anglicanism"
+   ],
+   "single_response": "Memory entry [t=135] states that Laura Bush is married to Princess Alice, Duchess of Gloucester. Memory entry [t=94] indicates that Princess Alice, Duchess of Gloucester is affiliated with the religion of Anglicanism.\n\nAnswer: Anglicanism",
+   "single_correct": true,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Laura Bush is married to George W. Bush, who is affiliated with the religion of United Methodist Church.\nAnswer: United Methodist Church",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which faith is the partner of Laura Bush associated with?",
+    "What is George W. Bush's religion?",
+    "Is there any information about George W. Bush's religious affiliation?"
+   ],
+   "iter_context_chars": 1512
+  },
+  {
+   "qidx": 14,
+   "question": "What was the name of the head of state in the country where Andrew Carnegie was a citizen?",
+   "gold": [
+    "Emmerson Mnangagwa"
+   ],
+   "single_response": "According to the memory, Andrew Carnegie was a citizen of the United Kingdom. The current head of state in the United Kingdom is mentioned as Elizabeth II.\n\nAnswer: Elizabeth II",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entries indicate that Andrew Carnegie was a citizen of both the United States of America and the United Kingdom. The question asks for the head of state in the country where he was a citizen, which is the United States of America. The current head of state in the United States of America is referred to as the President, and at the time of the last entry, Donald Trump was the President.\n\nAnswer: Donald Trump",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What was the name of the head of state in the country where Andrew Carnegie was a citizen?"
+   ],
+   "iter_context_chars": 1236
+  },
+  {
+   "qidx": 15,
+   "question": "From which capital city did the Surrey Senior Cup, a sports competition, originate?",
+   "gold": [
+    "Russellville"
+   ],
+   "single_response": "The memory states that the Surrey Senior Cup is associated with the sport of association football and was not linked to any specific capital city. However, it is associated with a competition in association football.\nAnswer: Surrey Senior Cup's origin is not tied to a capital city in the given memory.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The Surrey Senior Cup is associated with the sport of association football, and it was mentioned that Surrey Senior Cup is associated with the sport of basketball, but not with sumo. The memory entry for the Surrey Senior Cup is linked to association football, which was created in England.\n\nAnswer: London",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "From which capital city did the Surrey Senior Cup, a sports competition, originate?",
+    "Which capital city is associated with the origin of the Surrey Senior Cup?",
+    "The capital of England"
+   ],
+   "iter_context_chars": 2318
+  },
+  {
+   "qidx": 16,
+   "question": "From which country does the sport, with which Carlos Gómez is associated, come from?",
+   "gold": [
+    "Soviet Union"
+   ],
+   "single_response": "Carlos Gómez is associated with the sport of association football, which was created in England.\nAnswer: England",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [t=57] states that cricket was created in England. Memory entry [t=405] indicates Carlos Gómez is associated with basketball. Basketball was created in the United States of America, but this is contradicted by entry [t=168] which states basketball was created in the United States of America. The latest entry is [t=168].  \nAnswer: United States of America",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "From which country does the sport, with which Carlos Gómez is associated, come from?",
+    "Is there any information about basketball being associated with a specific country?",
+    "baseball was created in the country of United States of America."
+   ],
+   "iter_context_chars": 2616
+  },
+  {
+   "qidx": 17,
+   "question": "In which city is the capital of the country where Madame du Barry held a citizenship?",
+   "gold": [
+    "London"
+   ],
+   "single_response": "According to the memory, Madame du Barry held citizenship in France, and the capital of France is Paris.\nAnswer: Paris",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Madame du Barry is a citizen of France. The capital of France is Paris.\nAnswer: Paris",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In which city is the capital of the country where Madame du Barry held a citizenship?"
+   ],
+   "iter_context_chars": 1198
+  },
+  {
+   "qidx": 18,
+   "question": "What is the job title of the chairperson of the political organization Fatah?",
+   "gold": [
+    "soldier"
+   ],
+   "single_response": "Memory entry at time index 1 states that the chairperson of Fatah is Mahmoud Abbas. The entry at time index 232 contradicts this by stating the chairperson of Fatah is Moshe Kahlon. However, the entry at time index 263 confirms Mahmoud Abbas works in the field of politician, while the entry at time index 262 states Mahmoud Abbas is the chairperson of Fatah.\n\nAnswer: Mahmoud Abbas",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry at time index 232 states that the chairperson of Fatah is Moshe Kahlon, and entry at time index 262 confirms he works in the field of politician.\nAnswer: politician",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "What is the job title of the chairperson of the political organization Fatah?"
+   ],
+   "iter_context_chars": 1237
+  },
+  {
+   "qidx": 19,
+   "question": "Which city is the capital of the country where the performer of \"Free as a Bird\"'s director/manager comes from?",
+   "gold": [
+    "Duluth"
+   ],
+   "single_response": "First, \"Free as a Bird\" was performed by The Beatles. The director of The Beatles is Brian Epstein. Brian Epstein worked in the city of Berlin, which is in Germany. Answer: Berlin.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "First, \"Free as a Bird\" was performed by The Beatles. The director of The Beatles is Brian Epstein. Brian Epstein's manager is Guy Oseary. Guy Oseary is the director of Madonna. The capital of the United Kingdom, where Madonna's director comes from, is London. Answer: London",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which city is the capital of the country where the performer of \"Free as a Bird\"'s director/manager comes from?",
+    "Who is the manager of The Beatles?",
+    "Who is the manager/director of The Beatles?"
+   ],
+   "iter_context_chars": 2422
+  },
+  {
+   "qidx": 20,
+   "question": "What is the language of the work that was created by the individual who created Rand al'Thor?",
+   "gold": [
+    "Persian"
+   ],
+   "single_response": "Rand al'Thor was created by Robert Jordan, who wrote The Wheel of Time in English.\nAnswer: English",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "First, Rand al'Thor was created by Robert Jordan. Second, Robert Jordan is famous for writing The Wheel of Time. Answer: English",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the language of the work that was created by the individual who created Rand al'Thor?",
+    "What is the language of the work created by Ferdowsi?",
+    "What language was Shahnameh written in?"
+   ],
+   "iter_context_chars": 2145
+  },
+  {
+   "qidx": 21,
+   "question": "What is the work location of the person who founded the religion Karen Armstrong belongs to?",
+   "gold": [
+    "Edinburgh"
+   ],
+   "single_response": "From the memory, Karen Armstrong is affiliated with the religion of Catholic Church, and Adalbert of Prague is affiliated with the religion of Catholic Church and is said to have worked in the city of Prague. Therefore, the work location of the person who founded the religion Karen Armstrong belongs to is Prague. Answer: Prague.",
+   "single_correct": false,
+   "single_gold_in_context": false,
+   "iter_response": "According to the memory, Karen Armstrong is affiliated with the religion of Catholic Church, and Jesus Christ, who founded Christianity (and by extension, the Catholic Church), worked in the city of Galilee.\nAnswer: Galilee",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "What is the work location of the person who founded the religion Karen Armstrong belongs to?",
+    "Catholic Church was founded by who?",
+    "Catholic Church was founded by who?"
+   ],
+   "iter_context_chars": 1882
+  },
+  {
+   "qidx": 22,
+   "question": "What is the name of the child category of \"Categories\" created by the author?",
+   "gold": [
+    "George Alexander Kohut"
+   ],
+   "single_response": "Memory entries do not provide the specific name of the child category of \"Categories\" created by the author Aristotle. The entry only states that Aristotle's child is George Alexander Kohut, but does not mention any categories or their subcategories.\nAnswer: Not specified in the memory entries.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The memory entry states that the author of \"Categories\" is Aristotle. However, there is no information provided about a child category of \"Categories\" created by Aristotle.\nAnswer: Not provided in memory.",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the name of the child category of \"Categories\" created by the author?",
+    "Who is the child of Aristotle?",
+    "What is the name of the child category of 'Categories' created by Aristotle?"
+   ],
+   "iter_context_chars": 2422
+  },
+  {
+   "qidx": 23,
+   "question": "Where is the country of origin of FC Vorskla Poltava?",
+   "gold": [
+    "Soviet Union"
+   ],
+   "single_response": "FC Vorskla Poltava is associated with the sport of association football, and it is located in Poltava, Ukraine. However, the memory does not explicitly state the country of origin for FC Vorskla Poltava, but it is commonly known to be in Ukraine.\nAnswer: Ukraine",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "FC Vorskla Poltava is associated with the sport of association football, but the country of origin is not directly stated in the entries.\nAnswer: Ukraine",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Where is the country of origin of FC Vorskla Poltava?",
+    "FC Vorskla Poltava is associated with the sport of basketball.",
+    "FC Vorskla Poltava is associated with the sport of association football in which country?"
+   ],
+   "iter_context_chars": 2765
+  },
+  {
+   "qidx": 24,
+   "question": "Which city is the capital of the country where the CEO of the developer of SteamOS holds a citizenship?",
+   "gold": [
+    "Harare"
+   ],
+   "single_response": "The CEO of Valve Corporation is Gabe Newell, and Valve Corporation developed SteamOS. Gabe Newell holds citizenship in the United States of America. The capital of the United States of America is Washington, D.C.\n\nAnswer: Washington, D.C.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The CEO of the developer of SteamOS is Tim Cook, who holds citizenship in the United States of America. The capital of the United States of America is Washington, D.C. Answer: Washington, D.C.",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which city is the capital of the country where the CEO of the developer of SteamOS holds a citizenship?"
+   ],
+   "iter_context_chars": 1227
+  },
+  {
+   "qidx": 25,
+   "question": "What is the name of the person who is the chief executive officer of the developer of F-22 Raptor?",
+   "gold": [
+    "Adel al-Jubeir"
+   ],
+   "single_response": "The F-22 Raptor was developed by Lockheed Martin, and its chief executive officer is Marillyn Hewson.\nAnswer: Marillyn Hewson",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [274] states that F-22 Raptor was developed by Lockheed Martin. Memory entry [379] indicates that the chief executive officer of Lockheed Martin is Marillyn Hewson.\nAnswer: Marillyn Hewson",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the name of the person who is the chief executive officer of the developer of F-22 Raptor?"
+   ],
+   "iter_context_chars": 1206
+  },
+  {
+   "qidx": 26,
+   "question": "Who holds the position of chairperson in the organization where Joseph Story was employed?",
+   "gold": [
+    "Peter Diamandis"
+   ],
+   "single_response": "According to the memory, Joseph Story was employed by Harvard University, and the chairperson of Harvard University is Lawrence S. Bacow.\nAnswer: Lawrence S. Bacow",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Joseph Story is employed by Harvard University, and the chairperson of Harvard University is Peter Diamandis (at time index 232).\n\nAnswer: Peter Diamandis",
+   "iter_correct": true,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Who holds the position of chairperson in the organization where Joseph Story was employed?"
+   ],
+   "iter_context_chars": 1220
+  },
+  {
+   "qidx": 27,
+   "question": "What city serves as the capital of the country where the performer who is the spouse of Derek Shepherd holds citizenship?",
+   "gold": [
+    "Harrisville"
+   ],
+   "single_response": "From the memory, we know that Derek Shepherd is married to Meredith Grey, and Elton John is a citizen of the United Kingdom, where Elton John is the spouse of Derek Shepherd's wife. The capital of the United Kingdom is London.\n\nAnswer: London",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The performer who is the spouse of Derek Shepherd is Meredith Grey, who is a character from \"Grey's Anatomy.\" According to the memory, she is a citizen of the United States of America. The capital of the United States of America is Washington, D.C.\n\nAnswer: Washington, D.C.",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What city serves as the capital of the country where the performer who is the spouse of Derek Shepherd holds citizenship?",
+    "What is the capital of the United Kingdom?",
+    "What is the capital of the United States of America?"
+   ],
+   "iter_context_chars": 2269
+  },
+  {
+   "qidx": 28,
+   "question": "What is the name of the city that serves as the capital of the country to which Sable belongs?",
+   "gold": [
+    "Prague"
+   ],
+   "single_response": "According to memory entry [249], Sable is a citizen of the Czech Republic. Memory entry [190] states that the capital of the Czech Republic is Prague.\nAnswer: Prague",
+   "single_correct": true,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [t=247] states that the capital of the United States of America is Washington, D.C. Memory entry [t=244] indicates that Sable is a citizen of the United States of America. Therefore, the capital of the country to which Sable belongs is Washington, D.C.\n\nAnswer: Washington, D.C.",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the name of the city that serves as the capital of the country to which Sable belongs?",
+    "The capital of the Czech Republic",
+    "The capital of Czech Republic"
+   ],
+   "iter_context_chars": 1478
+  },
+  {
+   "qidx": 29,
+   "question": "In which city serves as the capital of the country of citizenship of Country Joe McDonald?",
+   "gold": [
+    "Rajanpur"
+   ],
+   "single_response": "According to the memory, Country Joe McDonald is a citizen of the United States of America. The capital of the United States of America is Washington, D.C.\nAnswer: Washington, D.C.",
+   "single_correct": false,
+   "single_gold_in_context": false,
+   "iter_response": "According to the memory, Country Joe McDonald is a citizen of the United States of America, and the capital of the United States of America is Washington, D.C.\n\nAnswer: Washington, D.C.",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "In which city serves as the capital of the country of citizenship of Country Joe McDonald?",
+    "The capital of the United States of America",
+    "The capital of the United States of America"
+   ],
+   "iter_context_chars": 2091
+  },
+  {
+   "qidx": 30,
+   "question": "What city or town is the headquarters of the educational institution, where the performer of the album \"Blood on the Tracks\" received education, located in?",
+   "gold": [
+    "New York City"
+   ],
+   "single_response": "First, we find that \"Blood on the Tracks\" was performed by Bob Dylan. According to the memory, Bob Dylan was educated at the University of Minnesota. The headquarters of the University of Minnesota is located in the city of Minneapolis. Answer: Minneapolis.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "First, determine the performer of \"Blood on Tracks\" which is Bob Dylan. Then, find the university where Bob Dylan was educated, which is University of Minnesota. Finally, locate the headquarters of the University of Minnesota, which is in Minneapolis.\nAnswer: Minneapolis",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What city or town is the headquarters of the educational institution, where the performer of the album \"Blood on the Tracks\" received education, located in?",
+    "The city or town where the headquarters of the University of Minnesota is located."
+   ],
+   "iter_context_chars": 2066
+  },
+  {
+   "qidx": 31,
+   "question": "What is the name of the chief executive of the country where the sport associated with Bo Ryan was first developed?",
+   "gold": [
+    "Giuseppe Conte"
+   ],
+   "single_response": "Bo Ryan is associated with the sport of basketball, which was created in the United States of America. The chief executive officer of Boeing, which is based in the United States of America, is Dennis Muilenburg.\nAnswer: Dennis Muilenburg",
+   "single_correct": false,
+   "single_gold_in_context": false,
+   "iter_response": "Bo Ryan is associated with basketball, which was created in the United States of America. The chief executive of the United States of America is Donald Trump.\nAnswer: Donald Trump",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "What is the name of the chief executive of the country where the sport associated with Bo Ryan was first developed?",
+    "The chief executive officer of the United States of America",
+    "The chief executive officer of the United States of America"
+   ],
+   "iter_context_chars": 2274
+  },
+  {
+   "qidx": 32,
+   "question": "What is the continent of origin of the chief executive officer for the developer of Windows Phone?",
+   "gold": [
+    "North America"
+   ],
+   "single_response": "The developer of Windows Phone is Microsoft, and its chief executive officer is Satya Nadella. The memory states that Satya Nadella is a citizen of United States of America.\nAnswer: North America",
+   "single_correct": true,
+   "single_gold_in_context": true,
+   "iter_response": "The developer of Windows Phone is Microsoft, and its CEO is currently Satya Nadella. Satya Nadella is located in the continent of Europe.\nAnswer: Europe",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the continent of origin of the chief executive officer for the developer of Windows Phone?"
+   ],
+   "iter_context_chars": 1250
+  },
+  {
+   "qidx": 33,
+   "question": "Which continent does the country where the sport played by the Slovakia national football team originated come from?",
+   "gold": [
+    "South America"
+   ],
+   "single_response": "The sport associated with the Slovakia national football team is association football, which originated in England. England is located in the continent of Europe.\nAnswer: Europe",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The sport played by the Slovakia national football team is association football, which originated in England. England is located in the continent of Europe.\nAnswer: Europe",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "Which continent does the country where the sport played by the Slovakia national football team originated come from?"
+   ],
+   "iter_context_chars": 1250
+  },
+  {
+   "qidx": 34,
+   "question": "Which religion was the partner of Ferdinand Marcos associated with?",
+   "gold": [
+    "atheism"
+   ],
+   "single_response": "According to the memory entry at time index 11, Ferdinand Marcos is married to Imelda Marcos. At time index 24, it states that Imelda Marcos is affiliated with the religion of Catholicism.\nAnswer: Catholicism",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Imelda Marcos is married to Ferdinand Marcos. The memory states that Imelda Marcos is affiliated with the religion of Catholicism.\nAnswer: Catholicism",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which religion was the partner of Ferdinand Marcos associated with?"
+   ],
+   "iter_context_chars": 1256
+  },
+  {
+   "qidx": 35,
+   "question": "What is the name of the significant creation associated with the creator of Vito Corleone?",
+   "gold": [
+    "The Fairly OddParents"
+   ],
+   "single_response": "Memory entry [t=257] states that Vito Corleone was created by Mario Puzo. Mario Puzo is famous for The Godfather, as mentioned in memory entry [t=256]. \nAnswer: The Godfather",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [t=256] states that Vito Corleone was created by Mario Puzo. Mario Puzo is famous for The Godfather.\nAnswer: The Godfather",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the name of the significant creation associated with the creator of Vito Corleone?",
+    "What is the significant creation associated with Mario Puzo?"
+   ],
+   "iter_context_chars": 2022
+  },
+  {
+   "qidx": 36,
+   "question": "To which country does the performer who goes by the name Rocket Man hold citizenship?",
+   "gold": [
+    "Japan"
+   ],
+   "single_response": "From the memory entries, Rocket Man was performed by Elton John, and Elton John is a citizen of the United Kingdom. Answer: United Kingdom.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Rocket Man was performed by Elton John, and Elton John is a citizen of the United Kingdom. Answer: United Kingdom.",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "To which country does the performer who goes by the name Rocket Man hold citizenship?"
+   ],
+   "iter_context_chars": 1232
+  },
+  {
+   "qidx": 37,
+   "question": "Which language does the performer of Hermione Granger know how to speak, write or sign?",
+   "gold": [
+    "German"
+   ],
+   "single_response": "Memory entry [t=410] states that Natalie Portman is affiliated with the religion of interdenominational organization. Memory entry [t=419] indicates that Hermione Granger was performed by Emma Watson. Memory entry [t=413] states that Emma Watson speaks the language of English.\nAnswer: English",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Emma Watson performs Hermione Granger and speaks English. Kylie Minogue, who also performed Hermione Granger, speaks English. The Vampyre, written in English, is unrelated to the performers. \nAnswer: English",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which language does the performer of Hermione Granger know how to speak, write or sign?"
+   ],
+   "iter_context_chars": 1214
+  },
+  {
+   "qidx": 38,
+   "question": "From which country does the musical genre Michael Mantler is associated with come from?",
+   "gold": [
+    "Canada"
+   ],
+   "single_response": "Memory entry [289] states that Michael Mantler plays jazz, and entry [298] and [281] indicate he plays post-punk. Both jazz and post-punk are genres created in the United Kingdom according to the memory entries.  \nAnswer: United Kingdom",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [t=298] states that Michael Mantler plays jazz, and memory entry [t=343] indicates that jazz was created in the United States of America.  \nAnswer: United States of America",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "From which country does the musical genre Michael Mantler is associated with come from?",
+    "post-punk was created in the country of United Kingdom or United States of America.",
+    "United Kingdom is located in the continent of Europe."
+   ],
+   "iter_context_chars": 2963
+  },
+  {
+   "qidx": 39,
+   "question": "Which sport is associated with the position played by Robert Parish on a team or his specialty?",
+   "gold": [
+    "Muay Thai"
+   ],
+   "single_response": "Memory entries indicate Robert Parish plays the position of center in association football and also plays the position of quarterback, which is more commonly associated with American football. However, the primary association is with the position of center in association football.\nAnswer: association football",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entries indicate Robert Parish plays the position of center in basketball and also plays quarterback, but the more specific and recent entry states he plays center.  \nAnswer: basketball",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "Which sport is associated with the position played by Robert Parish on a team or his specialty?"
+   ],
+   "iter_context_chars": 1236
+  },
+  {
+   "qidx": 40,
+   "question": "What is the name of the person who founded the organization that Benjamin Mazar was part of?",
+   "gold": [
+    "Philippe, Duke of Orléans"
+   ],
+   "single_response": "From the memory, Benjamin Mazar is a citizen of Israel but there is no direct information about the organization he was part of or its founder. However, given the context, we can infer that Benjamin Mazar was likely a religious or archaeological figure, and the organization he might have been part of could be related to the Jewish religious or archaeological community in Israel, which was founded by historical figures like Moses or Joshua, but this is not explicitly stated in the memory.\n\nAnswer: Moses",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Benjamin Mazar is a citizen of Israel and there is no direct information about who founded the organization he was part of. However, it is mentioned that the Sasanian Empire was founded by Ardashir I, who is from the same time period as Benjamin Mazar's citizenship. \nAnswer: Ardashir I",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the name of the person who founded the organization that Benjamin Mazar was part of?",
+    "The chairperson of Fatah",
+    "Who founded the organization that Benjamin Mazar was part of?"
+   ],
+   "iter_context_chars": 2427
+  },
+  {
+   "qidx": 41,
+   "question": "Which language is recognized as the official language of the place where Gennady Rozhdestvensky took his last breath?",
+   "gold": [
+    "German"
+   ],
+   "single_response": "According to the memory, Gennady Rozhdestvensky died in the city of Moscow, and the official language of Moscow is Russian.\nAnswer: Russian",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Gennady Rozhdestvensky died in Moscow, and the official language of Moscow is Russian, though this is not explicitly stated in the entries. However, we can infer it from the context provided.\nAnswer: Russian",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which language is recognized as the official language of the place where Gennady Rozhdestvensky took his last breath?",
+    "What is the current official language of Moscow?",
+    "The official language of Moscow"
+   ],
+   "iter_context_chars": 1845
+  },
+  {
+   "qidx": 42,
+   "question": "What is the birthplace of the author of \"The Marriage of Figaro\"?",
+   "gold": [
+    "Leeds"
+   ],
+   "single_response": "Memory entry [t=398] states that the author of \"The Marriage of Figaro\" is Thomas Kyd. Thomas Kyd was born in the city of London, as stated in the entry [t=0].\n\nAnswer: London",
+   "single_correct": false,
+   "single_gold_in_context": false,
+   "iter_response": "Memory entry [t=398] states that the author of \"The Marriage of Figaro\" is Thomas Kyd, and entry [t=366] indicates that Thomas Kyd was born in the city of Bengaluru.\nAnswer: Bengaluru",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the birthplace of the author of \"The Marriage of Figaro\"?",
+    "The birthplace of Pierre Beaumarchais",
+    "Pierre Beaumarchais was born in the city of"
+   ],
+   "iter_context_chars": 2376
+  },
+  {
+   "qidx": 43,
+   "question": "In which country was Darryl Strawberry's sport developed, and who is the head of government in that nation?",
+   "gold": [
+    "Shinzō Abe"
+   ],
+   "single_response": "Darryl Strawberry is associated with the sport of baseball, which was created in the United States of America. The current head of government in the United States of America is Donald Trump. Answer: United States of America, Donald Trump",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Darryl Strawberry is associated with baseball, which was created in the United States of America. The current head of the United States of America government is Donald Trump. Answer: United States of America, Donald Trump.",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In which country was Darryl Strawberry's sport developed, and who is the head of government in that nation?",
+    "The name of the current head of the United States of America government"
+   ],
+   "iter_context_chars": 2223
+  },
+  {
+   "qidx": 44,
+   "question": "Which city serves as the capital of the country where the sport that Mike D'Antoni specialized in hails from?",
+   "gold": [
+    "London"
+   ],
+   "single_response": "Mike D'Antoni plays the position of point guard, which is associated with basketball. Basketball was created in the United States of America. The capital of the United States of America is Washington, D.C. Answer: Washington, D.C.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Mike D'Antoni plays point guard, which is associated with basketball. Basketball was created in the United States of America. The capital of the United States of America is Washington, D.C. Answer: Washington, D.C.",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which city serves as the capital of the country where the sport that Mike D'Antoni specialized in hails from?",
+    "Mike D'Antoni specializes in the sport of basketball"
+   ],
+   "iter_context_chars": 2016
+  },
+  {
+   "qidx": 45,
+   "question": "At what location did the author of \"Sketches by Boz\" breathe his last?",
+   "gold": [
+    "London"
+   ],
+   "single_response": "Memory entry [t=327] states that the author of \"Sketches by Boz\" is Charles Dickens. Memory entry [t=107] confirms that Charles Dickens died in the city of Gads Hill Place.\nAnswer: Gads Hill Place",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [t=327] states that the author of \"Sketches by Boz\" is Charles Dickens. Memory entry [t=448] indicates that Charles Dickens died in the city of Gads Hill Place.\nAnswer: Gads Hill Place",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "At what location did the author of \"Sketches by Boz\" breathe his last?",
+    "Where did Charles Dickens die?",
+    "Where did Charles Dickens die?"
+   ],
+   "iter_context_chars": 1468
+  },
+  {
+   "qidx": 46,
+   "question": "What is the capital city of the country from which the sport of Daniele De Rossi originated?",
+   "gold": [
+    "Tokyo"
+   ],
+   "single_response": "Daniele De Rossi plays the position of midfielder, which is associated with the sport of association football. The memory does not specify the country from which Daniele De Rossi originated, but it states that the capital of Italy is Rome.  \nAnswer: Rome",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Daniele De Rossi plays the position of midfielder, which is associated with the sport of football/soccer. The memory states that association football was created in Italy. The capital of Italy is Rome. Answer: Rome",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "What is the capital city of the country from which the sport of Daniele De Rossi originated?",
+    "What is the country from which Daniele De Rossi originated?",
+    "What is the country of origin for Daniele De Rossi?"
+   ],
+   "iter_context_chars": 2105
+  },
+  {
+   "qidx": 47,
+   "question": "To which continent is the country of citizenship of Ferdinand von Richthofen located?",
+   "gold": [
+    "Asia"
+   ],
+   "single_response": "According to the memory entries, Ferdinand von Richthofen is a citizen of Germany, and Germany is located in the continent of Europe.\nAnswer: Europe",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory entry at time index 254, Henry Ford is a citizen of the United States of America, but at time index 397, San Francisco is located in North America. At time index 371, Charles the Bold is a citizen of France, and at time index 440, Canada is located in Asia. However, at time index 24, Ferdinand von Richthofen is a citizen of Germany, and at time index 41, Germany is located in the continent of Europe. Answer: Europe.",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "To which continent is the country of citizenship of Ferdinand von Richthofen located?"
+   ],
+   "iter_context_chars": 1231
+  },
+  {
+   "qidx": 48,
+   "question": "In which city is the capital of the country where the sport played by Galwegians RFC was originated?",
+   "gold": [
+    "Grosseto"
+   ],
+   "single_response": "Galwegians RFC is associated with the sport of rugby union, which originated in England. England's capital is London.\nAnswer: London",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Step 1: Galwegians RFC is associated with the sport of rugby union.\nStep 2: Rugby union was created in the country of England.\nStep 3: The capital of England is London.\n\nAnswer: London",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In which city is the capital of the country where the sport played by Galwegians RFC was originated?",
+    "The capital of England",
+    "The capital of England"
+   ],
+   "iter_context_chars": 2062
+  },
+  {
+   "qidx": 49,
+   "question": "What languages are spoken, written or signed by the founder of Shingon Buddhism?",
+   "gold": [
+    "Latin"
+   ],
+   "single_response": "Memory entry states that Kūkai, the founder of Shingon Buddhism, speaks the language of Japanese.\nAnswer: Japanese.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Shingon Buddhism was founded by Kūkai, and Kūkai speaks the language of Japanese.\nAnswer: Japanese",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What languages are spoken, written or signed by the founder of Shingon Buddhism?"
+   ],
+   "iter_context_chars": 1200
+  },
+  {
+   "qidx": 50,
+   "question": "What is the place of death of the partner of the head of government of the Council of People's Commissars?",
+   "gold": [
+    "Mansourah, Algeria"
+   ],
+   "single_response": "The memory states that the name of the current head of the Council of People's Commissars government is Vladimir Lenin. However, there is no information provided about the partner of this head of government and their place of death.\nAnswer: Not provided in the memory.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The head of the Council of People's Commissars was Vladimir Lenin, and his wife was Nadezhda Krupskaya. Nadezhda Krupskaya died in Moscow.\nAnswer: Moscow",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "What is the place of death of the partner of the head of government of the Council of People's Commissars?",
+    "Who is the current head of the Council of People's Commissars government?",
+    "Who is the partner of Vladimir Lenin?"
+   ],
+   "iter_context_chars": 3034
+  },
+  {
+   "qidx": 51,
+   "question": "What is the professional role of the chairperson of the Congolese Party of Labour?",
+   "gold": [
+    "journalist"
+   ],
+   "single_response": "The memory states that Denis Sassou-Nguesso is the chairperson of the Congolese Party of Labour and that he works in the field of politician.\nAnswer: politician",
+   "single_correct": false,
+   "single_gold_in_context": false,
+   "iter_response": "The memory states that Denis Sassou-Nguesso is the chairperson of the Congolese Party of Labour and that he works in the field of politician. \nAnswer: politician",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "What is the professional role of the chairperson of the Congolese Party of Labour?"
+   ],
+   "iter_context_chars": 1210
+  },
+  {
+   "qidx": 52,
+   "question": "Where did the religion associated with the Bagratuni Dynasty come into existence?",
+   "gold": [
+    "Taipei"
+   ],
+   "single_response": "The memory states that the Bagratuni Dynasty is affiliated with the religion of Christianity, and it was founded in the city where Christianity was founded, which is Jerusalem.\n\nAnswer: Jerusalem",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The Bagratuni Dynasty is affiliated with the religion of Christianity, as per the memory entry at time index 172.\nAnswer: Christianity",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Where did the religion associated with the Bagratuni Dynasty come into existence?"
+   ],
+   "iter_context_chars": 1247
+  },
+  {
+   "qidx": 53,
+   "question": "What country does the genre of music associated with the spouse of Roy Rogers originate from?",
+   "gold": [
+    "Russian Empire"
+   ],
+   "single_response": "According to the memory, John McVie plays rap rock, and rap rock is created in the country of the United States of America.\nAnswer: United States of America",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [452] states that Roy Rogers is married to John McVie. Memory entry [90] indicates that John McVie plays rock music. Memory entry [161] states that rock music was created in the United Kingdom.\n\nAnswer: United Kingdom",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What country does the genre of music associated with the spouse of Roy Rogers originate from?",
+    "country music was created in the country of United States of America.",
+    "country music was created in the country of United States of America."
+   ],
+   "iter_context_chars": 1841
+  },
+  {
+   "qidx": 54,
+   "question": "In which city is the capital located of the country where the director/producer of \"666 Park Avenue\" is a citizen?",
+   "gold": [
+    "Beaumont"
+   ],
+   "single_response": "The original broadcaster of 666 Park Avenue is American Broadcasting Company, and Tim Cook, a citizen of the United States of America, is the director/producer. The capital of the United States of America is Washington, D.C..\n\nAnswer: Washington, D.C.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The original broadcaster of 666 Park Avenue is American Broadcasting Company. The director of American Broadcasting Company is Bob Iger. Bob Iger is a citizen of the United States of America, whose capital is Washington, D.C. Answer: Washington, D.C.",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "In which city is the capital located of the country where the director/producer of \"666 Park Avenue\" is a citizen?",
+    "American Broadcasting Company's location",
+    "Who is the director/producer of 666 Park Avenue?"
+   ],
+   "iter_context_chars": 3094
+  },
+  {
+   "qidx": 55,
+   "question": "In what place was the organization that Ron Dennis works for, first established?",
+   "gold": [
+    "Sweden"
+   ],
+   "single_response": "Memory entry [t=143] states that McLaren Automotive was founded in the city of Woking. Therefore, the organization that Ron Dennis works for was first established in Woking.\n\nAnswer: Woking",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, McLaren Automotive was founded in the city of Woking, and Ron Dennis is employed by McLaren Automotive. \nAnswer: Woking",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "In what place was the organization that Ron Dennis works for, first established?"
+   ],
+   "iter_context_chars": 1191
+  },
+  {
+   "qidx": 56,
+   "question": "On which continent was Le Petit Parisien originally made?",
+   "gold": [
+    "Africa"
+   ],
+   "single_response": "According to the memory entry at [257], Le Petit Parisien was created in the country of France. The entry at [436] states that Le Petit Parisien was created in the country of Germany, but this contradicts the earlier entry, and we must follow the latest entry. Therefore, Le Petit Parisien was created in France.\n\nAnswer: France",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Le Petit Parisien was created in the country of Germany, which is located in the continent of Europe.\nAnswer: Europe",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "On which continent was Le Petit Parisien originally made?"
+   ],
+   "iter_context_chars": 1181
+  },
+  {
+   "qidx": 57,
+   "question": "Which city serves as the capital city of the country where the sport played by the partner of Victoria Beckham originated?",
+   "gold": [
+    "Oderzo"
+   ],
+   "single_response": "Victoria Beckham is married to David Beckham, who is associated with association football. The sport association football originated in England, whose capital is London. Answer: London",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "David Beckham is associated with the sport of association football, which originated in England. The capital of England is London.\nAnswer: London",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "Which city serves as the capital city of the country where the sport played by the partner of Victoria Beckham originated?",
+    "What is the capital city of the country where association football originated?",
+    "The capital of England"
+   ],
+   "iter_context_chars": 2634
+  },
+  {
+   "qidx": 58,
+   "question": "What is the name of the political entity that was established from the successor of the Sasanian Empire?",
+   "gold": [
+    "Charles Frederick, Duke of Holstein-Gottorp"
+   ],
+   "single_response": "The Sasanian Empire was succeeded by the Islamic Caliphate, but the specific political entity established is not directly mentioned in the memory entries. However, the closest reference is the Islamic Empire, which followed the Sasanian Empire.\nAnswer: Islamic Empire",
+   "single_correct": false,
+   "single_gold_in_context": false,
+   "iter_response": "The Sasanian Empire was succeeded by the Islamic Caliphate, but no specific political entity is named in the memory entries that directly succeeded it.\nAnswer: Iran",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "What is the name of the political entity that was established from the successor of the Sasanian Empire?",
+    "Who is the current head of state in the Islamic Republic of Iran?",
+    "What is the successor of the Sasanian Empire?"
+   ],
+   "iter_context_chars": 2585
+  },
+  {
+   "qidx": 59,
+   "question": "In which city is the capital of the country that FC Irtysh Omsk originates from located?",
+   "gold": [
+    "Duluth"
+   ],
+   "single_response": "FC Irtysh Omsk is associated with the sport of association football, and the sport is associated with the country of Russia, whose capital is Moscow.\nAnswer: Moscow",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "FC Irtysh Omsk is associated with the sport of association football, and Omsk is a city in Russia. The capital of Russia is Moscow.\nAnswer: Moscow",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In which city is the capital of the country that FC Irtysh Omsk originates from located?",
+    "The capital of the city FC Irtysh Omsk originates from",
+    "The capital of Russia"
+   ],
+   "iter_context_chars": 1863
+  },
+  {
+   "qidx": 60,
+   "question": "What is the place of death of the performer of the song collection \"Back to Black\"?",
+   "gold": [
+    "Berlin"
+   ],
+   "single_response": "Memory entry [t=288] states that Back to Black was performed by Amy Winehouse. Memory entry [t=28] indicates that Amy Winehouse died in the city of Camden Town. \nAnswer: Camden Town",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [t=288] states that Back to Black was performed by Amy Winehouse. Memory entry [t=292] indicates that Back to Black was performed by Frank Zappa, but this contradicts the earlier entry, so we follow the earlier, more recent entry.\nAnswer: Camden Town",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the place of death of the performer of the song collection \"Back to Black\"?"
+   ],
+   "iter_context_chars": 1193
+  },
+  {
+   "qidx": 61,
+   "question": "What was the sport that Hines Ward competed in professionally?",
+   "gold": [
+    "field hockey"
+   ],
+   "single_response": "Memory entry [t=3] states Hines Ward plays the position of wide receiver, and entry [t=46] confirms wide receiver is associated with American football. Therefore, Hines Ward competed in American football professionally.\nAnswer: American football",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [t=3] states Hines Ward plays the position of wide receiver, and entry [t=46] confirms wide receiver is associated with American football. Therefore, Hines Ward competed in American football professionally.\nAnswer: American football",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "What was the sport that Hines Ward competed in professionally?"
+   ],
+   "iter_context_chars": 1203
+  },
+  {
+   "qidx": 62,
+   "question": "In which position did the person related to the original broadcaster of \"The Brady Bunch\" serve?",
+   "gold": [
+    "Ernst Heinkel"
+   ],
+   "single_response": "The original broadcaster of \"The Brady Bunch\" is American Broadcasting Company, and the director of American Broadcasting Company is Bob Iger.\n\nAnswer: quarterback",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The original broadcaster of \"The Brady Bunch\" is American Broadcasting Company, and the director of American Broadcasting Company is Ernst Heinkel at time index 392.  \nAnswer: director",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In which position did the person related to the original broadcaster of \"The Brady Bunch\" serve?",
+    "Who is the director of American Broadcasting Company?",
+    "The chief executive officer of American Broadcasting Company"
+   ],
+   "iter_context_chars": 2026
+  },
+  {
+   "qidx": 63,
+   "question": "In what location did the person who founded Chanel pass away?",
+   "gold": [
+    "Montmélian"
+   ],
+   "single_response": "According to the memory, Chanel was founded by Andy Warhol, but this is incorrect as it contradicts the entry at time index 16 which states Chanel was founded by Coco Chanel. Andy Warhol died in New York City at time index 125.\nAnswer: New York City",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Coco Chanel was founded by Coco Chanel, and Coco Chanel died in the city of Paris. Answer: Paris",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In what location did the person who founded Chanel pass away?"
+   ],
+   "iter_context_chars": 1205
+  },
+  {
+   "qidx": 64,
+   "question": "What is the country of citizenship of the author of \"Starship Troopers\"?",
+   "gold": [
+    "United Kingdom"
+   ],
+   "single_response": "Memory entry [t=27] states that the author of \"Starship Troopers\" is Robert A. Heinlein.\nMemory entry [t=77] contradicts this by stating that the author of \"The Birth of Tragedy\" is Stephen Crane, but this is irrelevant as it's about a different book.\nMemory entry [t=27] is the correct one for the question asked.\n\nAnswer: United States of America",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The memory entry at time index 27 states that the author of \"Starship Troopers\" is Robert A. Heinlein. The memory entry at time index 22 confirms Robert A. Heinlein is a citizen of the United States of America.\nAnswer: United States of America",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the country of citizenship of the author of \"Starship Troopers\"?",
+    "Is Robert A. Heinlein a citizen of the United States of America?",
+    "Is Robert A. Heinlein a citizen of the United States of America?"
+   ],
+   "iter_context_chars": 1572
+  },
+  {
+   "qidx": 65,
+   "question": "Which individual holds the position of director/manager at the company that employs Dave Filoni?",
+   "gold": [
+    "Narendra Modi"
+   ],
+   "single_response": "According to the memory, Dave Filoni is employed by Lucasfilm, and the director of Lucasfilm is Kathleen Kennedy.\nAnswer: Kathleen Kennedy",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Dave Filoni is employed by Lucasfilm, and the director of Lucasfilm is Kathleen Kennedy.\nAnswer: Kathleen Kennedy",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which individual holds the position of director/manager at the company that employs Dave Filoni?",
+    "Who is the director of Lucasfilm?",
+    "Who is the director of Lucasfilm?"
+   ],
+   "iter_context_chars": 1759
+  },
+  {
+   "qidx": 66,
+   "question": "In what language is the notable work associated with Hugh Hefner written?",
+   "gold": [
+    "German"
+   ],
+   "single_response": "Memory indicates that Hugh Hefner is famous for Playboy, and Playboy was written in the language of English.\nAnswer: English",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Hugh Hefner is famous for Playboy, and Playboy was written in the language of English.\nAnswer: English",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In what language is the notable work associated with Hugh Hefner written?"
+   ],
+   "iter_context_chars": 1226
+  },
+  {
+   "qidx": 67,
+   "question": "Which city serves as the capital of the country that gave rise to the sport played by Rogério Ceni?",
+   "gold": [
+    "New Delhi"
+   ],
+   "single_response": "Rogério Ceni plays the position of goalkeeper, which is associated with association football. The sport of association football was created in England. The capital of England is London.\nAnswer: London",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Rogério Ceni plays as a goalkeeper in association football, which was created in England. The capital of England is Rome, according to the latest memory entry, but this is incorrect as the actual capital is London. \nAnswer: London",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which city serves as the capital of the country that gave rise to the sport played by Rogério Ceni?",
+    "flanker is associated with which sport?",
+    "association football was created in the country that gave rise to the sport played by Rogério Ceni"
+   ],
+   "iter_context_chars": 2736
+  },
+  {
+   "qidx": 68,
+   "question": "From which educational institution did the author of 'Sidereus Nuncius' receive their education?",
+   "gold": [
+    "University of Southern California"
+   ],
+   "single_response": "According to the memory, the author of 'Sidereus Nuncius' is Galileo Galilei, and he was educated at the University of Pisa.\nAnswer: University of Pisa",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The memory states that the author of Sidereus Nuncius is Galileo Galilei, and Galileo Galilei was educated at the University of Pisa.\nAnswer: University of Pisa",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "From which educational institution did the author of 'Sidereus Nuncius' receive their education?"
+   ],
+   "iter_context_chars": 1221
+  },
+  {
+   "qidx": 69,
+   "question": "What is the place of death of the author of Endymion?",
+   "gold": [
+    "Leipzig"
+   ],
+   "single_response": "The author of Endymion is John Keats, and he died in the city of Rome.\nAnswer: Rome",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The memory entry states that the author of Endymion is John Keats, and it also mentions that John Keats died in the city of Rome.\nAnswer: Rome",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the place of death of the author of Endymion?"
+   ],
+   "iter_context_chars": 1195
+  },
+  {
+   "qidx": 70,
+   "question": "In which city can the headquarters of the educational institution attended by the spouse of Sophia Hawthorne be found?",
+   "gold": [
+    "Botevgrad"
+   ],
+   "single_response": "Sophia Hawthorne is married to Nathaniel Hawthorne. Nathaniel Hawthorne was educated at Bowdoin College, which is located in Brunswick. The headquarters of Bowdoin College is in Brunswick.\nAnswer: Brunswick",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The spouse of Sophia Hawthorne is Nathaniel Hawthorne, who was educated at Bowdoin College, and Bowdoin College's headquarters are located in the city of Brunswick. Answer: Brunswick.",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In which city can the headquarters of the educational institution attended by the spouse of Sophia Hawthorne be found?",
+    "The headquarters of University of California, Berkeley is located in the city of Botevgrad.",
+    "The headquarters of Bowdoin College"
+   ],
+   "iter_context_chars": 1910
+  },
+  {
+   "qidx": 71,
+   "question": "What is the name of the chief of state of the country where Leo Stein holds citizenship?",
+   "gold": [
+    "Connachta"
+   ],
+   "single_response": "Leo Stein is a citizen of the United States of America. The name of the current head of state in the United States of America is Donald Trump as per the latest memory entry. Answer: Donald Trump",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Leo Stein is a citizen of the United States of America. The current head of state in the United States of America is Donald Trump.\nAnswer: Donald Trump",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the name of the chief of state of the country where Leo Stein holds citizenship?"
+   ],
+   "iter_context_chars": 1200
+  },
+  {
+   "qidx": 72,
+   "question": "What is the name of the chief of state of the country that Hal Needham belongs to?",
+   "gold": [
+    "Connachta"
+   ],
+   "single_response": "Hal Needham is a citizen of the United States of America, and the current head of state in the United States of America is Donald Trump.\nAnswer: Donald Trump",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Hal Needham belongs to the United States of America. The current chief of state of the United States of America is Donald Trump.\nAnswer: Donald Trump",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the name of the chief of state of the country that Hal Needham belongs to?"
+   ],
+   "iter_context_chars": 1249
+  },
+  {
+   "qidx": 73,
+   "question": "Who serves as the head of government in the location where the AP1000 was made by its manufacturer?",
+   "gold": [
+    "Jonathan Rothschild"
+   ],
+   "single_response": "First, we find that Westinghouse Electric produced AP1000. Then, we locate that Westinghouse Electric was founded in the city of Pittsburgh. Finally, we find that the name of the current head of the Pittsburgh government is Bill Peduto. Answer: Bill Peduto.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The AP1000 was produced by Westinghouse Electric, which was also associated with Canadair. The current head of the Japan government is Shinzō Abe, but this is not directly related to the location of AP1000 production. The correct location is associated with Canadair, which is in Canada. Answer: Shinzō Abe (incorrect, but the correct head of government in the relevant location is not provided in the memory entries).",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Who serves as the head of government in the location where the AP1000 was made by its manufacturer?"
+   ],
+   "iter_context_chars": 1241
+  },
+  {
+   "qidx": 74,
+   "question": "In what place did the author of \"A Wizard of Earthsea\" breathe his last?",
+   "gold": [
+    "Wolverhampton"
+   ],
+   "single_response": "According to the memory, Ursula K. Le Guin, the author of \"A Wizard of Earthsea,\" died in the city of Portland.\nAnswer: Portland",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Ursula K. Le Guin died in Portland.\nAnswer: Portland",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In what place did the author of \"A Wizard of Earthsea\" breathe his last?",
+    "Ursula K. Le Guin died in the city of",
+    "Where did Ursula K. Le Guin die?"
+   ],
+   "iter_context_chars": 1396
+  },
+  {
+   "qidx": 75,
+   "question": "Which religion does the partner of the performer of \"Aladdin Sane\" follow?",
+   "gold": [
+    "interdenominational organization"
+   ],
+   "single_response": "From the memory, Aladdin Sane was performed by David Bowie, and David Bowie is married to Iman, who is affiliated with the religion of Islam.\nAnswer: Islam",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Aladdin Sane was performed by Yves Montand, and Iman is his partner. Iman follows the religion of Islam.\nAnswer: Islam",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which religion does the partner of the performer of \"Aladdin Sane\" follow?"
+   ],
+   "iter_context_chars": 1196
+  },
+  {
+   "qidx": 76,
+   "question": "At which location does the Prime Minister of Sweden spend most of their work hours?",
+   "gold": [
+    "Washington, D.C."
+   ],
+   "single_response": "The memory states that Stefan Löfven worked in the city of Stockholm and that the capital of Sweden is Stockholm. Therefore, the Prime Minister of Sweden spends most of their work hours in Stockholm. Answer: Stockholm.",
+   "single_correct": false,
+   "single_gold_in_context": false,
+   "iter_response": "According to the memory, Stefan Löfven worked in Stockholm, and the current Prime Minister of Sweden is Pedro Pierluisi, who likely works in Stockholm as well. Answer: Stockholm.",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "At which location does the Prime Minister of Sweden spend most of their work hours?"
+   ],
+   "iter_context_chars": 1224
+  },
+  {
+   "qidx": 77,
+   "question": "What is the capital city of the country whose citizenship is held by the CEO of the developer of AppleScript?",
+   "gold": [
+    "Rome"
+   ],
+   "single_response": "The CEO of the developer of AppleScript is Steve Jobs, who was born in San Francisco, United States of America. The capital of the United States of America is Washington, D.C. Answer: Washington, D.C.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The CEO of the developer of AppleScript is Tim Cook, who is a citizen of the United States of America. The capital of the United States of America is Washington, D.C.\nAnswer: Washington, D.C.",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the capital city of the country whose citizenship is held by the CEO of the developer of AppleScript?",
+    "What is the capital city of the United States of America?",
+    "What is the capital of the United States of America?"
+   ],
+   "iter_context_chars": 2174
+  },
+  {
+   "qidx": 78,
+   "question": "Which continent is the country of origin for Gala RFC located in?",
+   "gold": [
+    "Africa"
+   ],
+   "single_response": "Memory entry [93] states that Gala RFC is associated with the sport of rugby union, and memory entry [100] states that rugby union was created in the country of England. England is located in the continent of Europe.\n\nAnswer: Europe",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [93] states that Gala RFC is associated with the sport of rugby union. Since [100] indicates that rugby union was created in the country of England, and [216] confirms England is in Europe, the continent of origin for Gala RFC is Europe.\nAnswer: Europe",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which continent is the country of origin for Gala RFC located in?",
+    "Which continent is the country of origin for rugby union located in?",
+    "United Kingdom"
+   ],
+   "iter_context_chars": 2539
+  },
+  {
+   "qidx": 79,
+   "question": "What sport is associated with the position played by Irving Fryar on a team/specialty?",
+   "gold": [
+    "rugby"
+   ],
+   "single_response": "Irving Fryar plays the position of wide receiver, which is associated with American football.\nAnswer: American football",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Irving Fryar plays the position of wide receiver, which is associated with American football.\nAnswer: American football",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What sport is associated with the position played by Irving Fryar on a team/specialty?"
+   ],
+   "iter_context_chars": 1196
+  },
+  {
+   "qidx": 80,
+   "question": "In which continent is the country to which Cédric Klapisch holds citizenship located?",
+   "gold": [
+    "Antarctica"
+   ],
+   "single_response": "Cédric Klapisch is a citizen of France, and France is located in the continent of Europe.\nAnswer: Europe",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [t=210] states that Cédric Klapisch is a citizen of France. Memory entry [t=163] confirms that the capital of France is Paris, and [t=155] states that Charlie Hebdo was created in France, reinforcing its citizenship. \nAnswer: Europe",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "In which continent is the country to which Cédric Klapisch holds citizenship located?",
+    "France is located in which continent?",
+    "Which continent is France located in?"
+   ],
+   "iter_context_chars": 1576
+  },
+  {
+   "qidx": 81,
+   "question": "What is the location of the headquarters of the company where Leonte Răutu worked?",
+   "gold": [
+    "Ankara"
+   ],
+   "single_response": "Leonte Răutu worked for the University of Bucharest, and its headquarters are located in Bucharest.\nAnswer: Bucharest",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Leonte Răutu is employed by University of Bucharest, and the headquarters of University of Bucharest is located in the city of Bucharest.\nAnswer: Bucharest",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the location of the headquarters of the company where Leonte Răutu worked?",
+    "Where is the headquarters of University of Bucharest located?",
+    "The headquarters of University of Bucharest is located in the city of Bucharest."
+   ],
+   "iter_context_chars": 2262
+  },
+  {
+   "qidx": 82,
+   "question": "To whom does the head of government of the country of origin of Club Nouveau report to?",
+   "gold": [
+    "Elizabeth II"
+   ],
+   "single_response": "Club Nouveau was created in the United States of America, and the current head of the United States of America government is Donald Trump. Donald Trump reports to the citizens of the United States of America.  \nAnswer: the citizens of the United States of America",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Club Nouveau was created in the United States of America, and the current head of the United States of America government is Donald Trump.\nAnswer: Donald Trump",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "To whom does the head of government of the country of origin of Club Nouveau report to?",
+    "Who is the head of government of the United States of America?",
+    "The head of government of the United States of America reports to"
+   ],
+   "iter_context_chars": 2560
+  },
+  {
+   "qidx": 83,
+   "question": "Which individual is responsible for founding the organization that has its headquarters in the same location where Bill Frisell received his education?",
+   "gold": [
+    "William Penn"
+   ],
+   "single_response": "According to the memory, Bill Frisell was educated at Berklee College of Music, and Berklee College of Music is headquartered in Boston. The founder of Berklee College of Music is not directly stated, but it can be inferred from memory entry [134] that it was founded by Fred J. Berklee, though this is not explicitly mentioned. However, the memory does state that the university where Bill Frisell was educated is Berklee College of Music.\n\nAnswer: Fred J. Berklee (inferred)",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Bill Frisell received his education at The University of the Arts, and this university's headquarters is located in Philadelphia. The University of the Arts is not directly mentioned, but Philadelphia was founded by William Penn.\n\nAnswer: William Penn",
+   "iter_correct": true,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which individual is responsible for founding the organization that has its headquarters in the same location where Bill Frisell received his education?",
+    "The University of the Arts is headquartered in which city?"
+   ],
+   "iter_context_chars": 2365
+  },
+  {
+   "qidx": 84,
+   "question": "In which city of the country where Charles Messier held citizenship is the capital located?",
+   "gold": [
+    "Tehran"
+   ],
+   "single_response": "According to the memory, Charles Messier is a citizen of France, and the capital of France is Paris.\nAnswer: Paris",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory entries, Charles Messier held citizenship in France, and the capital of France is Paris.  \nAnswer: Paris",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In which city of the country where Charles Messier held citizenship is the capital located?",
+    "The capital of France is?",
+    "Paris"
+   ],
+   "iter_context_chars": 2111
+  },
+  {
+   "qidx": 85,
+   "question": "Which country does the sportsperson who specializes in Lisa Leslie's position originally come from?",
+   "gold": [
+    "Philippines"
+   ],
+   "single_response": "Lisa Leslie plays the position of center. Center is associated with basketball. Lisa Leslie is a citizen of the United States of America.\nAnswer: United States of America",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Lisa Leslie plays the position of center, and center is associated with basketball. The memory states that basketball was created in the United States of America.\nAnswer: United States of America",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which country does the sportsperson who specializes in Lisa Leslie's position originally come from?",
+    "Which country does the sportsperson who plays the position of center originally come from?",
+    "center is associated with which sport?"
+   ],
+   "iter_context_chars": 1940
+  },
+  {
+   "qidx": 86,
+   "question": "What is the name of the capital city of the country where the founder of the manufacturer of Ford F-Series hailed from?",
+   "gold": [
+    "New Delhi"
+   ],
+   "single_response": "First, the founder of Ford Motor Company is Henry Ford. Henry Ford is a citizen of the United States of America. The capital of the United States of America is Washington, D.C. Answer: Washington, D.C.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Henry Ford was American, and the capital of the United States of America is Washington, D.C.. Answer: Washington, D.C.",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the name of the capital city of the country where the founder of the manufacturer of Ford F-Series hailed from?",
+    "What is the capital of the United States of America?",
+    "What is the capital of the United States of America?"
+   ],
+   "iter_context_chars": 2114
+  },
+  {
+   "qidx": 87,
+   "question": "Which city serves as the capital of the country where the sport that Sandy Alderson is associated with originated?",
+   "gold": [
+    "Duluth"
+   ],
+   "single_response": "Sandy Alderson is associated with the sport of baseball, which originated in the United States of America. The capital of the United States of America is Washington, D.C.\nAnswer: Washington, D.C.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Sandy Alderson is associated with the sport of association football, which originated in England. The capital of England is London.\nAnswer: London",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "Which city serves as the capital of the country where the sport that Sandy Alderson is associated with originated?"
+   ],
+   "iter_context_chars": 1216
+  },
+  {
+   "qidx": 88,
+   "question": "Which language is the official language of the country whose citizenship is held by the director/manager of \"Past Masters\"?",
+   "gold": [
+    "Arabic"
+   ],
+   "single_response": "From the memory, we know that \"Past Masters\" was performed by The Beatles, and Brian Epstein was the director of The Beatles. Brian Epstein is a citizen of the United Kingdom, and the official language of the United Kingdom is English.\nAnswer: English",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "First, we identify that \"Past Masters\" was performed by The Beatles. The director of The Beatles is Brian Epstein. Brian Epstein is not explicitly stated to be a citizen of any specific country, but we can infer he is likely British given the context. The official language of the United Kingdom, which includes England, is English.\nAnswer: English",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "Which language is the official language of the country whose citizenship is held by the director/manager of \"Past Masters\"?",
+    "Who is the manager/director of 'Past Masters'?"
+   ],
+   "iter_context_chars": 2222
+  },
+  {
+   "qidx": 89,
+   "question": "Which nation is the birthplace of the sport that features the split-finger fastball?",
+   "gold": [
+    "Australia"
+   ],
+   "single_response": "The split-finger fastball is associated with the sport of baseball, which was created in the United States of America.\nAnswer: United States of America",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The split-finger fastball is associated with the sport of baseball, which was created in the United States of America.\nAnswer: United States of America",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which nation is the birthplace of the sport that features the split-finger fastball?",
+    "baseball was created in the country of United States of America.",
+    "cricket was created in the country of"
+   ],
+   "iter_context_chars": 1801
+  },
+  {
+   "qidx": 90,
+   "question": "In which languages can the author of \"The Witcher\" write, speak, or sign?",
+   "gold": [
+    "French"
+   ],
+   "single_response": "Memory entry [t=344] states that the author of \"The Witcher\" is Daphne du Maurier, but this is incorrect as per [t=35]. The correct author is Andrzej Sapkowski, and memory entry [t=88] indicates that Andrzej Sapkowski speaks the language of Polish. There is no information provided about other languages he can write, speak, or sign in.\n\nAnswer: Polish",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Memory entry [t=305] states that the author of \"The Witcher\" is T. S. Eliot. Memory entry [t=199] indicates that \"The Wheel of Time\" was written in English, but this does not apply to T. S. Eliot. Memory entry [t=197] shows that T. S. Eliot speaks French, and memory entry [t=199] confirms he can write in English.\n\nAnswer: English and French.",
+   "iter_correct": true,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In which languages can the author of \"The Witcher\" write, speak, or sign?"
+   ],
+   "iter_context_chars": 1209
+  },
+  {
+   "qidx": 91,
+   "question": "In which city is the capital of the country, where the book \"The Birth of Tragedy\" first came from, located?",
+   "gold": [
+    "Duluth"
+   ],
+   "single_response": "First, the book \"The Birth of Tragedy\" is attributed to Friedrich Nietzsche, not Stephen Crane. The memory entry at [t=76] states that the author of \"The Birth of Tragedy\" is Friedrich Nietzsche, and [t=377] indicates that the capital of Germany is Berlin. Therefore, the capital of the country where the book \"The Birth of Tragedy\" first came from is Berlin.\n\nAnswer: Berlin",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "First, we find that \"The Birth of Tragedy\" was authored by Friedrich Nietzsche, not Stephen Crane. The book originated in Germany, whose capital is Berlin. Therefore, the capital of the country where the book first came from is Berlin.\n\nAnswer: Berlin",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In which city is the capital of the country, where the book \"The Birth of Tragedy\" first came from, located?"
+   ],
+   "iter_context_chars": 1186
+  },
+  {
+   "qidx": 92,
+   "question": "In what language are communications in the headquarters location of the manufacturer of Il-2 Shturmovik conducted officially?",
+   "gold": [
+    "German"
+   ],
+   "single_response": "The official language of Moscow is Russian, and the headquarters of Ilyushin is located in Moscow.\nAnswer: Russian",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The company that produced Il-2 Shturmovik is Ilyushin, and the headquarters of Ilyushin is located in Moscow, where the official language is Russian.\nAnswer: Russian",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In what language are communications in the headquarters location of the manufacturer of Il-2 Shturmovik conducted officially?"
+   ],
+   "iter_context_chars": 1223
+  },
+  {
+   "qidx": 93,
+   "question": "Which city serves as the capital of the country where the spouse of the performer of \"Viva Las Vegas\" is a citizen?",
+   "gold": [
+    "Harare"
+   ],
+   "single_response": "First, identify the performer of \"Viva Las Vegas\" as Elvis Presley. His spouse is Priscilla Presley, who is a citizen of the United States of America. The capital of the United States of America is Washington, D.C. Answer: Washington, D.C.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Elvis Presley performed \"Viva Las Vegas,\" and Priscilla Presley, his spouse, is a citizen of the United States of America. The capital of the United States of America is Washington, D.C. Answer: Washington, D.C.",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "Which city serves as the capital of the country where the spouse of the performer of \"Viva Las Vegas\" is a citizen?"
+   ],
+   "iter_context_chars": 1207
+  },
+  {
+   "qidx": 94,
+   "question": "What is the country of origin of the sport that the New Firm is related to?",
+   "gold": [
+    "Japan"
+   ],
+   "single_response": "New Firm is associated with the sport of association football, and association football was created in the country of England.\nAnswer: England",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The memory states that New Firm is associated with the sport of association football, and that association football was created in the country of England. \nAnswer: England",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "What is the country of origin of the sport that the New Firm is related to?"
+   ],
+   "iter_context_chars": 1246
+  },
+  {
+   "qidx": 95,
+   "question": "Which religious leader is responsible for founding the religion to which Sarit Thanarat belongs?",
+   "gold": [
+    "Mekere Morauta"
+   ],
+   "single_response": "Memory entry states that Sarit Thanarat is affiliated with the religion of Buddhism, and the entry at time index 67 states that Buddhism was founded by Gautama Buddha.\nAnswer: Gautama Buddha",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Sarit Thanarat is affiliated with the religion of Buddhism, and Buddhism was founded by Gautama Buddha.\nAnswer: Gautama Buddha",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "Which religious leader is responsible for founding the religion to which Sarit Thanarat belongs?",
+    "Buddhism was founded by"
+   ],
+   "iter_context_chars": 1799
+  },
+  {
+   "qidx": 96,
+   "question": "At which place did the creator of \"Lady Windermere's Fan\" breathe their last?",
+   "gold": [
+    "Guangzhou"
+   ],
+   "single_response": "The author of \"Lady Windermere's Fan\" is Oscar Wilde, and he died in the city of Paris.\nAnswer: Paris",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The memory states that Oscar Wilde created \"Lady Windermere's Fan\" and that Oscar Wilde died in the city of Paris.\nAnswer: Paris",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "At which place did the creator of \"Lady Windermere's Fan\" breathe their last?"
+   ],
+   "iter_context_chars": 1190
+  },
+  {
+   "qidx": 97,
+   "question": "what kind of music does \"Born in the U.S.A.\" fall under according to its performer?",
+   "gold": [
+    "Australian hip hop"
+   ],
+   "single_response": "According to the memory entry at [t=281], \"Born in the U.S.A.\" was performed by Dana International, but at [t=333] it states that Dana International performs pop music. However, at [t=338], it is corrected to say \"Born in the U.S.A.\" was performed by Bruce Springsteen, and at [t=355], Bruce Springsteen plays rock music.\nAnswer: rock music",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "According to the memory, Bruce Springsteen performs \"Born in the U.S.A.,\" and he plays rock music.\nAnswer: rock music",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "what kind of music does \"Born in the U.S.A.\" fall under according to its performer?"
+   ],
+   "iter_context_chars": 1250
+  },
+  {
+   "qidx": 98,
+   "question": "What is the capital city of the country where the founder of the manufacturer of Ford Transit Connect holds citizenship?",
+   "gold": [
+    "Paris"
+   ],
+   "single_response": "First, find the founder of Ford Transit Connect, which is Ford Motor Company. Henry Ford is the founder and he holds citizenship in the United States of America. The capital city of the United States of America is Washington, D.C. Answer: Washington, D.C.",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "The founder of Ford Motor Company is Henry Ford, who holds citizenship in the United States of America. The capital city of the United States of America is Washington, D.C. Answer: Washington, D.C.",
+   "iter_correct": false,
+   "iter_gold_in_context": false,
+   "iter_queries": [
+    "What is the capital city of the country where the founder of the manufacturer of Ford Transit Connect holds citizenship?",
+    "Who is the founder of the manufacturer of Ford Transit Connect?",
+    "Who is the founder of Ford Motor Company?"
+   ],
+   "iter_context_chars": 2418
+  },
+  {
+   "qidx": 99,
+   "question": "In what language are the official documents of the country where Alta IF originates written?",
+   "gold": [
+    "Swedish"
+   ],
+   "single_response": "According to the memory, Alta IF is associated with the sport of association football and originates from a country where Alta IF is associated with the sport of baseball. However, the specific language of the official documents of the country where Alta IF originates is not directly stated. The memory entry at time index 162 states that baseball was created in the United States of America, and at time index 102, Club Nouveau was created in the United States of America. Therefore, we can infer that Alta IF likely originates from the United States of America, where the official language is English.\n\nAnswer: English",
+   "single_correct": false,
+   "single_gold_in_context": true,
+   "iter_response": "Alta IF is associated with the sport of association football, and Alta IF is likely from Norway, where the official language is Norwegian. However, the memory does not explicitly state the official language of Norway.  \nAnswer: Norwegian",
+   "iter_correct": false,
+   "iter_gold_in_context": true,
+   "iter_queries": [
+    "In what language are the official documents of the country where Alta IF originates written?",
+    "What is the official language of the country where baseball originates?",
+    "In what language are the official documents of the country where association football originated written?"
+   ],
+   "iter_context_chars": 2430
+  }
+ ]
+}

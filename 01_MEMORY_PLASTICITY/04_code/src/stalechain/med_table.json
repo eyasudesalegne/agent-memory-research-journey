@@ -1,0 +1,126 @@
+{
+ "source": "openFDA drug label API (CC0), fetched 2026-11-25; sentences machine-extracted",
+ "review_status": "PENDING clinician review - not a clinical reference",
+ "pairs": [
+  {
+   "drug": "warfarin",
+   "test": "INR",
+   "label_set_id": "0cbce382-9c88-4f58-ae0f-532a841e8f95",
+   "label_effective_time": "20250617"
+  },
+  {
+   "drug": "heparin",
+   "test": "activated partial thromboplastin time",
+   "label_set_id": "02fb700d-a28c-4d45-b78d-382dc0d5986c",
+   "label_effective_time": "20250926"
+  },
+  {
+   "drug": "lithium",
+   "test": "serum lithium concentration",
+   "label_set_id": "01c4facd-ed79-4078-ba33-2044de372d0f",
+   "label_effective_time": "20260427"
+  },
+  {
+   "drug": "digoxin",
+   "test": "serum digoxin concentration",
+   "label_set_id": "03612934-62f4-4002-85af-6c66cd172acb",
+   "label_effective_time": "20240904"
+  },
+  {
+   "drug": "clozapine",
+   "test": "absolute neutrophil count",
+   "label_set_id": "09231d80-6343-4a34-bd5b-100c547fd3c9",
+   "label_effective_time": "20260313"
+  },
+  {
+   "drug": "amiodarone",
+   "test": "thyroid function tests",
+   "label_set_id": "02f4a736-63ed-4ad4-a1f1-b21a71e928bd",
+   "label_effective_time": "20240202"
+  },
+  {
+   "drug": "metformin",
+   "test": "estimated glomerular filtration rate",
+   "label_set_id": "0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+   "label_effective_time": "20260812"
+  },
+  {
+   "drug": "methotrexate",
+   "test": "complete blood count",
+   "label_set_id": "04a95db9-a124-4b97-bd71-1c37a6b3b0c8",
+   "label_effective_time": "20260518"
+  },
+  {
+   "drug": "vancomycin",
+   "test": "serum vancomycin concentration",
+   "label_set_id": "00946db3-d6c5-4534-a870-1ec6e63eda43",
+   "label_effective_time": "20260130"
+  },
+  {
+   "drug": "tacrolimus",
+   "test": "tacrolimus whole blood trough concentration",
+   "label_set_id": "08cf2861-2483-405d-a872-a88a5c235f9a",
+   "label_effective_time": "20240207"
+  },
+  {
+   "drug": "phenytoin",
+   "test": "serum phenytoin concentration",
+   "label_set_id": "035a8d4e-2063-4240-83cb-d7eebcabe301",
+   "label_effective_time": "20240409"
+  },
+  {
+   "drug": "theophylline",
+   "test": "serum theophylline concentration",
+   "label_set_id": "04f1d1da-ce61-45b3-acf4-903cc81d16da",
+   "label_effective_time": "20251204"
+  },
+  {
+   "drug": "levothyroxine",
+   "test": "thyroid-stimulating hormone",
+   "label_set_id": "008de8fd-150f-4022-8ccb-c8bfa94875c7",
+   "label_effective_time": "20260324"
+  },
+  {
+   "drug": "spironolactone",
+   "test": "serum potassium",
+   "label_set_id": "08738ad4-1607-4d55-af71-6790477353bd",
+   "label_effective_time": "20261008"
+  },
+  {
+   "drug": "isoniazid",
+   "test": "liver function tests",
+   "label_set_id": "03bf3bd5-64f9-4491-89fd-96c5c10d0129",
+   "label_effective_time": "20260216"
+  },
+  {
+   "drug": "gentamicin",
+   "test": "serum gentamicin peak and trough concentrations",
+   "label_set_id": "09cf88af-59da-f147-e063-6294a90aac99",
+   "label_effective_time": "20231110"
+  },
+  {
+   "drug": "valproic acid",
+   "test": "platelet count",
+   "label_set_id": "1286ab49-fa34-488e-e063-6394a90ad582",
+   "label_effective_time": "20240527"
+  },
+  {
+   "drug": "allopurinol",
+   "test": "serum uric acid",
+   "label_set_id": "005048dd-844f-468c-bf56-1a09727e3477",
+   "label_effective_time": "20240708"
+  },
+  {
+   "drug": "furosemide",
+   "test": "serum electrolytes",
+   "label_set_id": "01a5f094-b473-4e46-9e61-69d5ec6dd766",
+   "label_effective_time": "20230301"
+  },
+  {
+   "drug": "cyclosporine",
+   "test": "cyclosporine blood concentration",
+   "label_set_id": "1952d4c7-a40e-4924-b669-c41400774cb9",
+   "label_effective_time": "20261105"
+  }
+ ]
+}

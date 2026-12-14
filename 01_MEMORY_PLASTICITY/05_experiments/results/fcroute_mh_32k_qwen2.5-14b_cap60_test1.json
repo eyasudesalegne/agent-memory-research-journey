@@ -1,0 +1,3104 @@
+{
+ "header": {
+  "started_utc": "2026-12-01T13:30:47Z",
+  "git_commit": "77ac4502d01841fd6cd31f347a0de882bc54add4-dirty",
+  "config_hash": "ec6967e15818",
+  "python": "3.12.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "config": {
+   "script": "run_fc_route.py",
+   "rows": "mh_32k,mh_64k,mh_262k,sh_32k,sh_64k,sh_262k",
+   "model": "qwen2.5:14b",
+   "cap": 60,
+   "num_ctx": 8192,
+   "workers": 4,
+   "limit": 0,
+   "newest_by_code": true,
+   "label": "test1",
+   "row": "mh_32k",
+   "data": "MemoryAgentBench Conflict_Resolution"
+  }
+ },
+ "row": "mh_32k",
+ "n": 100,
+ "facts": 2310,
+ "accuracy": 0.53,
+ "accuracy_route": 0.8889,
+ "paths": {
+  "route": 54,
+  "fallback": 46
+ },
+ "total_tokens": 96075,
+ "calls": 348,
+ "tokens_per_question": 961,
+ "ingest_tokens": 0,
+ "seconds": 77.0,
+ "rows": [
+  {
+   "q": "Where did the religion associated with the Bagratuni Dynasty come into existence?",
+   "gold": [
+    "Taipei"
+   ],
+   "answer": "Taipei",
+   "path": "route",
+   "plan": {
+    "start": "Bagratuni Dynasty",
+    "steps": [
+     "religion",
+     "place of origin"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Bagratuni Dynasty",
+     "step": "religion",
+     "facts": 1,
+     "value": "Christianity"
+    },
+    {
+     "entity": "Christianity",
+     "step": "place of origin",
+     "facts": 14,
+     "value": "Taipei"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "From which continent does the sport of Haverfordwest County A.F.C. originally hail?",
+   "gold": [
+    "Oceania"
+   ],
+   "answer": "Europe",
+   "path": "fallback",
+   "plan": {
+    "start": "Haverfordwest County A.F.C.",
+    "steps": [
+     "sport",
+     "country of origin",
+     "continent"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Haverfordwest County A.F.C.",
+     "step": "sport",
+     "facts": 1,
+     "value": "association football"
+    },
+    {
+     "entity": "association football",
+     "step": "country of origin",
+     "facts": 60,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the birthplace of the person who founded the religion that Clemens August of Bavaria believed in?",
+   "gold": [
+    "Champa"
+   ],
+   "answer": "Champa",
+   "path": "route",
+   "plan": {
+    "start": "Clemens August of Bavaria",
+    "steps": [
+     "religion",
+     "founder",
+     "birthplace"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Clemens August of Bavaria",
+     "step": "religion",
+     "facts": 2,
+     "value": "Taoism"
+    },
+    {
+     "entity": "Taoism",
+     "step": "founder",
+     "facts": 3,
+     "value": "Juliette Gordon Low"
+    },
+    {
+     "entity": "Juliette Gordon Low",
+     "step": "birthplace",
+     "facts": 6,
+     "value": "Champa"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the name of the current head of state of the country where the sport Phoenix Inferno came from?",
+   "gold": [
+    "Sergio Mattarella"
+   ],
+   "answer": "Invalid query due to missing information",
+   "path": "fallback",
+   "plan": {
+    "start": "Phoenix Inferno",
+    "steps": [
+     "sport origin country",
+     "current head of state"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Phoenix Inferno",
+     "step": "sport origin country",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the occupation of the chairperson of the Palestine Liberation Organization?",
+   "gold": [
+    "basketball player"
+   ],
+   "answer": "basketball player",
+   "path": "route",
+   "plan": {
+    "start": "Palestine Liberation Organization",
+    "steps": [
+     "chairperson",
+     "occupation"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Palestine Liberation Organization",
+     "step": "chairperson",
+     "facts": 2,
+     "value": "Regina Ip"
+    },
+    {
+     "entity": "Regina Ip",
+     "step": "occupation",
+     "facts": 3,
+     "value": "basketball player"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "In which continent was the sport originated in the country where Andrea Pirlo's speciality derived from?",
+   "gold": [
+    "South America"
+   ],
+   "answer": "Europe",
+   "path": "fallback",
+   "plan": {
+    "start": "Andrea Pirlo",
+    "steps": [
+     "speciality",
+     "country of origin",
+     "continent"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Andrea Pirlo",
+     "step": "speciality",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which language is used as the official language in the country where The Indianapolis Star comes from?",
+   "gold": [
+    "Ukrainian"
+   ],
+   "answer": "English",
+   "path": "fallback",
+   "plan": {
+    "start": "The Indianapolis Star",
+    "steps": [
+     "publisher",
+     "headquarters",
+     "country",
+     "official language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "The Indianapolis Star",
+     "step": "publisher",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who holds the title of chief public representative in the country where Jason Motte is a citizen?",
+   "gold": [
+    "Roch Marc Christian Kaboré"
+   ],
+   "answer": "Leo Varadkar",
+   "path": "fallback",
+   "plan": {
+    "start": "Jason Motte",
+    "steps": [
+     "country of citizenship",
+     "chief public representative"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Jason Motte",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Ireland"
+    },
+    {
+     "entity": "Ireland",
+     "step": "chief public representative",
+     "facts": 25,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which language is recognized as the official language of the country that the child of the performer of \"Heartbreak Hotel\" has citizenship of?",
+   "gold": [
+    "French"
+   ],
+   "answer": "French",
+   "path": "route",
+   "plan": {
+    "start": "Heartbreak Hotel",
+    "steps": [
+     "performer",
+     "child",
+     "country of citizenship",
+     "official language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Heartbreak Hotel",
+     "step": "performer",
+     "facts": 1,
+     "value": "Elvis Presley"
+    },
+    {
+     "entity": "Elvis Presley",
+     "step": "child",
+     "facts": 9,
+     "value": "Jean-Baptiste Charcot"
+    },
+    {
+     "entity": "Jean-Baptiste Charcot",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "France"
+    },
+    {
+     "entity": "France",
+     "step": "official language",
+     "facts": 39,
+     "value": "French"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city is the capital of the country where the sport associated with the founder of Pakistan Tehreek-e-Insaf originates from?",
+   "gold": [
+    "Duluth"
+   ],
+   "answer": "Islamabad",
+   "path": "fallback",
+   "plan": {
+    "start": "Pakistan Tehreek-e-Insaf",
+    "steps": [
+     "founder",
+     "country of citizenship",
+     "sport",
+     "country of origin",
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Pakistan Tehreek-e-Insaf",
+     "step": "founder",
+     "facts": 1,
+     "value": "Imran Khan"
+    },
+    {
+     "entity": "Imran Khan",
+     "step": "country of citizenship",
+     "facts": 4,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What was the place of death of the author of \"Theaetetus\"?",
+   "gold": [
+    "Portland"
+   ],
+   "answer": "Portland",
+   "path": "route",
+   "plan": {
+    "start": "Theaetetus",
+    "steps": [
+     "author",
+     "place of death"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Theaetetus",
+     "step": "author",
+     "facts": 2,
+     "value": "Ursula K. Le Guin"
+    },
+    {
+     "entity": "Ursula K. Le Guin",
+     "step": "place of death",
+     "facts": 3,
+     "value": "Portland"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the location of the headquarters of the company that originally broadcasted Perfect Strangers?",
+   "gold": [
+    "London"
+   ],
+   "answer": "London",
+   "path": "fallback",
+   "plan": {
+    "start": "Perfect Strangers",
+    "steps": [
+     "original broadcaster",
+     "company",
+     "headquarters location"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Perfect Strangers",
+     "step": "original broadcaster",
+     "facts": 2,
+     "value": "MTV"
+    },
+    {
+     "entity": "MTV",
+     "step": "company",
+     "facts": 3,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which country did the work that was made famous by the author of \"The Andromeda Strain\" originate in?",
+   "gold": [
+    "Japan"
+   ],
+   "answer": "indeterminate",
+   "path": "fallback",
+   "plan": {
+    "start": "The Andromeda Strain",
+    "steps": [
+     "author",
+     "work",
+     "country of origin"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "The Andromeda Strain",
+     "step": "author",
+     "facts": 2,
+     "value": "Multatuli"
+    },
+    {
+     "entity": "Multatuli",
+     "step": "work",
+     "facts": 3,
+     "value": "The Andromeda Strain"
+    },
+    {
+     "entity": "The Andromeda Strain",
+     "step": "country of origin",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the country of citizenship of the chairperson of the Patriotic Union of Kurdistan?",
+   "gold": [
+    "United States of America"
+   ],
+   "answer": "United States of America",
+   "path": "route",
+   "plan": {
+    "start": "Patriotic Union of Kurdistan",
+    "steps": [
+     "chairperson",
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Patriotic Union of Kurdistan",
+     "step": "chairperson",
+     "facts": 2,
+     "value": "Sonny Perdue"
+    },
+    {
+     "entity": "Sonny Perdue",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "United States of America"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What was the location of the work of the person who founded the Kingdom of Etruria?",
+   "gold": [
+    "Washington, D.C."
+   ],
+   "answer": "Christianity",
+   "path": "fallback",
+   "plan": {
+    "start": "Kingdom of Etruria",
+    "steps": [
+     "founder",
+     "work location"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Kingdom of Etruria",
+     "step": "founder",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which country is connected with the founding of Aiginiakos F.C.?",
+   "gold": [
+    "Soviet Union"
+   ],
+   "answer": "The question cannot be answered with the given facts as they do not provide information about the country connected with the founding of Aiginiakos F.C.",
+   "path": "fallback",
+   "plan": {
+    "start": "Aiginiakos F.C.",
+    "steps": [
+     "founding location",
+     "country"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Aiginiakos F.C.",
+     "step": "founding location",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the name of the educational institution where the partner of Nicolae Ceaușescu was educated?",
+   "gold": [
+    "Baldwin Wallace University"
+   ],
+   "answer": "Baldwin Wallace University",
+   "path": "route",
+   "plan": {
+    "start": "Nicolae Ceaușescu",
+    "steps": [
+     "partner",
+     "educational institution"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Nicolae Ceaușescu",
+     "step": "partner",
+     "facts": 2,
+     "value": "Wilhelm II"
+    },
+    {
+     "entity": "Wilhelm II",
+     "step": "educational institution",
+     "facts": 3,
+     "value": "Baldwin Wallace University"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who directed or managed \"China Beach\" during its original broadcast?",
+   "gold": [
+    "Ernst Heinkel"
+   ],
+   "answer": "Unknown",
+   "path": "fallback",
+   "plan": {
+    "start": "China Beach",
+    "steps": [
+     "director",
+     "managed"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "China Beach",
+     "step": "director",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which sports discipline did Jim Kelly specialize in?",
+   "gold": [
+    "rugby"
+   ],
+   "answer": "wide receiver",
+   "path": "fallback",
+   "plan": {
+    "start": "Jim Kelly",
+    "steps": [
+     "sport discipline"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Jim Kelly",
+     "step": "sport discipline",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "In which city is the capital of the country that FC Irtysh Omsk originates from located?",
+   "gold": [
+    "Duluth"
+   ],
+   "answer": "Moscow",
+   "path": "fallback",
+   "plan": {
+    "start": "FC Irtysh Omsk",
+    "steps": [
+     "country of origin",
+     "capital",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "FC Irtysh Omsk",
+     "step": "country of origin",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "In which country is the head of state responsible for the sport originated by S.C. Salgueiros?",
+   "gold": [
+    "Oleg Tsarev"
+   ],
+   "answer": "Portugal",
+   "path": "fallback",
+   "plan": {
+    "start": "S.C. Salgueiros",
+    "steps": [
+     "sport originated",
+     "country of head of state responsible"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "S.C. Salgueiros",
+     "step": "sport originated",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which language is recognized as the official tongue of the country where Arthur comes from?",
+   "gold": [
+    "French"
+   ],
+   "answer": "French",
+   "path": "route",
+   "plan": {
+    "start": "Arthur",
+    "steps": [
+     "country of citizenship",
+     "official language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Arthur",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "French Third Republic"
+    },
+    {
+     "entity": "French Third Republic",
+     "step": "official language",
+     "facts": 2,
+     "value": "French"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What country is associated as the origin of the sport played by Shawn Bradley?",
+   "gold": [
+    "Australia"
+   ],
+   "answer": "null",
+   "path": "fallback",
+   "plan": {
+    "start": "Shawn Bradley",
+    "steps": [
+     "sport",
+     "country of origin"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Shawn Bradley",
+     "step": "sport",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the country of origin of the sport to which the head coach of Western Sydney Wanderers FC belongs?",
+   "gold": [
+    "Australia"
+   ],
+   "answer": "Australia",
+   "path": "route",
+   "plan": {
+    "start": "Western Sydney Wanderers FC",
+    "steps": [
+     "head coach",
+     "sport",
+     "country of origin"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Western Sydney Wanderers FC",
+     "step": "head coach",
+     "facts": 2,
+     "value": "Aaron Rodgers"
+    },
+    {
+     "entity": "Aaron Rodgers",
+     "step": "sport",
+     "facts": 3,
+     "value": "cricket"
+    },
+    {
+     "entity": "cricket",
+     "step": "country of origin",
+     "facts": 20,
+     "value": "Australia"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "In which city is the originating country of the music genre of \"Unforgettable\" currently headquartered?",
+   "gold": [
+    "Tokyo"
+   ],
+   "answer": "Los Angeles",
+   "path": "fallback",
+   "plan": {
+    "start": "Unforgettable",
+    "steps": [
+     "music genre",
+     "country of origin",
+     "headquarters city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Unforgettable",
+     "step": "music genre",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which languages were used by the author of the Aubrey-Maturin series in their writing and communication?",
+   "gold": [
+    "Italian"
+   ],
+   "answer": "Italian",
+   "path": "route",
+   "plan": {
+    "start": "Aubrey-Maturin series",
+    "steps": [
+     "author",
+     "languages used in writing and communication"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Aubrey-Maturin series",
+     "step": "author",
+     "facts": 2,
+     "value": "Ray Bradbury"
+    },
+    {
+     "entity": "Ray Bradbury",
+     "step": "languages used in writing and communication",
+     "facts": 3,
+     "value": "Italian"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What continent is associated with the country of citizenship of Emil Constantinescu?",
+   "gold": [
+    "Asia"
+   ],
+   "answer": "Asia",
+   "path": "route",
+   "plan": {
+    "start": "Emil Constantinescu",
+    "steps": [
+     "country of citizenship",
+     "continent"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Emil Constantinescu",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Tang Empire"
+    },
+    {
+     "entity": "Tang Empire",
+     "step": "continent",
+     "facts": 5,
+     "value": "Asia"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the person responsible for founding the religion that Michael Patrick Carroll follows?",
+   "gold": [
+    "Scooter Braun"
+   ],
+   "answer": "Scooter Braun",
+   "path": "route",
+   "plan": {
+    "start": "Michael Patrick Carroll",
+    "steps": [
+     "religion",
+     "founder"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Michael Patrick Carroll",
+     "step": "religion",
+     "facts": 2,
+     "value": "Religious Society of Friends"
+    },
+    {
+     "entity": "Religious Society of Friends",
+     "step": "founder",
+     "facts": 6,
+     "value": "Scooter Braun"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city is the center of government in the country where Augustinas Voldemaras holds a citizenship?",
+   "gold": [
+    "Nancy"
+   ],
+   "answer": "Nancy",
+   "path": "route",
+   "plan": {
+    "start": "Augustinas Voldemaras",
+    "steps": [
+     "country of citizenship",
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Augustinas Voldemaras",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Duchy of Lorraine"
+    },
+    {
+     "entity": "Duchy of Lorraine",
+     "step": "capital",
+     "facts": 2,
+     "value": "Nancy"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the name of the partner of the President of Azerbaijan?",
+   "gold": [
+    "Mahidol Adulyadej"
+   ],
+   "answer": "Mahidol Adulyadej",
+   "path": "route",
+   "plan": {
+    "start": "Azerbaijan",
+    "steps": [
+     "President",
+     "partner"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Azerbaijan",
+     "step": "President",
+     "facts": 2,
+     "value": "Prince Andrew, Duke of York"
+    },
+    {
+     "entity": "Prince Andrew, Duke of York",
+     "step": "partner",
+     "facts": 3,
+     "value": "Mahidol Adulyadej"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "what kind of music does \"Born in the U.S.A.\" fall under according to its performer?",
+   "gold": [
+    "Australian hip hop"
+   ],
+   "answer": "Australian hip hop",
+   "path": "route",
+   "plan": {
+    "start": "Born in the U.S.A.",
+    "steps": [
+     "performer",
+     "music genre"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Born in the U.S.A.",
+     "step": "performer",
+     "facts": 2,
+     "value": "Dana International"
+    },
+    {
+     "entity": "Dana International",
+     "step": "music genre",
+     "facts": 3,
+     "value": "Australian hip hop"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "In which city was the person who founded St. Bonaventure University born?",
+   "gold": [
+    "Beirut"
+   ],
+   "answer": "Church of Scotland",
+   "path": "fallback",
+   "plan": {
+    "start": "St. Bonaventure University",
+    "steps": [
+     "founder",
+     "place of birth",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "St. Bonaventure University",
+     "step": "founder",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the name of the person who directed or managed the broadcaster that originally aired \"Soap\"?",
+   "gold": [
+    "Ernst Heinkel"
+   ],
+   "answer": "Ernst Heinkel",
+   "path": "route",
+   "plan": {
+    "start": "Soap",
+    "steps": [
+     "original broadcaster",
+     "director or manager"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Soap",
+     "step": "original broadcaster",
+     "facts": 1,
+     "value": "American Broadcasting Company"
+    },
+    {
+     "entity": "American Broadcasting Company",
+     "step": "director or manager",
+     "facts": 16,
+     "value": "Ernst Heinkel"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city serves as the capital of the country where the sport played by Brook Lopez originates?",
+   "gold": [
+    "Russellville"
+   ],
+   "answer": "London",
+   "path": "fallback",
+   "plan": {
+    "start": "Brook Lopez",
+    "steps": [
+     "sport",
+     "country of origin",
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Brook Lopez",
+     "step": "sport",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "In what location did the person who founded Chanel pass away?",
+   "gold": [
+    "Montmélian"
+   ],
+   "answer": "Montmélian",
+   "path": "route",
+   "plan": {
+    "start": "Chanel",
+    "steps": [
+     "founder",
+     "place of death"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Chanel",
+     "step": "founder",
+     "facts": 3,
+     "value": "Andy Warhol"
+    },
+    {
+     "entity": "Andy Warhol",
+     "step": "place of death",
+     "facts": 3,
+     "value": "Montmélian"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "The chairperson of the Liberal Democratic Party belongs to a religion. In what city or country was it founded?",
+   "gold": [
+    "Melbourne"
+   ],
+   "answer": "Melbourne",
+   "path": "route",
+   "plan": {
+    "start": "Liberal Democratic Party",
+    "steps": [
+     "chairperson",
+     "religion",
+     "place of founding"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Liberal Democratic Party",
+     "step": "chairperson",
+     "facts": 2,
+     "value": "Jean-Claude Juncker"
+    },
+    {
+     "entity": "Jean-Claude Juncker",
+     "step": "religion",
+     "facts": 3,
+     "value": "Nation of Islam"
+    },
+    {
+     "entity": "Nation of Islam",
+     "step": "place of founding",
+     "facts": 3,
+     "value": "Melbourne"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which language is recognized as the official language in the country where \"Little Miss Sunshine\" comes from?",
+   "gold": [
+    "Finnish"
+   ],
+   "answer": "Finnish",
+   "path": "route",
+   "plan": {
+    "start": "Little Miss Sunshine",
+    "steps": [
+     "country of origin",
+     "official language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Little Miss Sunshine",
+     "step": "country of origin",
+     "facts": 2,
+     "value": "United Kingdom"
+    },
+    {
+     "entity": "United Kingdom",
+     "step": "official language",
+     "facts": 58,
+     "value": "Finnish"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the capital city of the country where the founder of the manufacturer of Ford Transit Connect holds citizenship?",
+   "gold": [
+    "Paris"
+   ],
+   "answer": "Grosseto",
+   "path": "route",
+   "plan": {
+    "start": "Ford Transit Connect",
+    "steps": [
+     "manufacturer",
+     "founder",
+     "country of citizenship",
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Ford Transit Connect",
+     "step": "manufacturer",
+     "facts": 1,
+     "value": "Ford Motor Company"
+    },
+    {
+     "entity": "Ford Motor Company",
+     "step": "founder",
+     "facts": 10,
+     "value": "Henri Grégoire"
+    },
+    {
+     "entity": "Henri Grégoire",
+     "step": "country of citizenship",
+     "facts": 5,
+     "value": "India"
+    },
+    {
+     "entity": "India",
+     "step": "capital",
+     "facts": 24,
+     "value": "Grosseto"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "In which language proceedings of the sport associated with Aris Thessaloniki F.C. are conducted in the country of its origin?",
+   "gold": [
+    "Arabic"
+   ],
+   "answer": "Arabic",
+   "path": "fallback",
+   "plan": {
+    "start": "Aris Thessaloniki F.C.",
+    "steps": [
+     "sport",
+     "country of origin",
+     "language of proceedings"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Aris Thessaloniki F.C.",
+     "step": "sport",
+     "facts": 2,
+     "value": "cricket"
+    },
+    {
+     "entity": "cricket",
+     "step": "country of origin",
+     "facts": 20,
+     "value": "Australia"
+    },
+    {
+     "entity": "Australia",
+     "step": "language of proceedings",
+     "facts": 15,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the country of citizenship of the author of \"Starship Troopers\"?",
+   "gold": [
+    "United Kingdom"
+   ],
+   "answer": "United Kingdom",
+   "path": "route",
+   "plan": {
+    "start": "Starship Troopers",
+    "steps": [
+     "author",
+     "country of citizenship"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Starship Troopers",
+     "step": "author",
+     "facts": 2,
+     "value": "Daphne du Maurier"
+    },
+    {
+     "entity": "Daphne du Maurier",
+     "step": "country of citizenship",
+     "facts": 5,
+     "value": "United Kingdom"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "In which city did the individual who established Blériot pass away?",
+   "gold": [
+    "Pune"
+   ],
+   "answer": "Paris",
+   "path": "fallback",
+   "plan": {
+    "start": "Blériot",
+    "steps": [
+     "established",
+     "individual",
+     "place of death",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Blériot",
+     "step": "established",
+     "facts": 3,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who is currently the chairperson of the institution where the Chicago Boys received their education?",
+   "gold": [
+    "Sushma Swaraj"
+   ],
+   "answer": "Sushma Swaraj",
+   "path": "route",
+   "plan": {
+    "start": "Chicago Boys",
+    "steps": [
+     "institution",
+     "current chairperson"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Chicago Boys",
+     "step": "institution",
+     "facts": 2,
+     "value": "Yale University"
+    },
+    {
+     "entity": "Yale University",
+     "step": "current chairperson",
+     "facts": 8,
+     "value": "Sushma Swaraj"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "At which educational organization did the author of the Lorentz ether theory receive their education?",
+   "gold": [
+    "University of Oxford"
+   ],
+   "answer": "University of Oxford",
+   "path": "route",
+   "plan": {
+    "start": "Lorentz ether theory",
+    "steps": [
+     "author",
+     "educational organization"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Lorentz ether theory",
+     "step": "author",
+     "facts": 2,
+     "value": "William Shakespeare"
+    },
+    {
+     "entity": "William Shakespeare",
+     "step": "educational organization",
+     "facts": 18,
+     "value": "University of Oxford"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the religious affiliation of the person who founded the Transcendental Meditation movement?",
+   "gold": [
+    "atheism"
+   ],
+   "answer": "atheism",
+   "path": "route",
+   "plan": {
+    "start": "Transcendental Meditation movement",
+    "steps": [
+     "founder",
+     "religious affiliation"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Transcendental Meditation movement",
+     "step": "founder",
+     "facts": 2,
+     "value": "Adalbert of Prague"
+    },
+    {
+     "entity": "Adalbert of Prague",
+     "step": "religious affiliation",
+     "facts": 3,
+     "value": "atheism"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city is the birthplace of the founder associated with Niagara University's religion?",
+   "gold": [
+    "Epworth"
+   ],
+   "answer": "Washington, D.C.",
+   "path": "fallback",
+   "plan": {
+    "start": "Niagara University",
+    "steps": [
+     "religion",
+     "founder",
+     "birthplace",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Niagara University",
+     "step": "religion",
+     "facts": 2,
+     "value": "Methodism"
+    },
+    {
+     "entity": "Methodism",
+     "step": "founder",
+     "facts": 19,
+     "value": "Joseph Goebbels"
+    },
+    {
+     "entity": "Joseph Goebbels",
+     "step": "birthplace",
+     "facts": 5,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the location of the headquarters of the company that employed Ward Kimball?",
+   "gold": [
+    "Plovdiv"
+   ],
+   "answer": "Plovdiv",
+   "path": "route",
+   "plan": {
+    "start": "Ward Kimball",
+    "steps": [
+     "employer",
+     "headquarters location"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Ward Kimball",
+     "step": "employer",
+     "facts": 2,
+     "value": "Google"
+    },
+    {
+     "entity": "Google",
+     "step": "headquarters location",
+     "facts": 9,
+     "value": "Plovdiv"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the name of the chief of state of the country where Leo Stein holds citizenship?",
+   "gold": [
+    "Connachta"
+   ],
+   "answer": "Ole Johan Vierdal",
+   "path": "route",
+   "plan": {
+    "start": "Leo Stein",
+    "steps": [
+     "country of citizenship",
+     "chief of state"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Leo Stein",
+     "step": "country of citizenship",
+     "facts": 1,
+     "value": "United States of America"
+    },
+    {
+     "entity": "United States of America",
+     "step": "chief of state",
+     "facts": 60,
+     "value": "Ole Johan Vierdal"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the birthplace of the founder of the religion followed by Leo I the Thracian?",
+   "gold": [
+    "Epworth"
+   ],
+   "answer": "Berlin",
+   "path": "fallback",
+   "plan": {
+    "start": "Leo I the Thracian",
+    "steps": [
+     "religion",
+     "founder",
+     "birthplace"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Leo I the Thracian",
+     "step": "religion",
+     "facts": 2,
+     "value": "Methodism"
+    },
+    {
+     "entity": "Methodism",
+     "step": "founder",
+     "facts": 19,
+     "value": "Joseph Goebbels"
+    },
+    {
+     "entity": "Joseph Goebbels",
+     "step": "birthplace",
+     "facts": 5,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the sport in which Tyrone Willingham specializes and plays a special position on the team?",
+   "gold": [
+    "Muay Thai"
+   ],
+   "answer": "American football",
+   "path": "fallback",
+   "plan": {
+    "start": "Tyrone Willingham",
+    "steps": [
+     "sport",
+     "special position"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Tyrone Willingham",
+     "step": "sport",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the birthplace of the writer of \"L.A. Confidential\"?",
+   "gold": [
+    "Dykanka"
+   ],
+   "answer": "Dykanka",
+   "path": "route",
+   "plan": {
+    "start": "L.A. Confidential",
+    "steps": [
+     "writer",
+     "birthplace"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "L.A. Confidential",
+     "step": "writer",
+     "facts": 2,
+     "value": "Guy Debord"
+    },
+    {
+     "entity": "Guy Debord",
+     "step": "birthplace",
+     "facts": 3,
+     "value": "Dykanka"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which continent does the country where François Furet holds citizenship belong to?",
+   "gold": [
+    "North America"
+   ],
+   "answer": "North America",
+   "path": "route",
+   "plan": {
+    "start": "François Furet",
+    "steps": [
+     "country of citizenship",
+     "continent"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "François Furet",
+     "step": "country of citizenship",
+     "facts": 1,
+     "value": "France"
+    },
+    {
+     "entity": "France",
+     "step": "continent",
+     "facts": 39,
+     "value": "North America"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which city acts as the capital of the country of origin of the musical genre that is associated with Garth Brooks' spouse?",
+   "gold": [
+    "Harrisville"
+   ],
+   "answer": "Washington D.C.",
+   "path": "fallback",
+   "plan": {
+    "start": "Garth Brooks",
+    "steps": [
+     "spouse",
+     "musical genre",
+     "country of origin",
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Garth Brooks",
+     "step": "spouse",
+     "facts": 2,
+     "value": "Josh Homme"
+    },
+    {
+     "entity": "Josh Homme",
+     "step": "musical genre",
+     "facts": 3,
+     "value": "hardcore punk"
+    },
+    {
+     "entity": "hardcore punk",
+     "step": "country of origin",
+     "facts": 2,
+     "value": "United States of America"
+    },
+    {
+     "entity": "United States of America",
+     "step": "capital",
+     "facts": 60,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "In which city is the capital located of the country where the director/producer of \"666 Park Avenue\" is a citizen?",
+   "gold": [
+    "Beaumont"
+   ],
+   "answer": "Washington",
+   "path": "fallback",
+   "plan": {
+    "start": "666 Park Avenue",
+    "steps": [
+     "director/producer",
+     "country of citizenship",
+     "capital",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "666 Park Avenue",
+     "step": "director/producer",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "In which country did the sport associated with the Philippine Basketball Association Draft originate?",
+   "gold": [
+    "Soviet Union"
+   ],
+   "answer": "Soviet Union",
+   "path": "route",
+   "plan": {
+    "start": "Philippine Basketball Association Draft",
+    "steps": [
+     "sport",
+     "country of origin"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Philippine Basketball Association Draft",
+     "step": "sport",
+     "facts": 1,
+     "value": "basketball"
+    },
+    {
+     "entity": "basketball",
+     "step": "country of origin",
+     "facts": 33,
+     "value": "Soviet Union"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the birthplace of the person who created Indiana Jones?",
+   "gold": [
+    "Lüftelberg"
+   ],
+   "answer": "Lüftelberg",
+   "path": "route",
+   "plan": {
+    "start": "Indiana Jones",
+    "steps": [
+     "creator",
+     "birthplace"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Indiana Jones",
+     "step": "creator",
+     "facts": 2,
+     "value": "A. A. Milne"
+    },
+    {
+     "entity": "A. A. Milne",
+     "step": "birthplace",
+     "facts": 7,
+     "value": "Lüftelberg"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the capital city of the country whose country of origin of the author of the notable work \"Beyond Good and Evil\"?",
+   "gold": [
+    "Harrisville"
+   ],
+   "answer": "Germany",
+   "path": "fallback",
+   "plan": {
+    "start": "Beyond Good and Evil",
+    "steps": [
+     "author",
+     "country of origin",
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Beyond Good and Evil",
+     "step": "author",
+     "facts": 1,
+     "value": "Friedrich Nietzsche"
+    },
+    {
+     "entity": "Friedrich Nietzsche",
+     "step": "country of origin",
+     "facts": 4,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the birthplace of the person who wrote \"1984\"?",
+   "gold": [
+    "Constantinople"
+   ],
+   "answer": "Constantinople",
+   "path": "route",
+   "plan": {
+    "start": "1984",
+    "steps": [
+     "author",
+     "birthplace"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "1984",
+     "step": "author",
+     "facts": 2,
+     "value": "Constantine VII"
+    },
+    {
+     "entity": "Constantine VII",
+     "step": "birthplace",
+     "facts": 2,
+     "value": "Constantinople"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What language did the author of \"A Passage to India\" speak, write or sign in?",
+   "gold": [
+    "Spanish"
+   ],
+   "answer": "Spanish",
+   "path": "fallback",
+   "plan": {
+    "start": "A Passage to India",
+    "steps": [
+     "author",
+     "language of work"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "A Passage to India",
+     "step": "author",
+     "facts": 2,
+     "value": "Federico García Lorca"
+    },
+    {
+     "entity": "Federico García Lorca",
+     "step": "language of work",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What city serves as the capital of the country where \"The Undead\" came from?",
+   "gold": [
+    "Rupnagar"
+   ],
+   "answer": "London",
+   "path": "fallback",
+   "plan": {
+    "start": "The Undead",
+    "steps": [
+     "author",
+     "country of citizenship",
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "The Undead",
+     "step": "author",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which language is considered as the official language of the religion associated with the partner of the individual who performed \"Hunky Dory\"?",
+   "gold": [
+    "Picard"
+   ],
+   "answer": "Picard",
+   "path": "route",
+   "plan": {
+    "start": "Hunky Dory",
+    "steps": [
+     "performer",
+     "partner",
+     "religion",
+     "official language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Hunky Dory",
+     "step": "performer",
+     "facts": 2,
+     "value": "John Legend"
+    },
+    {
+     "entity": "John Legend",
+     "step": "partner",
+     "facts": 3,
+     "value": "Uthman ibn Affan"
+    },
+    {
+     "entity": "Uthman ibn Affan",
+     "step": "religion",
+     "facts": 2,
+     "value": "Islam"
+    },
+    {
+     "entity": "Islam",
+     "step": "official language",
+     "facts": 15,
+     "value": "Picard"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What languages does Amber Heard's significant other know how to speak, write, or sign?",
+   "gold": [
+    "Danish"
+   ],
+   "answer": "Danish",
+   "path": "route",
+   "plan": {
+    "start": "Amber Heard",
+    "steps": [
+     "significant other",
+     "languages"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Amber Heard",
+     "step": "significant other",
+     "facts": 1,
+     "value": "Johnny Depp"
+    },
+    {
+     "entity": "Johnny Depp",
+     "step": "languages",
+     "facts": 3,
+     "value": "Danish"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What continent is the birthplace of the CEO of the developer of \"Windows Communication Foundation\" located in?",
+   "gold": [
+    "North America"
+   ],
+   "answer": "Africa",
+   "path": "route",
+   "plan": {
+    "start": "Windows Communication Foundation",
+    "steps": [
+     "developer",
+     "CEO",
+     "place of birth",
+     "continent"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Windows Communication Foundation",
+     "step": "developer",
+     "facts": 1,
+     "value": "Microsoft"
+    },
+    {
+     "entity": "Microsoft",
+     "step": "CEO",
+     "facts": 17,
+     "value": "Steve Jobs"
+    },
+    {
+     "entity": "Steve Jobs",
+     "step": "place of birth",
+     "facts": 7,
+     "value": "Kraków"
+    },
+    {
+     "entity": "Kraków",
+     "step": "continent",
+     "facts": 3,
+     "value": "Africa"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What was the work location of the person who founded the religion associated with Edmund Ignatius Rice?",
+   "gold": [
+    "Riyadh Region"
+   ],
+   "answer": "Kilcoona",
+   "path": "fallback",
+   "plan": {
+    "start": "Edmund Ignation Rice",
+    "steps": [
+     "religion founded",
+     "founder",
+     "work location"
+    ]
+   },
+   "trace": [],
+   "correct": false
+  },
+  {
+   "q": "What is the name of the individual serving as the chief of state of the country where Maccabi Ironi Ashdod F.C. originated?",
+   "gold": [
+    "Sergio Mattarella"
+   ],
+   "answer": "NaN",
+   "path": "fallback",
+   "plan": {
+    "start": "Maccabi Ironi Ashdod F.C.",
+    "steps": [
+     "country of origin",
+     "chief of state"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Maccabi Ironi Ashdod F.C.",
+     "step": "country of origin",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which person was the founder of the company that manufactured the Ford Fairmont?",
+   "gold": [
+    "Peter the Great"
+   ],
+   "answer": "Peter the Great",
+   "path": "route",
+   "plan": {
+    "start": "Ford Fairmont",
+    "steps": [
+     "manufacturer",
+     "founder"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Ford Fairmont",
+     "step": "manufacturer",
+     "facts": 2,
+     "value": "Citroën"
+    },
+    {
+     "entity": "Citroën",
+     "step": "founder",
+     "facts": 3,
+     "value": "Peter the Great"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the place of death of the performer of the song collection \"Back to Black\"?",
+   "gold": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "path": "route",
+   "plan": {
+    "start": "Back to Black",
+    "steps": [
+     "performer",
+     "place of death"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Back to Black",
+     "step": "performer",
+     "facts": 2,
+     "value": "Frank Zappa"
+    },
+    {
+     "entity": "Frank Zappa",
+     "step": "place of death",
+     "facts": 3,
+     "value": "Berlin"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is responsible for the foundation of the location where Kittilä's official language is spoken?",
+   "gold": [
+    "Stirling Silliphanta"
+   ],
+   "answer": "Mikael Agricola",
+   "path": "fallback",
+   "plan": {
+    "start": "Kittilä",
+    "steps": [
+     "official language",
+     "language of",
+     "speakers",
+     "founder"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Kittilä",
+     "step": "official language",
+     "facts": 1,
+     "value": "Finnish"
+    },
+    {
+     "entity": "Finnish",
+     "step": "language of",
+     "facts": 11,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Who currently holds the title of head of state of the country where David Graveney was born?",
+   "gold": [
+    "Alassane Dramane Ouattara"
+   ],
+   "answer": "Queen Elizabeth II",
+   "path": "fallback",
+   "plan": {
+    "start": "David Graveney",
+    "steps": [
+     "country of birth",
+     "head of state"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "David Graveney",
+     "step": "country of birth",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the city where the manufacturer of Mercedes-Benz W126 has its headquarters?",
+   "gold": [
+    "Chicago"
+   ],
+   "answer": "Chicago",
+   "path": "route",
+   "plan": {
+    "start": "Mercedes-Benz W126",
+    "steps": [
+     "manufacturer",
+     "headquarters city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Mercedes-Benz W126",
+     "step": "manufacturer",
+     "facts": 1,
+     "value": "Daimler-Benz"
+    },
+    {
+     "entity": "Daimler-Benz",
+     "step": "headquarters city",
+     "facts": 3,
+     "value": "Chicago"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the name of the individual who manages the network that first broadcasted \"General Hospital\"?",
+   "gold": [
+    "Ernst Heinkel"
+   ],
+   "answer": "Ernst Heinkel",
+   "path": "fallback",
+   "plan": {
+    "start": "General Hospital",
+    "steps": [
+     "network that first broadcasted",
+     "manager"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "General Hospital",
+     "step": "network that first broadcasted",
+     "facts": 1,
+     "value": "American Broadcasting Company"
+    },
+    {
+     "entity": "American Broadcasting Company",
+     "step": "manager",
+     "facts": 16,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the name of the capital of the country where the sport coached by the head coach of the Cleveland Indians was invented?",
+   "gold": [
+    "Amposta"
+   ],
+   "answer": "Amposta",
+   "path": "route",
+   "plan": {
+    "start": "Cleveland Indians",
+    "steps": [
+     "head coach",
+     "sport",
+     "country of invention",
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Cleveland Indians",
+     "step": "head coach",
+     "facts": 2,
+     "value": "Neil Lennon"
+    },
+    {
+     "entity": "Neil Lennon",
+     "step": "sport",
+     "facts": 3,
+     "value": "football"
+    },
+    {
+     "entity": "football",
+     "step": "country of invention",
+     "facts": 60,
+     "value": "England"
+    },
+    {
+     "entity": "England",
+     "step": "capital",
+     "facts": 23,
+     "value": "Amposta"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which language or languages are spoken, written or signed by the creator of the TV series \"24\"?",
+   "gold": [
+    "Japanese"
+   ],
+   "answer": "Japanese",
+   "path": "route",
+   "plan": {
+    "start": "24",
+    "steps": [
+     "creator",
+     "languages spoken, written or signed"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "24",
+     "step": "creator",
+     "facts": 2,
+     "value": "Akira Toriyama"
+    },
+    {
+     "entity": "Akira Toriyama",
+     "step": "languages spoken, written or signed",
+     "facts": 2,
+     "value": "Japanese"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the capital city of the country where Pepe Reina's sport originates from?",
+   "gold": [
+    "Oderzo"
+   ],
+   "answer": "Madrid",
+   "path": "fallback",
+   "plan": {
+    "start": "Pepe Reina",
+    "steps": [
+     "sport",
+     "country of origin",
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Pepe Reina",
+     "step": "sport",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the name of the capital city of the country where the founder of the manufacturer of Ford F-Series hailed from?",
+   "gold": [
+    "New Delhi"
+   ],
+   "answer": "Grosseto",
+   "path": "route",
+   "plan": {
+    "start": "Ford F-Series",
+    "steps": [
+     "manufacturer",
+     "founder",
+     "country of citizenship",
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Ford F-Series",
+     "step": "manufacturer",
+     "facts": 1,
+     "value": "Ford Motor Company"
+    },
+    {
+     "entity": "Ford Motor Company",
+     "step": "founder",
+     "facts": 10,
+     "value": "Henri Grégoire"
+    },
+    {
+     "entity": "Henri Grégoire",
+     "step": "country of citizenship",
+     "facts": 5,
+     "value": "India"
+    },
+    {
+     "entity": "India",
+     "step": "capital",
+     "facts": 24,
+     "value": "Grosseto"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which city is the seat of government of the country whose head of government formed the Monti Cabinet?",
+   "gold": [
+    "Duluth"
+   ],
+   "answer": "Rome",
+   "path": "fallback",
+   "plan": {
+    "start": "Monti Cabinet",
+    "steps": [
+     "head of government",
+     "country of citizenship",
+     "seat of government"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Monti Cabinet",
+     "step": "head of government",
+     "facts": 1,
+     "value": "Mario Monti"
+    },
+    {
+     "entity": "Mario Monti",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Italy"
+    },
+    {
+     "entity": "Italy",
+     "step": "seat of government",
+     "facts": 20,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "Which city serves as the headquarters location of the educational institution where the spouse of Federico Fellini studied?",
+   "gold": [
+    "888 7th Avenue"
+   ],
+   "answer": "Birmingham",
+   "path": "fallback",
+   "plan": {
+    "start": "Federico Fellini",
+    "steps": [
+     "spouse",
+     "educational institution",
+     "headquarters location",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Federico Fellini",
+     "step": "spouse",
+     "facts": 1,
+     "value": "Giulietta Masina"
+    },
+    {
+     "entity": "Giulietta Masina",
+     "step": "educational institution",
+     "facts": 3,
+     "value": "University of Birmingham"
+    },
+    {
+     "entity": "University of Birmingham",
+     "step": "headquarters location",
+     "facts": 4,
+     "value": "888 7th Avenue"
+    },
+    {
+     "entity": "888 7th Avenue",
+     "step": "city",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the name of the capital city of the country that the author of \"Sin City\" comes from?",
+   "gold": [
+    "Lima"
+   ],
+   "answer": "Lima",
+   "path": "route",
+   "plan": {
+    "start": "Sin City",
+    "steps": [
+     "author",
+     "country of citizenship",
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Sin City",
+     "step": "author",
+     "facts": 1,
+     "value": "Frank Miller"
+    },
+    {
+     "entity": "Frank Miller",
+     "step": "country of citizenship",
+     "facts": 4,
+     "value": "Peru"
+    },
+    {
+     "entity": "Peru",
+     "step": "capital",
+     "facts": 2,
+     "value": "Lima"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the location of the headquarters of the company where Leonte Răutu worked?",
+   "gold": [
+    "Ankara"
+   ],
+   "answer": "Ankara",
+   "path": "route",
+   "plan": {
+    "start": "Leonte Răutu",
+    "steps": [
+     "employer",
+     "headquarters location"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Leonte Răutu",
+     "step": "employer",
+     "facts": 1,
+     "value": "University of Bucharest"
+    },
+    {
+     "entity": "University of Bucharest",
+     "step": "headquarters location",
+     "facts": 5,
+     "value": "Ankara"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Where was the birthplace of the founder of the institution that created Cardinal Stritch University?",
+   "gold": [
+    "Epworth"
+   ],
+   "answer": "null",
+   "path": "fallback",
+   "plan": {
+    "start": "Cardinal Stritch University",
+    "steps": [
+     "founder",
+     "birthplace"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Cardinal Stritch University",
+     "step": "founder",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What was the place of work of the individual who founded the religion that Justus Lipsius believed in?",
+   "gold": [
+    "Edinburgh"
+   ],
+   "answer": "Beirut",
+   "path": "fallback",
+   "plan": {
+    "start": "Justus Lipsius",
+    "steps": [
+     "religion",
+     "founder",
+     "place of work"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Justus Lipsius",
+     "step": "religion",
+     "facts": 2,
+     "value": "Church of Scotland"
+    },
+    {
+     "entity": "Church of Scotland",
+     "step": "founder",
+     "facts": 6,
+     "value": "Bachir Gemayel"
+    },
+    {
+     "entity": "Bachir Gemayel",
+     "step": "place of work",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the name of the current head of government of the country where Leo Gordon holds citizenship?",
+   "gold": [
+    "Ole Johan Vierdal"
+   ],
+   "answer": "Brigham Young",
+   "path": "route",
+   "plan": {
+    "start": "Leo Gordon",
+    "steps": [
+     "country of citizenship",
+     "current head of government"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Leo Gordon",
+     "step": "country of citizenship",
+     "facts": 1,
+     "value": "United States of America"
+    },
+    {
+     "entity": "United States of America",
+     "step": "current head of government",
+     "facts": 60,
+     "value": "Brigham Young"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What was the sport that Hines Ward competed in professionally?",
+   "gold": [
+    "field hockey"
+   ],
+   "answer": "American football",
+   "path": "fallback",
+   "plan": {
+    "start": "Hines Ward",
+    "steps": [
+     "sport"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Hines Ward",
+     "step": "sport",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "In which continent is the location of the headquarters of Airbnb situated?",
+   "gold": [
+    "Africa"
+   ],
+   "answer": "Africa",
+   "path": "route",
+   "plan": {
+    "start": "Airbnb",
+    "steps": [
+     "headquarters location",
+     "continent"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Airbnb",
+     "step": "headquarters location",
+     "facts": 1,
+     "value": "San Francisco"
+    },
+    {
+     "entity": "San Francisco",
+     "step": "continent",
+     "facts": 5,
+     "value": "Africa"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What is the place of death of the partner of Katherine Mansfield?",
+   "gold": [
+    "Birmingham"
+   ],
+   "answer": "Birmingham",
+   "path": "route",
+   "plan": {
+    "start": "Katherine Mansfield",
+    "steps": [
+     "partner",
+     "place of death"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Katherine Mansfield",
+     "step": "partner",
+     "facts": 2,
+     "value": "John V Palaiologos"
+    },
+    {
+     "entity": "John V Palaiologos",
+     "step": "place of death",
+     "facts": 3,
+     "value": "Birmingham"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the highest-ranking official of the country that Władysław Anders holds a citizenship of?",
+   "gold": [
+    "Elizabeth II"
+   ],
+   "answer": "Elizabeth II",
+   "path": "fallback",
+   "plan": {
+    "start": "Władysław Anders",
+    "steps": [
+     "country of citizenship",
+     "highest-ranking official"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Władysław Anders",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "England"
+    },
+    {
+     "entity": "England",
+     "step": "highest-ranking official",
+     "facts": 23,
+     "value": null
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which company, organization, or institution was responsible for the author of the Luther Bible?",
+   "gold": [
+    "British Broadcasting Corporation"
+   ],
+   "answer": "British Broadcasting Corporation",
+   "path": "route",
+   "plan": {
+    "start": "Luther Bible",
+    "steps": [
+     "author",
+     "employer"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Luther Bible",
+     "step": "author",
+     "facts": 1,
+     "value": "Martin Luther"
+    },
+    {
+     "entity": "Martin Luther",
+     "step": "employer",
+     "facts": 9,
+     "value": "British Broadcasting Corporation"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What city serves as the capital of the country that Kelly McGillis is a citizen of?",
+   "gold": [
+    "Vienna"
+   ],
+   "answer": "Vienna",
+   "path": "route",
+   "plan": {
+    "start": "Kelly McGillis",
+    "steps": [
+     "country of citizenship",
+     "capital"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Kelly McGillis",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Austria"
+    },
+    {
+     "entity": "Austria",
+     "step": "capital",
+     "facts": 2,
+     "value": "Vienna"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Who is the political leader of the country where the sport associated with Terry Collins was first practiced?",
+   "gold": [
+    "Shinzō Abe"
+   ],
+   "answer": "Sinzō Abe",
+   "path": "fallback",
+   "plan": {
+    "start": "Terry Collins",
+    "steps": [
+     "sport",
+     "country of origin",
+     "political leader"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Terry Collins",
+     "step": "sport",
+     "facts": 1,
+     "value": "baseball"
+    },
+    {
+     "entity": "baseball",
+     "step": "country of origin",
+     "facts": 38,
+     "value": "Japan"
+    },
+    {
+     "entity": "Japan",
+     "step": "political leader",
+     "facts": 20,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "In which city was the person who founded the religion of Joseph de Maistre born?",
+   "gold": [
+    "Epworth"
+   ],
+   "answer": "",
+   "path": "fallback",
+   "plan": {
+    "start": "Joseph de Maistre",
+    "steps": [
+     "religion founder",
+     "birth place"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Joseph de Maistre",
+     "step": "religion founder",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the name of the person who directed/managed the original broadcaster of Agents of S.H.I.E.L.D.?",
+   "gold": [
+    "Ernst Heinkel"
+   ],
+   "answer": "Ernst Heinkel",
+   "path": "route",
+   "plan": {
+    "start": "Agents of S.H.I.E.L.D.",
+    "steps": [
+     "original broadcaster",
+     "director/manager"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Agents of S.H.I.E.L.D.",
+     "step": "original broadcaster",
+     "facts": 1,
+     "value": "American Broadcasting Company"
+    },
+    {
+     "entity": "American Broadcasting Company",
+     "step": "director/manager",
+     "facts": 16,
+     "value": "Ernst Heinkel"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "In what city is located the capital of the country where the director/producer of the original broadcaster of \"The Addams Family\" holds a citizenship?",
+   "gold": [
+    "Berlin"
+   ],
+   "answer": "Beaumont",
+   "path": "fallback",
+   "plan": {
+    "start": "The Addams Family",
+    "steps": [
+     "original broadcaster",
+     "director/producer",
+     "country of citizenship",
+     "capital",
+     "city"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "The Addams Family",
+     "step": "original broadcaster",
+     "facts": 1,
+     "value": "American Broadcasting Company"
+    },
+    {
+     "entity": "American Broadcasting Company",
+     "step": "director/producer",
+     "facts": 16,
+     "value": "Ernst Heinkel"
+    },
+    {
+     "entity": "Ernst Heinkel",
+     "step": "country of citizenship",
+     "facts": 3,
+     "value": "Tang Empire"
+    },
+    {
+     "entity": "Tang Empire",
+     "step": "capital",
+     "facts": 5,
+     "value": "Beaumont"
+    },
+    {
+     "entity": "Beaumont",
+     "step": "city",
+     "facts": 1,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "In which continent is the country of citizenship of Shaun Udal located?",
+   "gold": [
+    "South America"
+   ],
+   "answer": "South America",
+   "path": "route",
+   "plan": {
+    "start": "Shaun Udal",
+    "steps": [
+     "country of citizenship",
+     "continent"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Shaun Udal",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Denmark"
+    },
+    {
+     "entity": "Denmark",
+     "step": "continent",
+     "facts": 10,
+     "value": "South America"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "What was the work location of the creator of Claude Frollo?",
+   "gold": [
+    "Austin"
+   ],
+   "answer": "Austin",
+   "path": "route",
+   "plan": {
+    "start": "Claude Frollo",
+    "steps": [
+     "creator",
+     "work location"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Claude Frollo",
+     "step": "creator",
+     "facts": 2,
+     "value": "Diego Rivera"
+    },
+    {
+     "entity": "Diego Rivera",
+     "step": "work location",
+     "facts": 3,
+     "value": "Austin"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "In which language does the government of the country of citizenship of W. G. Sebald conduct official business?",
+   "gold": [
+    "English"
+   ],
+   "answer": "English",
+   "path": "route",
+   "plan": {
+    "start": "W. G. Sebald",
+    "steps": [
+     "country of citizenship",
+     "official language"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "W. G. Sebald",
+     "step": "country of citizenship",
+     "facts": 1,
+     "value": "Germany"
+    },
+    {
+     "entity": "Germany",
+     "step": "official language",
+     "facts": 25,
+     "value": "English"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "Which music style is performed by the artist who goes by the name of Will Schuester?",
+   "gold": [
+    "hip hop music"
+   ],
+   "answer": "The question cannot be answered with the given facts as they only provide information about who performed the character Will Schuester and do not give any information about the music style.",
+   "path": "fallback",
+   "plan": {
+    "start": "Will Schuester",
+    "steps": [
+     "music style"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Will Schuester",
+     "step": "music style",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "What is the country of origin of the sport associated with Gary SouthShore RailCats?",
+   "gold": [
+    "Japan"
+   ],
+   "answer": "Japan",
+   "path": "route",
+   "plan": {
+    "start": "Gary SouthShore RailCats",
+    "steps": [
+     "sport",
+     "country of origin"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Gary SouthShore RailCats",
+     "step": "sport",
+     "facts": 1,
+     "value": "baseball"
+    },
+    {
+     "entity": "baseball",
+     "step": "country of origin",
+     "facts": 38,
+     "value": "Japan"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "To which continent does the country of citizenship of the CEO of Telmex belong?",
+   "gold": [
+    "Africa"
+   ],
+   "answer": "Europe",
+   "path": "route",
+   "plan": {
+    "start": "Telmex",
+    "steps": [
+     "CEO",
+     "country of citizenship",
+     "continent"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Telmex",
+     "step": "CEO",
+     "facts": 2,
+     "value": "Armin Veh"
+    },
+    {
+     "entity": "Armin Veh",
+     "step": "country of citizenship",
+     "facts": 2,
+     "value": "Germany"
+    },
+    {
+     "entity": "Germany",
+     "step": "continent",
+     "facts": 25,
+     "value": "Europe"
+    }
+   ],
+   "correct": false
+  },
+  {
+   "q": "In which capital is the headquarters of the company where the CEO of QuickTime developer holds the citizenship?",
+   "gold": [
+    "Tromsø municipality"
+   ],
+   "answer": "",
+   "path": "fallback",
+   "plan": {
+    "start": "QuickTime",
+    "steps": [
+     "developer",
+     "CEO",
+     "company",
+     "headquarters",
+     "city",
+     "country of citizenship",
+     "capital"
+    ]
+   },
+   "trace": [],
+   "correct": false
+  },
+  {
+   "q": "Which profession is associated with the partner/spouse of Lalu Prasad Yadav?",
+   "gold": [
+    "singer"
+   ],
+   "answer": "singer",
+   "path": "route",
+   "plan": {
+    "start": "Lalu Prasad Yadav",
+    "steps": [
+     "partner/spouse",
+     "profession"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Lalu Prasad Yadav",
+     "step": "partner/spouse",
+     "facts": 2,
+     "value": "Goldust"
+    },
+    {
+     "entity": "Goldust",
+     "step": "profession",
+     "facts": 3,
+     "value": "singer"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "q": "From which country does the sport that Kenley Jansen specializes in originate?",
+   "gold": [
+    "Indonesia"
+   ],
+   "answer": "United States",
+   "path": "fallback",
+   "plan": {
+    "start": "Kenley Jansen",
+    "steps": [
+     "sport",
+     "country of origin"
+    ]
+   },
+   "trace": [
+    {
+     "entity": "Kenley Jansen",
+     "step": "sport",
+     "facts": 2,
+     "value": null
+    }
+   ],
+   "correct": false
+  }
+ ]
+}

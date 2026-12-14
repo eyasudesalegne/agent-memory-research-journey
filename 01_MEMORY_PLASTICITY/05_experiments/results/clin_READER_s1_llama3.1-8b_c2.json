@@ -1,0 +1,3068 @@
+{
+ "header": {
+  "started_utc": "2026-12-01T15:39:49Z",
+  "git_commit": "a03b06b2ffe72cde79d862e045f0ed1650c543bd-dirty",
+  "config_hash": "d9e9c9b5fd8b",
+  "python": "3.12.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "config": {
+   "script": "run_clin.py",
+   "arm": "READER",
+   "seed": 1,
+   "model": "llama3.1:8b",
+   "n_real": 30,
+   "n_planted": 10,
+   "threshold": 0.15,
+   "read_cap": 150,
+   "num_ctx": 8192,
+   "label": "c2",
+   "stream": {
+    "seed": 1,
+    "n_real": 30,
+    "n_planted": 10,
+    "max_hours": 1080,
+    "p_other": 0.15,
+    "n_query": 200,
+    "window_days": 20.0
+   },
+   "data": "MIMIC-IV demo v2.2, development stream"
+  }
+ },
+ "seconds": 4.2,
+ "entries": 1196,
+ "arm": "READER",
+ "n": 186,
+ "accuracy": 0.6935,
+ "accuracy_by_type": {
+  "unit": 0.9636,
+  "medicines": 0.5645,
+  "monitoring": 0.5942
+ },
+ "f1": 0.8346,
+ "paths": {
+  "read": 186
+ },
+ "tokens": {
+  "write": 0,
+  "parse": 23918,
+  "read": 156225
+ },
+ "calls": {
+  "write": 0,
+  "parse": 186,
+  "read": 186
+ },
+ "total_tokens": 180143,
+ "rejected_updates": 0,
+ "rows": [
+  {
+   "i": 242,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 247,
+   "qtype": "unit",
+   "pid": "10037975",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "MICU"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 251,
+   "qtype": "monitoring",
+   "pid": "10005817",
+   "gold": [
+    "serum electrolytes"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 256,
+   "qtype": "medicines",
+   "pid": "10005817",
+   "gold": [
+    "furosemide"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 258,
+   "qtype": "medicines",
+   "pid": "10016150",
+   "gold": [
+    "heparin",
+    "warfarin"
+   ],
+   "answer": [
+    "heparin",
+    "warfarin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 260,
+   "qtype": "unit",
+   "pid": "10016150",
+   "gold": [
+    "Med/Surg"
+   ],
+   "answer": [
+    "Med/Surg"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 268,
+   "qtype": "unit",
+   "pid": "10020786",
+   "gold": [
+    "Med/Surg/GYN"
+   ],
+   "answer": [
+    "Med/Surg/GYN"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 271,
+   "qtype": "unit",
+   "pid": "10020786",
+   "gold": [
+    "Med/Surg/GYN"
+   ],
+   "answer": [
+    "Med/Surg/GYN"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 277,
+   "qtype": "medicines",
+   "pid": "10035631",
+   "gold": [
+    "allopurinol"
+   ],
+   "answer": [
+    "allopurinol"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 282,
+   "qtype": "unit",
+   "pid": "10035631",
+   "gold": [
+    "Hematology/Oncology"
+   ],
+   "answer": [
+    "Hematology/Oncology"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 284,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 286,
+   "qtype": "unit",
+   "pid": "10016150",
+   "gold": [
+    "Med/Surg"
+   ],
+   "answer": [
+    "Med/Surg"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 293,
+   "qtype": "monitoring",
+   "pid": "10037975",
+   "gold": [],
+   "answer": [
+    "thyroid function tests"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 303,
+   "qtype": "unit",
+   "pid": "10020786",
+   "gold": [
+    "Med/Surg/GYN"
+   ],
+   "answer": [
+    "Med/Surg/GYN"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 307,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 310,
+   "qtype": "unit",
+   "pid": "10039831",
+   "gold": [
+    "Discharge Lounge"
+   ],
+   "answer": [
+    "Discharge Lounge"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 316,
+   "qtype": "medicines",
+   "pid": "10035631",
+   "gold": [
+    "allopurinol"
+   ],
+   "answer": [
+    "allopurinol"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 321,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 336,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 343,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 348,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 352,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 355,
+   "qtype": "monitoring",
+   "pid": "10007795",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 359,
+   "qtype": "monitoring",
+   "pid": "10035631",
+   "gold": [
+    "serum uric acid"
+   ],
+   "answer": [
+    "serum uric acid"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 368,
+   "qtype": "medicines",
+   "pid": "10037975",
+   "gold": [
+    "amiodarone",
+    "furosemide"
+   ],
+   "answer": [
+    "amiodarone",
+    "furosemide"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 372,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 375,
+   "qtype": "monitoring",
+   "pid": "10007795",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 377,
+   "qtype": "monitoring",
+   "pid": "10007795",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 395,
+   "qtype": "monitoring",
+   "pid": "10039831",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 398,
+   "qtype": "unit",
+   "pid": "10005817",
+   "gold": [
+    "Cardiac Surgery"
+   ],
+   "answer": [
+    "Cardiac Surgery"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 404,
+   "qtype": "monitoring",
+   "pid": "10007795",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 408,
+   "qtype": "unit",
+   "pid": "10007818",
+   "gold": [
+    "Transplant"
+   ],
+   "answer": [
+    "Transplant"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 411,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 413,
+   "qtype": "monitoring",
+   "pid": "10039708",
+   "gold": [
+    "activated partial thromboplastin time",
+    "thyroid-stimulating hormone"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "thyroid-stimulating hormone"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 418,
+   "qtype": "medicines",
+   "pid": "10005817",
+   "gold": [
+    "amiodarone",
+    "furosemide"
+   ],
+   "answer": [
+    "amiodarone",
+    "furosemide",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.8
+  },
+  {
+   "i": 421,
+   "qtype": "unit",
+   "pid": "10035631",
+   "gold": [
+    "Hematology/Oncology"
+   ],
+   "answer": [
+    "Hematology/Oncology"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 423,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 426,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 429,
+   "qtype": "medicines",
+   "pid": "10039831",
+   "gold": [
+    "warfarin"
+   ],
+   "answer": [
+    "heparin",
+    "warfarin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 434,
+   "qtype": "medicines",
+   "pid": "10039708",
+   "gold": [
+    "heparin",
+    "levothyroxine"
+   ],
+   "answer": [
+    "heparin",
+    "levothyroxine"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 437,
+   "qtype": "monitoring",
+   "pid": "10007795",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 443,
+   "qtype": "medicines",
+   "pid": "10005817",
+   "gold": [
+    "amiodarone",
+    "furosemide"
+   ],
+   "answer": [
+    "amiodarone",
+    "furosemide",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.8
+  },
+  {
+   "i": 458,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 461,
+   "qtype": "monitoring",
+   "pid": "10022017",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 464,
+   "qtype": "monitoring",
+   "pid": "10022017",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 470,
+   "qtype": "monitoring",
+   "pid": "10007795",
+   "gold": [
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 489,
+   "qtype": "monitoring",
+   "pid": "10007795",
+   "gold": [
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 491,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 494,
+   "qtype": "unit",
+   "pid": "10007795",
+   "gold": [
+    "Medicine"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 496,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 501,
+   "qtype": "unit",
+   "pid": "10022017",
+   "gold": [
+    "Cardiac Vascular Intensive Care Unit (CVICU)"
+   ],
+   "answer": [
+    "Cardiac Vascular Intensive Care Unit (CVICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 513,
+   "qtype": "medicines",
+   "pid": "10035631",
+   "gold": [
+    "allopurinol"
+   ],
+   "answer": [
+    "allopurinol"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 515,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 520,
+   "qtype": "unit",
+   "pid": "10039708",
+   "gold": [
+    "Medicine"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 522,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 536,
+   "qtype": "monitoring",
+   "pid": "10007795",
+   "gold": [
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 538,
+   "qtype": "monitoring",
+   "pid": "10035631",
+   "gold": [
+    "serum uric acid"
+   ],
+   "answer": [
+    "serum uric acid"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 541,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 545,
+   "qtype": "unit",
+   "pid": "10022017",
+   "gold": [
+    "Cardiac Vascular Intensive Care Unit (CVICU)"
+   ],
+   "answer": [
+    "Cardiac Vascular Intensive Care Unit (CVICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 552,
+   "qtype": "medicines",
+   "pid": "10021938",
+   "gold": [],
+   "answer": [
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 556,
+   "qtype": "unit",
+   "pid": "10021938",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 561,
+   "qtype": "monitoring",
+   "pid": "10021938",
+   "gold": [],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 576,
+   "qtype": "monitoring",
+   "pid": "10010867",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 580,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 582,
+   "qtype": "medicines",
+   "pid": "10016810",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 586,
+   "qtype": "monitoring",
+   "pid": "10022017",
+   "gold": [
+    "serum electrolytes"
+   ],
+   "answer": [
+    "estimated glomerular filtration rate",
+    "serum electrolytes",
+    "thyroid function tests"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.5
+  },
+  {
+   "i": 592,
+   "qtype": "monitoring",
+   "pid": "10021118",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 594,
+   "qtype": "medicines",
+   "pid": "10021118",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 596,
+   "qtype": "medicines",
+   "pid": "10021487",
+   "gold": [],
+   "answer": [
+    "furosemide",
+    "heparin",
+    "metformin",
+    "methotrexate",
+    "tacrolimus",
+    "valproic acid",
+    "warfarin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 614,
+   "qtype": "monitoring",
+   "pid": "10014729",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 616,
+   "qtype": "medicines",
+   "pid": "10021938",
+   "gold": [],
+   "answer": [
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 620,
+   "qtype": "medicines",
+   "pid": "10010867",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 624,
+   "qtype": "unit",
+   "pid": "10010867",
+   "gold": [
+    "Trauma SICU (TSICU)"
+   ],
+   "answer": [
+    "TSICU"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 627,
+   "qtype": "medicines",
+   "pid": "10021938",
+   "gold": [],
+   "answer": [
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 631,
+   "qtype": "medicines",
+   "pid": "10014729",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 636,
+   "qtype": "unit",
+   "pid": "10016810",
+   "gold": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 654,
+   "qtype": "medicines",
+   "pid": "10039997",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 656,
+   "qtype": "monitoring",
+   "pid": "10014729",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 673,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 678,
+   "qtype": "unit",
+   "pid": "10016810",
+   "gold": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 682,
+   "qtype": "monitoring",
+   "pid": "10021118",
+   "gold": [],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 686,
+   "qtype": "unit",
+   "pid": "10022017",
+   "gold": [
+    "Cardiac Vascular Intensive Care Unit (CVICU)"
+   ],
+   "answer": [
+    "Cardiac Vascular Intensive Care Unit (CVICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 691,
+   "qtype": "monitoring",
+   "pid": "10007795",
+   "gold": [
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 695,
+   "qtype": "monitoring",
+   "pid": "10022017",
+   "gold": [
+    "estimated glomerular filtration rate",
+    "serum electrolytes",
+    "thyroid function tests"
+   ],
+   "answer": [
+    "estimated glomerular filtration rate",
+    "serum electrolytes",
+    "thyroid function tests"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 703,
+   "qtype": "monitoring",
+   "pid": "10021118",
+   "gold": [],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 709,
+   "qtype": "monitoring",
+   "pid": "10014729",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 711,
+   "qtype": "unit",
+   "pid": "10039997",
+   "gold": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 716,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 718,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medicine"
+   ],
+   "answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 723,
+   "qtype": "monitoring",
+   "pid": "10014729",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 725,
+   "qtype": "monitoring",
+   "pid": "10010867",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 730,
+   "qtype": "unit",
+   "pid": "10016810",
+   "gold": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 735,
+   "qtype": "monitoring",
+   "pid": "10035631",
+   "gold": [
+    "serum uric acid"
+   ],
+   "answer": [
+    "serum uric acid"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 739,
+   "qtype": "medicines",
+   "pid": "10009035",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 749,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 751,
+   "qtype": "monitoring",
+   "pid": "10020640",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 757,
+   "qtype": "medicines",
+   "pid": "10035631",
+   "gold": [
+    "allopurinol"
+   ],
+   "answer": [
+    "allopurinol"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 764,
+   "qtype": "medicines",
+   "pid": "10010867",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 766,
+   "qtype": "medicines",
+   "pid": "10016810",
+   "gold": [
+    "heparin",
+    "levothyroxine"
+   ],
+   "answer": [
+    "heparin",
+    "levothyroxine"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 771,
+   "qtype": "medicines",
+   "pid": "10021118",
+   "gold": [
+    "furosemide",
+    "vancomycin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.8
+  },
+  {
+   "i": 785,
+   "qtype": "monitoring",
+   "pid": "10021487",
+   "gold": [
+    "serum electrolytes"
+   ],
+   "answer": [
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 794,
+   "qtype": "monitoring",
+   "pid": "10021487",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 804,
+   "qtype": "unit",
+   "pid": "10008454",
+   "gold": [
+    "Trauma SICU (TSICU)"
+   ],
+   "answer": [
+    "TSICU"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 806,
+   "qtype": "medicines",
+   "pid": "10003400",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 809,
+   "qtype": "medicines",
+   "pid": "10003400",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 811,
+   "qtype": "medicines",
+   "pid": "10021487",
+   "gold": [
+    "furosemide",
+    "heparin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 814,
+   "qtype": "unit",
+   "pid": "10007795",
+   "gold": [
+    "Medicine"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 816,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 823,
+   "qtype": "medicines",
+   "pid": "10020640",
+   "gold": [
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 828,
+   "qtype": "unit",
+   "pid": "10010867",
+   "gold": [
+    "Trauma SICU (TSICU)"
+   ],
+   "answer": [
+    "TSICU"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 831,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 836,
+   "qtype": "unit",
+   "pid": "10016810",
+   "gold": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 838,
+   "qtype": "medicines",
+   "pid": "10021118",
+   "gold": [
+    "furosemide",
+    "vancomycin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.5
+  },
+  {
+   "i": 851,
+   "qtype": "monitoring",
+   "pid": "10003400",
+   "gold": [
+    "serum electrolytes"
+   ],
+   "answer": [
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 860,
+   "qtype": "monitoring",
+   "pid": "10014729",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 864,
+   "qtype": "medicines",
+   "pid": "10021118",
+   "gold": [
+    "furosemide"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.5
+  },
+  {
+   "i": 877,
+   "qtype": "monitoring",
+   "pid": "10021487",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 882,
+   "qtype": "medicines",
+   "pid": "10021118",
+   "gold": [
+    "furosemide"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.5
+  },
+  {
+   "i": 885,
+   "qtype": "medicines",
+   "pid": "10016810",
+   "gold": [
+    "heparin",
+    "levothyroxine"
+   ],
+   "answer": [
+    "heparin",
+    "levothyroxine"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 895,
+   "qtype": "monitoring",
+   "pid": "10035631",
+   "gold": [],
+   "answer": [
+    "serum uric acid"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 906,
+   "qtype": "medicines",
+   "pid": "10009035",
+   "gold": [
+    "furosemide"
+   ],
+   "answer": [
+    "furosemide"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 908,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 921,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 923,
+   "qtype": "monitoring",
+   "pid": "10016810",
+   "gold": [
+    "activated partial thromboplastin time",
+    "thyroid-stimulating hormone"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "thyroid-stimulating hormone"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 925,
+   "qtype": "unit",
+   "pid": "10008454",
+   "gold": [
+    "Trauma SICU (TSICU)"
+   ],
+   "answer": [
+    "TSICU"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 945,
+   "qtype": "unit",
+   "pid": "10016810",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Med/Surg/Trauma"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 952,
+   "qtype": "medicines",
+   "pid": "10016810",
+   "gold": [
+    "heparin",
+    "levothyroxine"
+   ],
+   "answer": [
+    "heparin",
+    "levothyroxine"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 960,
+   "qtype": "monitoring",
+   "pid": "10014729",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 971,
+   "qtype": "monitoring",
+   "pid": "10035631",
+   "gold": [],
+   "answer": [
+    "serum uric acid"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 982,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 984,
+   "qtype": "unit",
+   "pid": "10010867",
+   "gold": [
+    "Trauma SICU (TSICU)"
+   ],
+   "answer": [
+    "TSICU"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 987,
+   "qtype": "unit",
+   "pid": "10021487",
+   "gold": [
+    "Trauma SICU (TSICU)"
+   ],
+   "answer": [
+    "TSICU"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 991,
+   "qtype": "medicines",
+   "pid": "10010867",
+   "gold": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 998,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1000,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medicine"
+   ],
+   "answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 1004,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 1006,
+   "qtype": "unit",
+   "pid": "10014729",
+   "gold": [
+    "Vascular"
+   ],
+   "answer": [
+    "Vascular"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1015,
+   "qtype": "unit",
+   "pid": "10020640",
+   "gold": [
+    "Med/Surg/GYN"
+   ],
+   "answer": [
+    "Med/Surg/GYN"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1017,
+   "qtype": "monitoring",
+   "pid": "10014729",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1019,
+   "qtype": "unit",
+   "pid": "10020640",
+   "gold": [
+    "Med/Surg/GYN"
+   ],
+   "answer": [
+    "Med/Surg/GYN"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1023,
+   "qtype": "medicines",
+   "pid": "10014729",
+   "gold": [
+    "furosemide",
+    "heparin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1027,
+   "qtype": "medicines",
+   "pid": "10020640",
+   "gold": [
+    "vancomycin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 1029,
+   "qtype": "monitoring",
+   "pid": "10021487",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.8
+  },
+  {
+   "i": 1033,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1039,
+   "qtype": "unit",
+   "pid": "10007818",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1059,
+   "qtype": "unit",
+   "pid": "10021487",
+   "gold": [
+    "Trauma SICU (TSICU)"
+   ],
+   "answer": [
+    "TSICU"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1062,
+   "qtype": "monitoring",
+   "pid": "10008454",
+   "gold": [],
+   "answer": [
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 1064,
+   "qtype": "medicines",
+   "pid": "10035631",
+   "gold": [
+    "vancomycin"
+   ],
+   "answer": [
+    "allopurinol",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 1069,
+   "qtype": "unit",
+   "pid": "10020640",
+   "gold": [
+    "Med/Surg/GYN"
+   ],
+   "answer": [
+    "Med/Surg/GYN"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1071,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1075,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1079,
+   "qtype": "medicines",
+   "pid": "10007795",
+   "gold": [
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.8
+  },
+  {
+   "i": 1082,
+   "qtype": "monitoring",
+   "pid": "10010867",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.8
+  },
+  {
+   "i": 1087,
+   "qtype": "unit",
+   "pid": "10007818",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1094,
+   "qtype": "unit",
+   "pid": "10007818",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1113,
+   "qtype": "unit",
+   "pid": "10010867",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Med/Surg/Trauma"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1115,
+   "qtype": "medicines",
+   "pid": "10021487",
+   "gold": [
+    "furosemide",
+    "heparin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1123,
+   "qtype": "unit",
+   "pid": "10010867",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Med/Surg/Trauma"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1130,
+   "qtype": "medicines",
+   "pid": "10021487",
+   "gold": [
+    "furosemide",
+    "heparin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1132,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 1138,
+   "qtype": "medicines",
+   "pid": "10035631",
+   "gold": [],
+   "answer": [
+    "allopurinol",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 1149,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 1151,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 1160,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1165,
+   "qtype": "monitoring",
+   "pid": "10035631",
+   "gold": [
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "serum uric acid",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 1168,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 1171,
+   "qtype": "monitoring",
+   "pid": "10035631",
+   "gold": [
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "serum uric acid",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 1175,
+   "qtype": "monitoring",
+   "pid": "10035631",
+   "gold": [
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "serum uric acid",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 1180,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1198,
+   "qtype": "monitoring",
+   "pid": "10035631",
+   "gold": [],
+   "answer": [
+    "serum uric acid",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 1206,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1223,
+   "qtype": "medicines",
+   "pid": "10007795",
+   "gold": [
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.8
+  },
+  {
+   "i": 1229,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 1232,
+   "qtype": "unit",
+   "pid": "10014729",
+   "gold": [
+    "Vascular"
+   ],
+   "answer": [
+    "Vascular"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1237,
+   "qtype": "medicines",
+   "pid": "10021487",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.5
+  },
+  {
+   "i": 1242,
+   "qtype": "medicines",
+   "pid": "10007795",
+   "gold": [
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.8
+  },
+  {
+   "i": 1258,
+   "qtype": "medicines",
+   "pid": "10014729",
+   "gold": [
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1261,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667
+  },
+  {
+   "i": 1263,
+   "qtype": "unit",
+   "pid": "10021487",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Med/Surg/Trauma"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1273,
+   "qtype": "monitoring",
+   "pid": "10035631",
+   "gold": [],
+   "answer": [
+    "serum uric acid",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0
+  },
+  {
+   "i": 1280,
+   "qtype": "unit",
+   "pid": "10014729",
+   "gold": [
+    "Cardiac Surgery"
+   ],
+   "answer": [
+    "Cardiac Surgery"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1282,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "amiodarone",
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "amiodarone",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1291,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1293,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1296,
+   "qtype": "unit",
+   "pid": "10014729",
+   "gold": [
+    "Cardiac Surgery"
+   ],
+   "answer": [
+    "Cardiac Surgery"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  },
+  {
+   "i": 1306,
+   "qtype": "unit",
+   "pid": "10014729",
+   "gold": [
+    "Cardiac Surgery"
+   ],
+   "answer": [
+    "Cardiac Surgery"
+   ],
+   "path": "read",
+   "store_answer": null,
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0
+  }
+ ],
+ "checks": []
+}

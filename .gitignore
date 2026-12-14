@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.sqlite*
+**/checkpoints/
+SHARED_RESOURCES/dataset_registry/
+SHARED_RESOURCES/envs/
+SHARED_RESOURCES/model_registry/

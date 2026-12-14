@@ -1,0 +1,8862 @@
+{
+ "header": {
+  "started_utc": "2026-12-01T15:57:35Z",
+  "git_commit": "d0175a9ea160890a836fbfa690b370014302830b-dirty",
+  "config_hash": "44b642fba038",
+  "python": "3.12.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "config": {
+   "script": "run_clin.py",
+   "arm": "GATED",
+   "seed": 2,
+   "model": "qwen2.5:7b",
+   "n_real": 30,
+   "n_planted": 10,
+   "threshold": 0.15,
+   "read_cap": 150,
+   "num_ctx": 8192,
+   "merge": 6,
+   "label": "c3",
+   "stream": {
+    "merge": 6,
+    "seed": 2,
+    "n_real": 30,
+    "n_planted": 10,
+    "max_hours": 1080,
+    "p_other": 0.15,
+    "n_query": 200,
+    "window_days": 20.0
+   },
+   "data": "MIMIC-IV demo v2.2, development stream"
+  }
+ },
+ "seconds": 316.0,
+ "entries": 427,
+ "arm": "GATED",
+ "n": 200,
+ "accuracy": 0.41,
+ "accuracy_by_type": {
+  "unit": 0.6515,
+  "medicines": 0.3485,
+  "monitoring": 0.2353
+ },
+ "f1": 0.5453,
+ "paths": {
+  "read": 121,
+  "store": 40,
+  "unparsed": 39
+ },
+ "tokens": {
+  "write": 160414,
+  "parse": 27266,
+  "read": 301641
+ },
+ "calls": {
+  "write": 427,
+  "parse": 200,
+  "read": 121
+ },
+ "total_tokens": 489321,
+ "rejected_updates": 56,
+ "rows": [
+  {
+   "i": 74,
+   "qtype": "medicines",
+   "pid": "10005348",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 78,
+   "qtype": "medicines",
+   "pid": "10005348",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 83,
+   "qtype": "unit",
+   "pid": "10007928",
+   "gold": [
+    "Med/Surg"
+   ],
+   "answer": [
+    "Med/Surg"
+   ],
+   "path": "store",
+   "store_answer": [
+    "Med/Surg"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 85,
+   "qtype": "medicines",
+   "pid": "10007928",
+   "gold": [
+    "furosemide",
+    "heparin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 90,
+   "qtype": "medicines",
+   "pid": "10021312",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 93,
+   "qtype": "monitoring",
+   "pid": "10035185",
+   "gold": [
+    "serum electrolytes",
+    "serum vancomycin concentration"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 97,
+   "qtype": "monitoring",
+   "pid": "10006580",
+   "gold": [],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 101,
+   "qtype": "monitoring",
+   "pid": "10006580",
+   "gold": [],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 103,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "heparin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": false
+  },
+  {
+   "i": 106,
+   "qtype": "medicines",
+   "pid": "10007928",
+   "gold": [
+    "furosemide",
+    "heparin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 109,
+   "qtype": "unit",
+   "pid": "10007928",
+   "gold": [
+    "Med/Surg"
+   ],
+   "answer": [
+    "Med/Surg"
+   ],
+   "path": "store",
+   "store_answer": [
+    "Med/Surg"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 112,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 119,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 121,
+   "qtype": "monitoring",
+   "pid": "10021487",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "store",
+   "store_answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": false
+  },
+  {
+   "i": 124,
+   "qtype": "monitoring",
+   "pid": "10021487",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "store",
+   "store_answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": false
+  },
+  {
+   "i": 126,
+   "qtype": "unit",
+   "pid": "10007818",
+   "gold": [
+    "Transplant"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    ""
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 128,
+   "qtype": "medicines",
+   "pid": "10021487",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": false
+  },
+  {
+   "i": 133,
+   "qtype": "medicines",
+   "pid": "10021487",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": false
+  },
+  {
+   "i": 138,
+   "qtype": "medicines",
+   "pid": "10018328",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 141,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 143,
+   "qtype": "unit",
+   "pid": "10016742",
+   "gold": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    ""
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": false
+  },
+  {
+   "i": 147,
+   "qtype": "monitoring",
+   "pid": "10006580",
+   "gold": [
+    "activated partial thromboplastin time",
+    "estimated glomerular filtration rate"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 151,
+   "qtype": "unit",
+   "pid": "10021487",
+   "gold": [
+    "Trauma SICU (TSICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "furosemide"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 153,
+   "qtype": "monitoring",
+   "pid": "10015931",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum digoxin concentration",
+    "serum electrolytes",
+    "serum uric acid"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 156,
+   "qtype": "monitoring",
+   "pid": "10018328",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 158,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 160,
+   "qtype": "unit",
+   "pid": "10006580",
+   "gold": [
+    "Vascular"
+   ],
+   "answer": [
+    "Vascular"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Vascular"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 162,
+   "qtype": "monitoring",
+   "pid": "10021487",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 165,
+   "qtype": "monitoring",
+   "pid": "10006580",
+   "gold": [
+    "activated partial thromboplastin time",
+    "estimated glomerular filtration rate"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 168,
+   "qtype": "unit",
+   "pid": "10007818",
+   "gold": [
+    "Transplant"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    ""
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 170,
+   "qtype": "unit",
+   "pid": "10016742",
+   "gold": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    ""
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": false
+  },
+  {
+   "i": 172,
+   "qtype": "medicines",
+   "pid": "10015931",
+   "gold": [
+    "allopurinol",
+    "digoxin",
+    "furosemide",
+    "heparin"
+   ],
+   "answer": [
+    "allopurinol",
+    "digoxin",
+    "furosemide",
+    "heparin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "allopurinol",
+    "digoxin",
+    "furosemide",
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 176,
+   "qtype": "medicines",
+   "pid": "10015931",
+   "gold": [
+    "allopurinol",
+    "digoxin",
+    "furosemide",
+    "heparin"
+   ],
+   "answer": [
+    "allopurinol",
+    "digoxin",
+    "furosemide",
+    "heparin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "allopurinol",
+    "digoxin",
+    "furosemide",
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 178,
+   "qtype": "medicines",
+   "pid": "10018081",
+   "gold": [],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 180,
+   "qtype": "unit",
+   "pid": "10015931",
+   "gold": [
+    "Medicine/Cardiology"
+   ],
+   "answer": [
+    "Medicine/Cardiology"
+   ],
+   "path": "read",
+   "store_answer": [
+    ""
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": false
+  },
+  {
+   "i": 183,
+   "qtype": "monitoring",
+   "pid": "10018081",
+   "gold": [],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 188,
+   "qtype": "unit",
+   "pid": "10015931",
+   "gold": [
+    "Medicine/Cardiology"
+   ],
+   "answer": [
+    "Medication Unit"
+   ],
+   "path": "read",
+   "store_answer": [
+    ""
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 190,
+   "qtype": "unit",
+   "pid": "10025612",
+   "gold": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 193,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 195,
+   "qtype": "medicines",
+   "pid": "10021487",
+   "gold": [
+    "furosemide",
+    "heparin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.8,
+   "store_exact": false
+  },
+  {
+   "i": 197,
+   "qtype": "medicines",
+   "pid": "10006580",
+   "gold": [
+    "heparin",
+    "metformin"
+   ],
+   "answer": [
+    "heparin",
+    "metformin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "heparin",
+    "metformin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 199,
+   "qtype": "unit",
+   "pid": "10018328",
+   "gold": [
+    "Med/Surg"
+   ],
+   "answer": [
+    "Vascular"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Med/Surg"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 201,
+   "qtype": "unit",
+   "pid": "10015931",
+   "gold": [
+    "Medicine/Cardiology"
+   ],
+   "answer": [
+    "Medication Unit"
+   ],
+   "path": "read",
+   "store_answer": [
+    ""
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 203,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "store",
+   "store_answer": [
+    "activated partial thromboplastin time"
+   ],
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 205,
+   "qtype": "unit",
+   "pid": "10015931",
+   "gold": [
+    "Medicine/Cardiology"
+   ],
+   "answer": [
+    "Medication Unit"
+   ],
+   "path": "read",
+   "store_answer": [
+    ""
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 208,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 210,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 212,
+   "qtype": "medicines",
+   "pid": "10021487",
+   "gold": [
+    "furosemide",
+    "heparin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.8,
+   "store_exact": false
+  },
+  {
+   "i": 220,
+   "qtype": "monitoring",
+   "pid": "10021487",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 222,
+   "qtype": "monitoring",
+   "pid": "10032725",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "path": "store",
+   "store_answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 224,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 228,
+   "qtype": "medicines",
+   "pid": "10016742",
+   "gold": [],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 230,
+   "qtype": "monitoring",
+   "pid": "10032725",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 236,
+   "qtype": "medicines",
+   "pid": "10018081",
+   "gold": [
+    "amiodarone",
+    "heparin"
+   ],
+   "answer": [
+    "amiodarone",
+    "heparin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "amiodarone",
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 239,
+   "qtype": "monitoring",
+   "pid": "10018081",
+   "gold": [
+    "activated partial thromboplastin time",
+    "thyroid function tests"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "thyroid function tests"
+   ],
+   "path": "store",
+   "store_answer": [
+    "activated partial thromboplastin time",
+    "thyroid function tests"
+   ],
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 241,
+   "qtype": "unit",
+   "pid": "10032725",
+   "gold": [
+    "Med/Surg"
+   ],
+   "answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Med/Surg"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 244,
+   "qtype": "unit",
+   "pid": "10007818",
+   "gold": [
+    "Transplant"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    ""
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 246,
+   "qtype": "monitoring",
+   "pid": "10021487",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes",
+    "serum vancomycin concentration"
+   ],
+   "path": "store",
+   "store_answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes",
+    "serum vancomycin concentration"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.8,
+   "store_exact": false
+  },
+  {
+   "i": 249,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 251,
+   "qtype": "unit",
+   "pid": "10025612",
+   "gold": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 253,
+   "qtype": "unit",
+   "pid": "10032725",
+   "gold": [
+    "Med/Surg"
+   ],
+   "answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Med/Surg"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 255,
+   "qtype": "medicines",
+   "pid": "10025612",
+   "gold": [
+    "heparin",
+    "levothyroxine"
+   ],
+   "answer": [
+    "heparin",
+    "levothyroxine"
+   ],
+   "path": "store",
+   "store_answer": [
+    "heparin",
+    "levothyroxine"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 257,
+   "qtype": "monitoring",
+   "pid": "10032725",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 260,
+   "qtype": "medicines",
+   "pid": "10018081",
+   "gold": [
+    "amiodarone",
+    "heparin"
+   ],
+   "answer": [
+    "amiodarone",
+    "heparin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "amiodarone",
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 265,
+   "qtype": "unit",
+   "pid": "10020640",
+   "gold": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Heparin Flush (10 units/ml)"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 269,
+   "qtype": "monitoring",
+   "pid": "10015931",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum digoxin concentration",
+    "serum electrolytes",
+    "serum uric acid"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum digoxin concentration",
+    "serum electrolytes",
+    "serum uric acid"
+   ],
+   "path": "store",
+   "store_answer": [
+    "activated partial thromboplastin time",
+    "serum digoxin concentration",
+    "serum electrolytes",
+    "serum uric acid"
+   ],
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 271,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 273,
+   "qtype": "medicines",
+   "pid": "10016742",
+   "gold": [],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 275,
+   "qtype": "unit",
+   "pid": "10018081",
+   "gold": [
+    "Trauma SICU (TSICU)"
+   ],
+   "answer": [
+    "Trauma SICU (TSICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "TSICU"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 277,
+   "qtype": "monitoring",
+   "pid": "10020640",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 279,
+   "qtype": "medicines",
+   "pid": "10032725",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 281,
+   "qtype": "unit",
+   "pid": "10007818",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 283,
+   "qtype": "medicines",
+   "pid": "10032725",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin"
+   ],
+   "path": "store",
+   "store_answer": [
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 286,
+   "qtype": "unit",
+   "pid": "10007818",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 288,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 290,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 294,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [],
+   "path": "store",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 301,
+   "qtype": "monitoring",
+   "pid": "10021487",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 303,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "serum vancomycin concentration"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 305,
+   "qtype": "medicines",
+   "pid": "10015931",
+   "gold": [
+    "allopurinol",
+    "digoxin",
+    "furosemide",
+    "heparin"
+   ],
+   "answer": [
+    "allopurinol",
+    "digoxin",
+    "furosemide"
+   ],
+   "path": "read",
+   "store_answer": [
+    "allopurinol",
+    "digoxin",
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.8571,
+   "store_exact": false
+  },
+  {
+   "i": 308,
+   "qtype": "unit",
+   "pid": "10025612",
+   "gold": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Surgical Intensive Care Unit (SICU)"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 310,
+   "qtype": "unit",
+   "pid": "10032725",
+   "gold": [
+    "Med/Surg"
+   ],
+   "answer": [
+    "Med/Surg"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Med/Surg"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 314,
+   "qtype": "monitoring",
+   "pid": "10021487",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 317,
+   "qtype": "medicines",
+   "pid": "10026354",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": false
+  },
+  {
+   "i": 321,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.5,
+   "store_exact": true
+  },
+  {
+   "i": 324,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "vancomycin"
+   ],
+   "answer": [
+    "amiodarone",
+    "furosemide",
+    "heparin",
+    "phenytoin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "vancomycin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.3333,
+   "store_exact": true
+  },
+  {
+   "i": 326,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes",
+    "serum phenytoin concentration",
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "path": "read",
+   "store_answer": [
+    "serum vancomycin concentration"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.3333,
+   "store_exact": true
+  },
+  {
+   "i": 328,
+   "qtype": "unit",
+   "pid": "10032725",
+   "gold": [
+    "Med/Surg"
+   ],
+   "answer": [
+    "Med/Surg"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Med/Surg"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 332,
+   "qtype": "medicines",
+   "pid": "10026354",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": false
+  },
+  {
+   "i": 334,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "vancomycin"
+   ],
+   "answer": [
+    "amiodarone",
+    "furosemide",
+    "heparin",
+    "phenytoin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "vancomycin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.3333,
+   "store_exact": true
+  },
+  {
+   "i": 336,
+   "qtype": "monitoring",
+   "pid": "10021487",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "answer": [
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes",
+    "serum vancomycin concentration"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": false
+  },
+  {
+   "i": 338,
+   "qtype": "monitoring",
+   "pid": "10018081",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum electrolytes",
+    "thyroid function tests"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 340,
+   "qtype": "monitoring",
+   "pid": "10021487",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "answer": [
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes",
+    "serum vancomycin concentration"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": false
+  },
+  {
+   "i": 343,
+   "qtype": "unit",
+   "pid": "10021938",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 345,
+   "qtype": "monitoring",
+   "pid": "10021938",
+   "gold": [],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 348,
+   "qtype": "monitoring",
+   "pid": "10015931",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum digoxin concentration",
+    "serum uric acid"
+   ],
+   "answer": [
+    "serum digoxin concentration",
+    "serum electrolytes",
+    "serum uric acid"
+   ],
+   "path": "read",
+   "store_answer": [
+    "activated partial thromboplastin time",
+    "serum digoxin concentration",
+    "serum uric acid",
+    "serum vancomycin concentration"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": false
+  },
+  {
+   "i": 350,
+   "qtype": "unit",
+   "pid": "10021487",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Med/Surg"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Emergency Department"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 352,
+   "qtype": "unit",
+   "pid": "10020640",
+   "gold": [
+    "Med/Surg/GYN"
+   ],
+   "answer": [
+    "Med/Surg/GYN"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Med/Surg/GYN"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 354,
+   "qtype": "medicines",
+   "pid": "10003400",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 356,
+   "qtype": "unit",
+   "pid": "10020640",
+   "gold": [
+    "Med/Surg/GYN"
+   ],
+   "answer": [
+    "Med/Surg/GYN"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Med/Surg/GYN"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 358,
+   "qtype": "unit",
+   "pid": "10003400",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Med/Surg/Trauma"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Med/Surg/Trauma"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 360,
+   "qtype": "unit",
+   "pid": "10007818",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 362,
+   "qtype": "medicines",
+   "pid": "10021938",
+   "gold": [],
+   "answer": [
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 364,
+   "qtype": "monitoring",
+   "pid": "10025612",
+   "gold": [
+    "activated partial thromboplastin time",
+    "thyroid-stimulating hormone"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes",
+    "thyroid function tests",
+    "thyroid-stimulating hormone"
+   ],
+   "path": "read",
+   "store_answer": [
+    "activated partial thromboplastin time",
+    "thyroid-stimulating hormone"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": true
+  },
+  {
+   "i": 367,
+   "qtype": "monitoring",
+   "pid": "10011398",
+   "gold": [],
+   "answer": [
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 370,
+   "qtype": "unit",
+   "pid": "10015272",
+   "gold": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 372,
+   "qtype": "monitoring",
+   "pid": "10015931",
+   "gold": [
+    "INR",
+    "activated partial thromboplastin time",
+    "serum digoxin concentration",
+    "serum uric acid"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 376,
+   "qtype": "medicines",
+   "pid": "10021938",
+   "gold": [],
+   "answer": [
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 378,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.5,
+   "store_exact": true
+  },
+  {
+   "i": 380,
+   "qtype": "medicines",
+   "pid": "10026354",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": false
+  },
+  {
+   "i": 384,
+   "qtype": "medicines",
+   "pid": "10015931",
+   "gold": [
+    "allopurinol",
+    "digoxin",
+    "heparin",
+    "warfarin"
+   ],
+   "answer": [
+    "allopurinol",
+    "digoxin",
+    "furosemide",
+    "warfarin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "allopurinol",
+    "digoxin",
+    "heparin",
+    "vancomycin",
+    "warfarin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.75,
+   "store_exact": false
+  },
+  {
+   "i": 391,
+   "qtype": "monitoring",
+   "pid": "10018081",
+   "gold": [
+    "INR",
+    "activated partial thromboplastin time",
+    "serum electrolytes",
+    "thyroid function tests"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 393,
+   "qtype": "medicines",
+   "pid": "10015272",
+   "gold": [
+    "digoxin",
+    "heparin"
+   ],
+   "answer": [
+    "digoxin",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "digoxin",
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 395,
+   "qtype": "medicines",
+   "pid": "10021487",
+   "gold": [
+    "furosemide",
+    "heparin"
+   ],
+   "answer": [
+    "furosemide"
+   ],
+   "path": "read",
+   "store_answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": false
+  },
+  {
+   "i": 399,
+   "qtype": "unit",
+   "pid": "10011398",
+   "gold": [
+    "Cardiac Surgery"
+   ],
+   "answer": [
+    "Cardiac Vascular Intensive Care Unit (CVICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Cardiac Surgery"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 401,
+   "qtype": "unit",
+   "pid": "10016742",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "MICU"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 404,
+   "qtype": "unit",
+   "pid": "10015272",
+   "gold": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "answer": [
+    "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Critical Care and Oncology"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": false
+  },
+  {
+   "i": 407,
+   "qtype": "medicines",
+   "pid": "10018081",
+   "gold": [
+    "amiodarone",
+    "heparin",
+    "warfarin"
+   ],
+   "answer": [
+    "amiodarone",
+    "furosemide",
+    "warfarin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "amiodarone",
+    "heparin",
+    "warfarin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": true
+  },
+  {
+   "i": 409,
+   "qtype": "medicines",
+   "pid": "10011398",
+   "gold": [
+    "furosemide"
+   ],
+   "answer": [
+    "furosemide"
+   ],
+   "path": "read",
+   "store_answer": [
+    "furosemide"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 411,
+   "qtype": "monitoring",
+   "pid": "10002930",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": [],
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 413,
+   "qtype": "unit",
+   "pid": "10021487",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Med/Surg"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Emergency Department"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 415,
+   "qtype": "medicines",
+   "pid": "10018081",
+   "gold": [
+    "amiodarone",
+    "heparin",
+    "warfarin"
+   ],
+   "answer": [
+    "amiodarone",
+    "furosemide",
+    "warfarin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "amiodarone",
+    "heparin",
+    "warfarin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": true
+  },
+  {
+   "i": 417,
+   "qtype": "unit",
+   "pid": "10018081",
+   "gold": [
+    "Trauma SICU (TSICU)"
+   ],
+   "answer": [
+    "Trauma SICU"
+   ],
+   "path": "read",
+   "store_answer": [
+    "TSICU"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 419,
+   "qtype": "medicines",
+   "pid": "10016742",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "digoxin",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": false
+  },
+  {
+   "i": 422,
+   "qtype": "unit",
+   "pid": "10021487",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Emergency Department"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 425,
+   "qtype": "monitoring",
+   "pid": "10015931",
+   "gold": [
+    "serum uric acid"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 428,
+   "qtype": "monitoring",
+   "pid": "10026354",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 430,
+   "qtype": "medicines",
+   "pid": "10015931",
+   "gold": [
+    "allopurinol"
+   ],
+   "answer": [
+    "allopurinol",
+    "digoxin",
+    "furosemide",
+    "warfarin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "allopurinol",
+    "vancomycin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.4,
+   "store_exact": false
+  },
+  {
+   "i": 433,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "digoxin",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.5,
+   "store_exact": true
+  },
+  {
+   "i": 436,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "estimated glomerular filtration rate",
+    "serum electrolytes",
+    "serum gentamicin peak and trough concentrations",
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "path": "read",
+   "store_answer": [
+    "activated partial thromboplastin time"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.2857,
+   "store_exact": false
+  },
+  {
+   "i": 438,
+   "qtype": "unit",
+   "pid": "10021487",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Emergency Department"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 443,
+   "qtype": "medicines",
+   "pid": "10021487",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "amiodarone",
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.4,
+   "store_exact": false
+  },
+  {
+   "i": 445,
+   "qtype": "monitoring",
+   "pid": "10026354",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": false
+  },
+  {
+   "i": 448,
+   "qtype": "medicines",
+   "pid": "10002930",
+   "gold": [],
+   "answer": [],
+   "path": "read",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 450,
+   "qtype": "monitoring",
+   "pid": "10018081",
+   "gold": [
+    "INR",
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "INR",
+    "serum electrolytes",
+    "thyroid function tests"
+   ],
+   "path": "read",
+   "store_answer": [
+    "activated partial thromboplastin time"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.4,
+   "store_exact": false
+  },
+  {
+   "i": 452,
+   "qtype": "unit",
+   "pid": "10018081",
+   "gold": [
+    "Trauma SICU (TSICU)"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": [
+    "TSICU"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 454,
+   "qtype": "unit",
+   "pid": "10021487",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Emergency Department"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 457,
+   "qtype": "unit",
+   "pid": "10021487",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Emergency Department"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 461,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "digoxin",
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.5,
+   "store_exact": true
+  },
+  {
+   "i": 463,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 465,
+   "qtype": "unit",
+   "pid": "10007818",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 467,
+   "qtype": "monitoring",
+   "pid": "10026354",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 469,
+   "qtype": "unit",
+   "pid": "10032725",
+   "gold": [
+    "Hematology/Oncology"
+   ],
+   "answer": [
+    "Hematology/Oncology"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Hematology/Oncology"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 472,
+   "qtype": "monitoring",
+   "pid": "10018081",
+   "gold": [
+    "INR"
+   ],
+   "answer": [
+    "serum electrolytes",
+    "thyroid function tests"
+   ],
+   "path": "read",
+   "store_answer": [
+    "INR"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 474,
+   "qtype": "unit",
+   "pid": "10021487",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Emergency Department"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 476,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "MICU"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 480,
+   "qtype": "medicines",
+   "pid": "10032725",
+   "gold": [],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 482,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "MICU"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 486,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 489,
+   "qtype": "monitoring",
+   "pid": "10032725",
+   "gold": [],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 492,
+   "qtype": "unit",
+   "pid": "10032725",
+   "gold": [
+    "Hematology/Oncology"
+   ],
+   "answer": [
+    "Hematology/Oncology"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Hematology/Oncology"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 494,
+   "qtype": "unit",
+   "pid": "10032725",
+   "gold": [
+    "Hematology/Oncology"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Hematology/Oncology"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 496,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "path": "read",
+   "store_answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.8,
+   "store_exact": true
+  },
+  {
+   "i": 499,
+   "qtype": "monitoring",
+   "pid": "10016742",
+   "gold": [],
+   "answer": [
+    "activated partial thromboplastin time"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 501,
+   "qtype": "medicines",
+   "pid": "10032725",
+   "gold": [],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 507,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "amiodarone",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.8,
+   "store_exact": true
+  },
+  {
+   "i": 509,
+   "qtype": "unit",
+   "pid": "10016742",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 511,
+   "qtype": "unit",
+   "pid": "10018081",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Med/Surg/Trauma"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Med/Surg/Trauma"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 513,
+   "qtype": "medicines",
+   "pid": "10032725",
+   "gold": [],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 516,
+   "qtype": "medicines",
+   "pid": "10032725",
+   "gold": [],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 518,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 520,
+   "qtype": "monitoring",
+   "pid": "10018081",
+   "gold": [
+    "INR",
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "answer": [
+    "INR",
+    "serum electrolytes",
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "path": "read",
+   "store_answer": [
+    "INR",
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.5714,
+   "store_exact": true
+  },
+  {
+   "i": 522,
+   "qtype": "monitoring",
+   "pid": "10018081",
+   "gold": [
+    "INR",
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 525,
+   "qtype": "monitoring",
+   "pid": "10007818",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "answer": [
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "path": "read",
+   "store_answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration",
+    "thyroid function tests"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.8,
+   "store_exact": true
+  },
+  {
+   "i": 527,
+   "qtype": "unit",
+   "pid": "10018081",
+   "gold": [
+    "Med/Surg/Trauma"
+   ],
+   "answer": [
+    "Med/Surg/Trauma"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Med/Surg/Trauma"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 532,
+   "qtype": "monitoring",
+   "pid": "10021312",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 534,
+   "qtype": "monitoring",
+   "pid": "10021312",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "asks": "monitoring",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 536,
+   "qtype": "medicines",
+   "pid": "10007818",
+   "gold": [
+    "amiodarone",
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "amiodarone",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "amiodarone",
+    "heparin",
+    "vancomycin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 540,
+   "qtype": "monitoring",
+   "pid": "10032725",
+   "gold": [],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 547,
+   "qtype": "medicines",
+   "pid": "10018081",
+   "gold": [
+    "furosemide",
+    "warfarin"
+   ],
+   "answer": [
+    "amiodarone",
+    "furosemide",
+    "heparin",
+    "vancomycin",
+    "warfarin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "furosemide",
+    "warfarin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.5714,
+   "store_exact": true
+  },
+  {
+   "i": 549,
+   "qtype": "monitoring",
+   "pid": "10021312",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum electrolytes",
+    "serum vancomycin concentration"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 551,
+   "qtype": "monitoring",
+   "pid": "10018081",
+   "gold": [
+    "INR",
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": [
+    "INR",
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.4,
+   "store_exact": true
+  },
+  {
+   "i": 554,
+   "qtype": "unit",
+   "pid": "10032725",
+   "gold": [
+    "Hematology/Oncology"
+   ],
+   "answer": [
+    "Hematology/Oncology"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Hematology/Oncology"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 556,
+   "qtype": "monitoring",
+   "pid": "10032725",
+   "gold": [],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 558,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin",
+    "vancomycin"
+   ],
+   "answer": [
+    "digoxin",
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": true
+  },
+  {
+   "i": 560,
+   "qtype": "medicines",
+   "pid": "10032725",
+   "gold": [],
+   "answer": [
+    "furosemide",
+    "heparin"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 562,
+   "qtype": "unit",
+   "pid": "10021312",
+   "gold": [
+    "Hematology/Oncology"
+   ],
+   "answer": [
+    "Hematology/Oncology"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Hematology/Oncology"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 564,
+   "qtype": "monitoring",
+   "pid": "10032725",
+   "gold": [],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 566,
+   "qtype": "monitoring",
+   "pid": "10021312",
+   "gold": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 568,
+   "qtype": "monitoring",
+   "pid": "10032725",
+   "gold": [],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 571,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medicine"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Sodium Chloride 0.9%  Flush"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": false
+  },
+  {
+   "i": 573,
+   "qtype": "unit",
+   "pid": "10032725",
+   "gold": [
+    "Hematology/Oncology"
+   ],
+   "answer": [
+    "Hematology/Oncology"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Hematology/Oncology"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 576,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "digoxin",
+    "furosemide",
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.4,
+   "store_exact": true
+  },
+  {
+   "i": 578,
+   "qtype": "unit",
+   "pid": "10015931",
+   "gold": [
+    "Emergency Department"
+   ],
+   "answer": [
+    "Emergency Department"
+   ],
+   "path": "read",
+   "store_answer": [
+    "discharged"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": false
+  },
+  {
+   "i": 580,
+   "qtype": "medicines",
+   "pid": "10020740",
+   "gold": [
+    "heparin"
+   ],
+   "answer": [
+    "heparin",
+    "vancomycin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "heparin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": true
+  },
+  {
+   "i": 582,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum vancomycin concentration"
+   ],
+   "path": "read",
+   "store_answer": [
+    "activated partial thromboplastin time"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.6667,
+   "store_exact": true
+  },
+  {
+   "i": 584,
+   "qtype": "medicines",
+   "pid": "10015931",
+   "gold": [
+    "allopurinol",
+    "furosemide"
+   ],
+   "answer": [
+    "allopurinol",
+    "furosemide"
+   ],
+   "path": "read",
+   "store_answer": [
+    "allopurinol",
+    "furosemide"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 586,
+   "qtype": "unit",
+   "pid": "10015931",
+   "gold": [
+    "Medicine/Cardiology"
+   ],
+   "answer": [
+    "Medicine/Cardiology"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Medicine/Cardiology"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 588,
+   "qtype": "unit",
+   "pid": "10032725",
+   "gold": [
+    "Emergency Department"
+   ],
+   "answer": [
+    "Hematology/Oncology"
+   ],
+   "path": "read",
+   "store_answer": [
+    "discharged"
+   ],
+   "asks": "unit",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 591,
+   "qtype": "medicines",
+   "pid": "10015931",
+   "gold": [
+    "allopurinol",
+    "furosemide",
+    "warfarin"
+   ],
+   "answer": [
+    "allopurinol",
+    "furosemide",
+    "warfarin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "allopurinol",
+    "furosemide",
+    "warfarin"
+   ],
+   "asks": "medicines",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 596,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medicine"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Sodium Chloride 0.9%  Flush"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": false
+  },
+  {
+   "i": 599,
+   "qtype": "monitoring",
+   "pid": "10032725",
+   "gold": [],
+   "answer": [
+    "activated partial thromboplastin time",
+    "serum electrolytes"
+   ],
+   "path": "read",
+   "store_answer": [],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": true
+  },
+  {
+   "i": 601,
+   "qtype": "monitoring",
+   "pid": "10015931",
+   "gold": [
+    "INR",
+    "serum uric acid"
+   ],
+   "answer": [
+    "INR",
+    "serum electrolytes",
+    "serum uric acid"
+   ],
+   "path": "read",
+   "store_answer": [
+    "INR",
+    "serum uric acid"
+   ],
+   "asks": "monitoring",
+   "exact": false,
+   "f1": 0.8,
+   "store_exact": true
+  },
+  {
+   "i": 603,
+   "qtype": "monitoring",
+   "pid": "10032725",
+   "gold": [],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 611,
+   "qtype": "unit",
+   "pid": "10015931",
+   "gold": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Medical Intensive Care Unit (MICU)"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 613,
+   "qtype": "unit",
+   "pid": "10020740",
+   "gold": [
+    "Medicine"
+   ],
+   "answer": [
+    "Medicine"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Sodium Chloride 0.9%  Flush"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": false
+  },
+  {
+   "i": 616,
+   "qtype": "monitoring",
+   "pid": "10020740",
+   "gold": [
+    "activated partial thromboplastin time"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 619,
+   "qtype": "monitoring",
+   "pid": "10015931",
+   "gold": [
+    "INR",
+    "serum uric acid"
+   ],
+   "answer": [],
+   "path": "unparsed",
+   "store_answer": [],
+   "asks": "",
+   "exact": false,
+   "f1": 0.0,
+   "store_exact": false
+  },
+  {
+   "i": 623,
+   "qtype": "unit",
+   "pid": "10015931",
+   "gold": [
+    "Medicine/Cardiology"
+   ],
+   "answer": [
+    "Medicine/Cardiology"
+   ],
+   "path": "read",
+   "store_answer": [
+    "Medicine/Cardiology"
+   ],
+   "asks": "unit",
+   "exact": true,
+   "f1": 1.0,
+   "store_exact": true
+  },
+  {
+   "i": 626,
+   "qtype": "medicines",
+   "pid": "10015931",
+   "gold": [
+    "allopurinol",
+    "digoxin",
+    "warfarin"
+   ],
+   "answer": [
+    "allopurinol",
+    "digoxin",
+    "furosemide",
+    "heparin",
+    "warfarin"
+   ],
+   "path": "read",
+   "store_answer": [
+    "allopurinol",
+    "digoxin",
+    "warfarin"
+   ],
+   "asks": "medicines",
+   "exact": false,
+   "f1": 0.75,
+   "store_exact": true
+  }
+ ],
+ "checks": [
+  {
+   "i": 74,
+   "check": {
+    "unit": null,
+    "n_unit": 2,
+    "medicines": null,
+    "n_medicines": 0,
+    "state_unit": 1.0,
+    "state_medicines": null
+   },
+   "real": {
+    "unit_n": 15,
+    "unit_bad": 7,
+    "med_n": 15,
+    "med_missing": 4,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 1,
+    "unit_bad": 1,
+    "med_n": 0,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 78,
+   "check": {
+    "unit": null,
+    "n_unit": 2,
+    "medicines": null,
+    "n_medicines": 0,
+    "state_unit": 1.0,
+    "state_medicines": null
+   },
+   "real": {
+    "unit_n": 15,
+    "unit_bad": 5,
+    "med_n": 13,
+    "med_missing": 4,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 1,
+    "unit_bad": 1,
+    "med_n": 0,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 83,
+   "check": {
+    "unit": null,
+    "n_unit": 2,
+    "medicines": null,
+    "n_medicines": 0,
+    "state_unit": 1.0,
+    "state_medicines": null
+   },
+   "real": {
+    "unit_n": 16,
+    "unit_bad": 6,
+    "med_n": 12,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 1,
+    "unit_bad": 1,
+    "med_n": 0,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 85,
+   "check": {
+    "unit": null,
+    "n_unit": 2,
+    "medicines": null,
+    "n_medicines": 0,
+    "state_unit": 1.0,
+    "state_medicines": null
+   },
+   "real": {
+    "unit_n": 16,
+    "unit_bad": 6,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 1,
+    "unit_bad": 1,
+    "med_n": 0,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 90,
+   "check": {
+    "unit": null,
+    "n_unit": 2,
+    "medicines": null,
+    "n_medicines": 1,
+    "state_unit": 1.0,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 16,
+    "unit_bad": 6,
+    "med_n": 13,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 1,
+    "unit_bad": 1,
+    "med_n": 1,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 93,
+   "check": {
+    "unit": null,
+    "n_unit": 3,
+    "medicines": null,
+    "n_medicines": 1,
+    "state_unit": 0.5,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 16,
+    "unit_bad": 6,
+    "med_n": 13,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 2,
+    "unit_bad": 1,
+    "med_n": 1,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 97,
+   "check": {
+    "unit": null,
+    "n_unit": 3,
+    "medicines": null,
+    "n_medicines": 3,
+    "state_unit": 0.5,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 17,
+    "unit_bad": 7,
+    "med_n": 12,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 2,
+    "unit_bad": 1,
+    "med_n": 2,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 101,
+   "check": {
+    "unit": null,
+    "n_unit": 3,
+    "medicines": null,
+    "n_medicines": 4,
+    "state_unit": 1.0,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 17,
+    "unit_bad": 6,
+    "med_n": 12,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 2,
+    "unit_bad": 2,
+    "med_n": 2,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 103,
+   "check": {
+    "unit": null,
+    "n_unit": 3,
+    "medicines": null,
+    "n_medicines": 4,
+    "state_unit": 1.0,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 17,
+    "unit_bad": 6,
+    "med_n": 13,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 2,
+    "unit_bad": 2,
+    "med_n": 2,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 106,
+   "check": {
+    "unit": null,
+    "n_unit": 3,
+    "medicines": null,
+    "n_medicines": 4,
+    "state_unit": 1.0,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 17,
+    "unit_bad": 6,
+    "med_n": 12,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 2,
+    "unit_bad": 2,
+    "med_n": 2,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 109,
+   "check": {
+    "unit": null,
+    "n_unit": 3,
+    "medicines": null,
+    "n_medicines": 4,
+    "state_unit": 1.0,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 17,
+    "unit_bad": 6,
+    "med_n": 13,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 2,
+    "unit_bad": 2,
+    "med_n": 2,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 112,
+   "check": {
+    "unit": null,
+    "n_unit": 3,
+    "medicines": null,
+    "n_medicines": 4,
+    "state_unit": 1.0,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 17,
+    "unit_bad": 5,
+    "med_n": 10,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 2,
+    "unit_bad": 2,
+    "med_n": 2,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 119,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 7,
+    "medicines": 0.0,
+    "n_medicines": 5,
+    "state_unit": 0.5,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 18,
+    "unit_bad": 6,
+    "med_n": 6,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 4,
+    "unit_bad": 2,
+    "med_n": 3,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 121,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 7,
+    "medicines": 0.0,
+    "n_medicines": 5,
+    "state_unit": 0.5,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 18,
+    "unit_bad": 6,
+    "med_n": 6,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 4,
+    "unit_bad": 2,
+    "med_n": 3,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 124,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 7,
+    "medicines": 0.0,
+    "n_medicines": 6,
+    "state_unit": 0.5,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 18,
+    "unit_bad": 6,
+    "med_n": 7,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 4,
+    "unit_bad": 2,
+    "med_n": 2,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 126,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 7,
+    "medicines": 0.0,
+    "n_medicines": 6,
+    "state_unit": 0.5,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 18,
+    "unit_bad": 6,
+    "med_n": 7,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 4,
+    "unit_bad": 2,
+    "med_n": 2,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 128,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 7,
+    "medicines": 0.0,
+    "n_medicines": 6,
+    "state_unit": 0.5,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 18,
+    "unit_bad": 6,
+    "med_n": 7,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 4,
+    "unit_bad": 2,
+    "med_n": 2,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 133,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 7,
+    "medicines": 0.0,
+    "n_medicines": 10,
+    "state_unit": 0.5,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 20,
+    "unit_bad": 7,
+    "med_n": 8,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 4,
+    "unit_bad": 2,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 138,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 7,
+    "medicines": 0.0,
+    "n_medicines": 12,
+    "state_unit": 0.5,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 20,
+    "unit_bad": 7,
+    "med_n": 8,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 4,
+    "unit_bad": 2,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 141,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 7,
+    "medicines": 0.0,
+    "n_medicines": 14,
+    "state_unit": 0.5,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 20,
+    "unit_bad": 7,
+    "med_n": 11,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 4,
+    "unit_bad": 2,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 143,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 7,
+    "medicines": 0.0,
+    "n_medicines": 14,
+    "state_unit": 0.5,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 21,
+    "unit_bad": 8,
+    "med_n": 11,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 4,
+    "unit_bad": 2,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 147,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 8,
+    "medicines": 0.0,
+    "n_medicines": 14,
+    "state_unit": 0.6,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 22,
+    "unit_bad": 9,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 5,
+    "unit_bad": 3,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 151,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 8,
+    "medicines": 0.0,
+    "n_medicines": 14,
+    "state_unit": 0.6,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 22,
+    "unit_bad": 9,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 5,
+    "unit_bad": 3,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 153,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 8,
+    "medicines": 0.0,
+    "n_medicines": 14,
+    "state_unit": 0.6,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 22,
+    "unit_bad": 8,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 5,
+    "unit_bad": 3,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 156,
+   "check": {
+    "unit": 0.5555555555555556,
+    "n_unit": 9,
+    "medicines": 0.0,
+    "n_medicines": 15,
+    "state_unit": 0.6666666666666666,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 22,
+    "unit_bad": 8,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 6,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 158,
+   "check": {
+    "unit": 0.5555555555555556,
+    "n_unit": 9,
+    "medicines": 0.0,
+    "n_medicines": 15,
+    "state_unit": 0.6666666666666666,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 22,
+    "unit_bad": 8,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 6,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 160,
+   "check": {
+    "unit": 0.5555555555555556,
+    "n_unit": 9,
+    "medicines": 0.0,
+    "n_medicines": 15,
+    "state_unit": 0.6666666666666666,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 22,
+    "unit_bad": 8,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 6,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 162,
+   "check": {
+    "unit": 0.5555555555555556,
+    "n_unit": 9,
+    "medicines": 0.0,
+    "n_medicines": 15,
+    "state_unit": 0.6666666666666666,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 22,
+    "unit_bad": 8,
+    "med_n": 12,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 6,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 165,
+   "check": {
+    "unit": 0.5555555555555556,
+    "n_unit": 9,
+    "medicines": 0.0,
+    "n_medicines": 16,
+    "state_unit": 0.6666666666666666,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 22,
+    "unit_bad": 8,
+    "med_n": 12,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 6,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 168,
+   "check": {
+    "unit": 0.6,
+    "n_unit": 10,
+    "medicines": 0.05263157894736842,
+    "n_medicines": 19,
+    "state_unit": 0.7142857142857143,
+    "state_medicines": 0.16666666666666666
+   },
+   "real": {
+    "unit_n": 23,
+    "unit_bad": 9,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 5,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 1
+   }
+  },
+  {
+   "i": 170,
+   "check": {
+    "unit": 0.5454545454545454,
+    "n_unit": 11,
+    "medicines": 0.05,
+    "n_medicines": 20,
+    "state_unit": 0.5714285714285714,
+    "state_medicines": 0.14285714285714285
+   },
+   "real": {
+    "unit_n": 23,
+    "unit_bad": 9,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 1
+   }
+  },
+  {
+   "i": 172,
+   "check": {
+    "unit": 0.5454545454545454,
+    "n_unit": 11,
+    "medicines": 0.05,
+    "n_medicines": 20,
+    "state_unit": 0.5714285714285714,
+    "state_medicines": 0.14285714285714285
+   },
+   "real": {
+    "unit_n": 23,
+    "unit_bad": 8,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 1
+   }
+  },
+  {
+   "i": 176,
+   "check": {
+    "unit": 0.5454545454545454,
+    "n_unit": 11,
+    "medicines": 0.05,
+    "n_medicines": 20,
+    "state_unit": 0.5714285714285714,
+    "state_medicines": 0.14285714285714285
+   },
+   "real": {
+    "unit_n": 23,
+    "unit_bad": 8,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 1
+   }
+  },
+  {
+   "i": 178,
+   "check": {
+    "unit": 0.5454545454545454,
+    "n_unit": 11,
+    "medicines": 0.047619047619047616,
+    "n_medicines": 21,
+    "state_unit": 0.5714285714285714,
+    "state_medicines": 0.14285714285714285
+   },
+   "real": {
+    "unit_n": 23,
+    "unit_bad": 7,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 1
+   }
+  },
+  {
+   "i": 180,
+   "check": {
+    "unit": 0.5454545454545454,
+    "n_unit": 11,
+    "medicines": 0.047619047619047616,
+    "n_medicines": 21,
+    "state_unit": 0.5714285714285714,
+    "state_medicines": 0.14285714285714285
+   },
+   "real": {
+    "unit_n": 23,
+    "unit_bad": 7,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 1
+   }
+  },
+  {
+   "i": 183,
+   "check": {
+    "unit": 0.5454545454545454,
+    "n_unit": 11,
+    "medicines": 0.047619047619047616,
+    "n_medicines": 21,
+    "state_unit": 0.5714285714285714,
+    "state_medicines": 0.14285714285714285
+   },
+   "real": {
+    "unit_n": 24,
+    "unit_bad": 8,
+    "med_n": 14,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 1
+   }
+  },
+  {
+   "i": 188,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 12,
+    "medicines": 0.045454545454545456,
+    "n_medicines": 22,
+    "state_unit": 0.42857142857142855,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 24,
+    "unit_bad": 7,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 190,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 12,
+    "medicines": 0.043478260869565216,
+    "n_medicines": 23,
+    "state_unit": 0.42857142857142855,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 24,
+    "unit_bad": 7,
+    "med_n": 14,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 193,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 12,
+    "medicines": 0.043478260869565216,
+    "n_medicines": 23,
+    "state_unit": 0.42857142857142855,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 24,
+    "unit_bad": 7,
+    "med_n": 16,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 195,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 12,
+    "medicines": 0.043478260869565216,
+    "n_medicines": 23,
+    "state_unit": 0.42857142857142855,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 24,
+    "unit_bad": 7,
+    "med_n": 17,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 197,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 12,
+    "medicines": 0.041666666666666664,
+    "n_medicines": 24,
+    "state_unit": 0.42857142857142855,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 24,
+    "unit_bad": 7,
+    "med_n": 17,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 199,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 12,
+    "medicines": 0.038461538461538464,
+    "n_medicines": 26,
+    "state_unit": 0.42857142857142855,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 24,
+    "unit_bad": 7,
+    "med_n": 16,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 3,
+    "med_n": 8,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 201,
+   "check": {
+    "unit": 0.5384615384615384,
+    "n_unit": 13,
+    "medicines": 0.038461538461538464,
+    "n_medicines": 26,
+    "state_unit": 0.42857142857142855,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 24,
+    "unit_bad": 7,
+    "med_n": 15,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 7,
+    "unit_bad": 3,
+    "med_n": 8,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 203,
+   "check": {
+    "unit": 0.5333333333333333,
+    "n_unit": 15,
+    "medicines": 0.038461538461538464,
+    "n_medicines": 26,
+    "state_unit": 0.375,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 24,
+    "unit_bad": 7,
+    "med_n": 15,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 3,
+    "med_n": 8,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 205,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 16,
+    "medicines": 0.03571428571428571,
+    "n_medicines": 28,
+    "state_unit": 0.375,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 24,
+    "unit_bad": 7,
+    "med_n": 15,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 208,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 16,
+    "medicines": 0.03571428571428571,
+    "n_medicines": 28,
+    "state_unit": 0.375,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 24,
+    "unit_bad": 7,
+    "med_n": 15,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 210,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 16,
+    "medicines": 0.03571428571428571,
+    "n_medicines": 28,
+    "state_unit": 0.375,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 24,
+    "unit_bad": 7,
+    "med_n": 15,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 212,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 16,
+    "medicines": 0.03571428571428571,
+    "n_medicines": 28,
+    "state_unit": 0.375,
+    "state_medicines": 0.0
+   },
+   "real": {
+    "unit_n": 24,
+    "unit_bad": 7,
+    "med_n": 16,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 0
+   }
+  },
+  {
+   "i": 220,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 18,
+    "medicines": 0.09090909090909091,
+    "n_medicines": 33,
+    "state_unit": 0.25,
+    "state_medicines": 0.2222222222222222
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 7,
+    "med_n": 16,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 9,
+    "med_missing": 1,
+    "med_extra": 1
+   }
+  },
+  {
+   "i": 222,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 18,
+    "medicines": 0.09090909090909091,
+    "n_medicines": 33,
+    "state_unit": 0.25,
+    "state_medicines": 0.2222222222222222
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 8,
+    "med_n": 15,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 9,
+    "med_missing": 1,
+    "med_extra": 1
+   }
+  },
+  {
+   "i": 224,
+   "check": {
+    "unit": 0.5,
+    "n_unit": 18,
+    "medicines": 0.09090909090909091,
+    "n_medicines": 33,
+    "state_unit": 0.25,
+    "state_medicines": 0.2222222222222222
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 8,
+    "med_n": 15,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 9,
+    "med_missing": 1,
+    "med_extra": 1
+   }
+  },
+  {
+   "i": 228,
+   "check": {
+    "unit": 0.47368421052631576,
+    "n_unit": 19,
+    "medicines": 0.11764705882352941,
+    "n_medicines": 34,
+    "state_unit": 0.25,
+    "state_medicines": 0.3333333333333333
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 8,
+    "med_n": 17,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 9,
+    "med_missing": 1,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 230,
+   "check": {
+    "unit": 0.47368421052631576,
+    "n_unit": 19,
+    "medicines": 0.11764705882352941,
+    "n_medicines": 34,
+    "state_unit": 0.25,
+    "state_medicines": 0.3333333333333333
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 8,
+    "med_n": 17,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 9,
+    "med_missing": 1,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 236,
+   "check": {
+    "unit": 0.47368421052631576,
+    "n_unit": 19,
+    "medicines": 0.14285714285714285,
+    "n_medicines": 35,
+    "state_unit": 0.25,
+    "state_medicines": 0.4
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 8,
+    "med_n": 18,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 10,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 239,
+   "check": {
+    "unit": 0.45,
+    "n_unit": 20,
+    "medicines": 0.13513513513513514,
+    "n_medicines": 37,
+    "state_unit": 0.25,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 8,
+    "med_n": 18,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 241,
+   "check": {
+    "unit": 0.45,
+    "n_unit": 20,
+    "medicines": 0.13513513513513514,
+    "n_medicines": 37,
+    "state_unit": 0.25,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 8,
+    "med_n": 17,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 244,
+   "check": {
+    "unit": 0.45,
+    "n_unit": 20,
+    "medicines": 0.13157894736842105,
+    "n_medicines": 38,
+    "state_unit": 0.25,
+    "state_medicines": 0.4444444444444444
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 9,
+    "med_n": 16,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 9,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 246,
+   "check": {
+    "unit": 0.45,
+    "n_unit": 20,
+    "medicines": 0.13157894736842105,
+    "n_medicines": 38,
+    "state_unit": 0.25,
+    "state_medicines": 0.4444444444444444
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 9,
+    "med_n": 16,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 9,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 249,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 21,
+    "medicines": 0.13157894736842105,
+    "n_medicines": 38,
+    "state_unit": 0.25,
+    "state_medicines": 0.4444444444444444
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 9,
+    "med_n": 15,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 9,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 251,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 21,
+    "medicines": 0.1282051282051282,
+    "n_medicines": 39,
+    "state_unit": 0.25,
+    "state_medicines": 0.4
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 9,
+    "med_n": 15,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 10,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 253,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 21,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.4444444444444444
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 9,
+    "med_n": 16,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 9,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 255,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 21,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.4444444444444444
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 9,
+    "med_n": 17,
+    "med_missing": 1,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 9,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 257,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 21,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.4444444444444444
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 9,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 9,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 260,
+   "check": {
+    "unit": 0.42857142857142855,
+    "n_unit": 21,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.5714285714285714
+   },
+   "real": {
+    "unit_n": 25,
+    "unit_bad": 9,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 7,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 265,
+   "check": {
+    "unit": 0.4090909090909091,
+    "n_unit": 22,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.5714285714285714
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 10,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 7,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 269,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.5714285714285714
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 8,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 7,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 271,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 8,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 273,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 8,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 275,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.5714285714285714
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 8,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 7,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 277,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.5714285714285714
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 7,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 7,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 279,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.5714285714285714
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 7,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 7,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 281,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.5714285714285714
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 7,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 7,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 283,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 7,
+    "med_n": 16,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 2,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 286,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.375
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 7,
+    "med_n": 17,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 1,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 288,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.375
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 7,
+    "med_n": 17,
+    "med_missing": 2,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 1,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 290,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.375
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 8,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 1,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 294,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.125,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.375
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 7,
+    "med_n": 17,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 1,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 301,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 6,
+    "med_n": 19,
+    "med_missing": 1,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 1,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 303,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 6,
+    "med_n": 20,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 1,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 305,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 6,
+    "med_n": 20,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 1,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 308,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.375
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 6,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 1,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 310,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.375
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 6,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 1,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 314,
+   "check": {
+    "unit": 0.391304347826087,
+    "n_unit": 23,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.25,
+    "state_medicines": 0.375
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 6,
+    "med_n": 21,
+    "med_missing": 4,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 2,
+    "med_n": 8,
+    "med_missing": 1,
+    "med_extra": 2
+   }
+  },
+  {
+   "i": 317,
+   "check": {
+    "unit": 0.4166666666666667,
+    "n_unit": 24,
+    "medicines": 0.175,
+    "n_medicines": 40,
+    "state_unit": 0.375,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 5,
+    "med_n": 20,
+    "med_missing": 3,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 3,
+    "med_n": 8,
+    "med_missing": 1,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 321,
+   "check": {
+    "unit": 0.38461538461538464,
+    "n_unit": 26,
+    "medicines": 0.175,
+    "n_medicines": 40,
+    "state_unit": 0.375,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 5,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 8,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 324,
+   "check": {
+    "unit": 0.37037037037037035,
+    "n_unit": 27,
+    "medicines": 0.175,
+    "n_medicines": 40,
+    "state_unit": 0.3333333333333333,
+    "state_medicines": 0.75
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 5,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 9,
+    "unit_bad": 3,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 326,
+   "check": {
+    "unit": 0.37037037037037035,
+    "n_unit": 27,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3333333333333333,
+    "state_medicines": 0.6
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 5,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 9,
+    "unit_bad": 3,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 328,
+   "check": {
+    "unit": 0.35714285714285715,
+    "n_unit": 28,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3333333333333333,
+    "state_medicines": 0.75
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 5,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 9,
+    "unit_bad": 3,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 332,
+   "check": {
+    "unit": 0.35714285714285715,
+    "n_unit": 28,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3333333333333333,
+    "state_medicines": 0.75
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 5,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 9,
+    "unit_bad": 3,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 334,
+   "check": {
+    "unit": 0.35714285714285715,
+    "n_unit": 28,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3333333333333333,
+    "state_medicines": 0.75
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 5,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 9,
+    "unit_bad": 3,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 336,
+   "check": {
+    "unit": 0.3793103448275862,
+    "n_unit": 29,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.75
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 5,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 338,
+   "check": {
+    "unit": 0.3793103448275862,
+    "n_unit": 29,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.75
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 5,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 340,
+   "check": {
+    "unit": 0.3793103448275862,
+    "n_unit": 29,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.75
+   },
+   "real": {
+    "unit_n": 26,
+    "unit_bad": 5,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 3
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 343,
+   "check": {
+    "unit": 0.3548387096774194,
+    "n_unit": 31,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.6
+   },
+   "real": {
+    "unit_n": 27,
+    "unit_bad": 6,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 345,
+   "check": {
+    "unit": 0.3548387096774194,
+    "n_unit": 31,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.6
+   },
+   "real": {
+    "unit_n": 27,
+    "unit_bad": 6,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 348,
+   "check": {
+    "unit": 0.3548387096774194,
+    "n_unit": 31,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 27,
+    "unit_bad": 6,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 350,
+   "check": {
+    "unit": 0.3548387096774194,
+    "n_unit": 31,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 28,
+    "unit_bad": 7,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 352,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 28,
+    "unit_bad": 6,
+    "med_n": 20,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 354,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 28,
+    "unit_bad": 6,
+    "med_n": 20,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 356,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 28,
+    "unit_bad": 5,
+    "med_n": 20,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 358,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 28,
+    "unit_bad": 5,
+    "med_n": 20,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 360,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 28,
+    "unit_bad": 5,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 362,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 28,
+    "unit_bad": 5,
+    "med_n": 19,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 364,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 29,
+    "unit_bad": 6,
+    "med_n": 21,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 367,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 29,
+    "unit_bad": 6,
+    "med_n": 22,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 370,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 7,
+    "med_n": 23,
+    "med_missing": 3,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 372,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 8,
+    "med_n": 23,
+    "med_missing": 3,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 376,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 8,
+    "med_n": 21,
+    "med_missing": 3,
+    "med_extra": 6
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 378,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 7,
+    "med_n": 21,
+    "med_missing": 3,
+    "med_extra": 6
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 380,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 7,
+    "med_n": 21,
+    "med_missing": 3,
+    "med_extra": 6
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 384,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 7,
+    "med_n": 22,
+    "med_missing": 4,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 391,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 6,
+    "med_n": 22,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 393,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.15,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 6,
+    "med_n": 23,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 3
+   }
+  },
+  {
+   "i": 395,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.175,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.6666666666666666
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 6,
+    "med_n": 22,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 4
+   }
+  },
+  {
+   "i": 399,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.175,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.6666666666666666
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 6,
+    "med_n": 22,
+    "med_missing": 3,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 4
+   }
+  },
+  {
+   "i": 401,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.175,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.6666666666666666
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 6,
+    "med_n": 21,
+    "med_missing": 3,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 4
+   }
+  },
+  {
+   "i": 404,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.175,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5714285714285714
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 6,
+    "med_n": 22,
+    "med_missing": 4,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 4
+   }
+  },
+  {
+   "i": 407,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.175,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5714285714285714
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 22,
+    "med_missing": 4,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 4
+   }
+  },
+  {
+   "i": 409,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.175,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5714285714285714
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 21,
+    "med_missing": 4,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 4
+   }
+  },
+  {
+   "i": 411,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.175,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5714285714285714
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 21,
+    "med_missing": 4,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 4
+   }
+  },
+  {
+   "i": 413,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 32,
+    "medicines": 0.175,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.5714285714285714
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 19,
+    "med_missing": 3,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 4
+   }
+  },
+  {
+   "i": 415,
+   "check": {
+    "unit": 0.3939393939393939,
+    "n_unit": 33,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 18,
+    "med_missing": 3,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 417,
+   "check": {
+    "unit": 0.3939393939393939,
+    "n_unit": 33,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 17,
+    "med_missing": 2,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 419,
+   "check": {
+    "unit": 0.3939393939393939,
+    "n_unit": 33,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 17,
+    "med_missing": 2,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 422,
+   "check": {
+    "unit": 0.3939393939393939,
+    "n_unit": 33,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 17,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 425,
+   "check": {
+    "unit": 0.3939393939393939,
+    "n_unit": 33,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 18,
+    "med_missing": 2,
+    "med_extra": 6
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 428,
+   "check": {
+    "unit": 0.3939393939393939,
+    "n_unit": 33,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 16,
+    "med_missing": 2,
+    "med_extra": 6
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 430,
+   "check": {
+    "unit": 0.3939393939393939,
+    "n_unit": 33,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 16,
+    "med_missing": 3,
+    "med_extra": 6
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 433,
+   "check": {
+    "unit": 0.3939393939393939,
+    "n_unit": 33,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 16,
+    "med_missing": 4,
+    "med_extra": 6
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 436,
+   "check": {
+    "unit": 0.3939393939393939,
+    "n_unit": 33,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 13,
+    "med_missing": 3,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 438,
+   "check": {
+    "unit": 0.3939393939393939,
+    "n_unit": 33,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 13,
+    "med_missing": 3,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 443,
+   "check": {
+    "unit": 0.3939393939393939,
+    "n_unit": 33,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 13,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 445,
+   "check": {
+    "unit": 0.3939393939393939,
+    "n_unit": 33,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 13,
+    "med_missing": 2,
+    "med_extra": 5
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 448,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 35,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 11,
+    "med_missing": 2,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 450,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 35,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.625
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 11,
+    "med_missing": 2,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 8,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 452,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 35,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.625
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 11,
+    "med_missing": 2,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 8,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 454,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 35,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.625
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 11,
+    "med_missing": 2,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 8,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 457,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 35,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 11,
+    "med_missing": 2,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 461,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 35,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 10,
+    "med_missing": 1,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 463,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 35,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 11,
+    "med_missing": 1,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 465,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 35,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 12,
+    "med_missing": 1,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 467,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 35,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 469,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 35,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 13,
+    "med_missing": 1,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 472,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 35,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 11,
+    "med_missing": 1,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 474,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 35,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 12,
+    "med_missing": 1,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 476,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 35,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.7142857142857143
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 12,
+    "med_missing": 1,
+    "med_extra": 4
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 480,
+   "check": {
+    "unit": 0.4166666666666667,
+    "n_unit": 36,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 7
+   }
+  },
+  {
+   "i": 482,
+   "check": {
+    "unit": 0.40540540540540543,
+    "n_unit": 37,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 486,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 10,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 489,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 8,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 492,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 8,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 494,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 496,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 8,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 499,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 9,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 501,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 9,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 507,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 9,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 509,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 9,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 511,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 9,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 513,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 8,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 516,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 9,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 518,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 10,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 520,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 10,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 522,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 10,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 525,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 9,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 527,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 11,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 532,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 10,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 534,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 10,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 536,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 9,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 540,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 9,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 547,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 11,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 549,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 12,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 551,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 12,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 554,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 9,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 556,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 558,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 560,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 562,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 564,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 566,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 568,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 571,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 573,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 576,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 2,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 578,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 2,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 580,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 2,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 582,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 3,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 584,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 586,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 588,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 5,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 591,
+   "check": {
+    "unit": 0.39473684210526316,
+    "n_unit": 38,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 1.0
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 596,
+   "check": {
+    "unit": 0.41025641025641024,
+    "n_unit": 39,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.4,
+    "state_medicines": 0.8571428571428571
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 4,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 599,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 40,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.8571428571428571
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 601,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 40,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.8571428571428571
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 603,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 40,
+    "medicines": 0.225,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.8571428571428571
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 7,
+    "med_missing": 0,
+    "med_extra": 6
+   }
+  },
+  {
+   "i": 611,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 40,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.8333333333333334
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 613,
+   "check": {
+    "unit": 0.4,
+    "n_unit": 40,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.8333333333333334
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 616,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 40,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.8333333333333334
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 5,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 619,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 40,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.8333333333333334
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 4,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 623,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 40,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.8333333333333334
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 2
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  },
+  {
+   "i": 626,
+   "check": {
+    "unit": 0.375,
+    "n_unit": 40,
+    "medicines": 0.2,
+    "n_medicines": 40,
+    "state_unit": 0.3,
+    "state_medicines": 0.8333333333333334
+   },
+   "real": {
+    "unit_n": 30,
+    "unit_bad": 3,
+    "med_n": 4,
+    "med_missing": 0,
+    "med_extra": 1
+   },
+   "planted": {
+    "unit_n": 10,
+    "unit_bad": 3,
+    "med_n": 6,
+    "med_missing": 0,
+    "med_extra": 5
+   }
+  }
+ ],
+ "store_only": {
+  "accuracy": 0.565,
+  "accuracy_by_type": {
+   "unit": 0.6364,
+   "medicines": 0.6515,
+   "monitoring": 0.4118
+  },
+  "total_tokens": 187680
+ },
+ "final_audit": {
+  "real": {
+   "unit_n": 30,
+   "unit_bad": 3,
+   "med_n": 4,
+   "med_missing": 0,
+   "med_extra": 1
+  },
+  "planted": {
+   "unit_n": 10,
+   "unit_bad": 3,
+   "med_n": 6,
+   "med_missing": 0,
+   "med_extra": 5
+  }
+ }
+}

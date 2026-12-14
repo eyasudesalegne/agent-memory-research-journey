@@ -138,6 +138,10 @@ I confirmed that each paper I cite exists under the identifier given. What I say
 
 The repository that accompanies this paper contains the code and its tests, one result file for every run, the raw replies of the commercial-model runs, and the dated notebook in which each step, error and change of direction was written down as it happened. A separate file, `experiment_catalogue.md`, lists every experiment with its numbers for readers who want them. No data set is redistributed; the README gives the sources and licences.
 
+## 12. Tools
+
+I planned and directed this study and decided each change of direction. I used an agentic AI coding assistant as a tool to help write and run the code, search the literature and draft text. I reviewed its output and I am responsible for everything reported here.
+
 ## References
 
 1. Reddy V. et al. Reliable Post-Retrieval Assembly for Agent Memory: Separating Evidence Extraction from Policy Execution. arXiv:2606.01435, 2026.

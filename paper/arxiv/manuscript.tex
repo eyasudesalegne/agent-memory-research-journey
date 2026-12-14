@@ -8,7 +8,7 @@
 \usepackage{xcolor}
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{amsmath,amssymb}
-\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\setcounter{secnumdepth}{5}
 \usepackage{iftex}
 \ifPDFTeX
   \usepackage[T1]{fontenc}
@@ -46,6 +46,8 @@
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
 \hypersetup{
+  pdftitle={Memory for language-model agents when facts change: what I asked{,} what I tried{,} and what I learned},
+  pdfauthor={Eyasu Desalegne Beyene},
   colorlinks=true,
   linkcolor={Maroon},
   filecolor={Maroon},
@@ -53,30 +55,16 @@
   urlcolor={Blue},
   pdfcreator={LaTeX via pandoc}}
 
-\author{}
-\date{}
+\title{Memory for language-model agents when facts change: what I asked,
+what I tried, and what I learned}
+\author{Eyasu Desalegne Beyene}
+\date{Department of Biomedical Engineering, Institute of Graduate
+Studies, Istanbul University-Cerrahpaşa, Istanbul, Türkiye.
+e.beyene@ogr.iuc.edu.tr}
 
 \begin{document}
-
-\section{Memory for language-model agents when facts change: what I
-asked, what I tried, and what I
-learned}\label{memory-for-language-model-agents-when-facts-change-what-i-asked-what-i-tried-and-what-i-learned}
-
-\textbf{Author:} Eyasu Desalegne Beyene
-
-PhD Candidate, Department of Biomedical Engineering, Institute of
-Graduate Studies, Istanbul University-Cerrahpaşa, Istanbul, Türkiye
-
-\textbf{Correspondence:}
-\href{mailto:e.beyene@ogr.iuc.edu.tr}{\nolinkurl{e.beyene@ogr.iuc.edu.tr}}
-
-\textbf{Status:} working report, not peer reviewed. Version of
-2026-12-14.
-
-\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
-
-\subsection{Abstract}\label{abstract}
-
+\maketitle
+\begin{abstract}
 I wanted to know whether ideas from the neuroscience of memory could
 make an artificial agent better at keeping a record that stays correct
 while the world changes, and I wanted to test the answer on something
@@ -93,9 +81,10 @@ Finally, the one effect that survived on real hospital data disappeared
 when I replaced small models with strong ones. This paper tells that
 story in order, because the path taught me more than the destination.
 All code, every result and the dated notebook are public alongside it.
+\end{abstract}
 
-\subsection{1. Where the question came
-from}\label{1-where-the-question-came-from}
+\subsection{Where the question came
+from}\label{where-the-question-came-from}
 
 I work in biomedical engineering, and I am drawn to the places where the
 study of the brain meets the building of intelligent systems. Language
@@ -132,8 +121,8 @@ I had one desktop computer with a single graphics card. That meant
 small, freely available language models for almost all of the work. This
 constraint shaped the whole story, and in the end it was the story.
 
-\subsection{2. First assumption: the memory should be
-selective}\label{2-first-assumption-the-memory-should-be-selective}
+\subsection{First assumption: the memory should be
+selective}\label{first-assumption-the-memory-should-be-selective}
 
 I began with what seemed the most natural idea. A brain does not store
 everything; it keeps what recurs and what fits. So I built a gate.
@@ -146,17 +135,16 @@ I tested it on two public benchmarks, one made of long conversations
 overwritten {[}8, 9{]}. The gate changed nothing that mattered. On the
 conversation benchmark the gated agent answered 84 of 120 questions
 correctly and a plain agent with no gate answered 85. When I removed the
-"has this recurred?" part of the gate, accuracy on the second benchmark
-went up, not down.
+``has this recurred?'' part of the gate, accuracy on the second
+benchmark went up, not down.
 
 I also learned something I had not been looking for. I had asked the
 model to check its own notes against their sources. It rejected nearly
 half of a set of notes that were word-for-word identical to the source.
 A model asked to verify is not a reliable verifier.
 
-\subsection{3. Second assumption: the brain\textquotesingle s repair
-mechanisms will
-help}\label{3-second-assumption-the-brains-repair-mechanisms-will-help}
+\subsection{Second assumption: the brain's repair mechanisms will
+help}\label{second-assumption-the-brains-repair-mechanisms-will-help}
 
 The gate was only the entrance to memory. The interesting part of the
 neuroscience is what happens afterwards, so I built the whole sequence:
@@ -196,16 +184,15 @@ This was the first real turn in my thinking. I had assumed the problem
 was forgetting and staleness. The larger problem was that the model was
 a poor witness.
 
-\subsection{4. Third assumption: take the pen away from the
-model}\label{4-third-assumption-take-the-pen-away-from-the-model}
+\subsection{Third assumption: take the pen away from the
+model}\label{third-assumption-take-the-pen-away-from-the-model}
 
 If the model cannot be trusted to keep the record, I reasoned, then it
-should not keep it. In the next design the model\textquotesingle s job
-shrank to reading one entry at a time and proposing what it said.
-Ordinary program code did everything else: it accepted a proposed fact
-only if the words actually appeared in the entry, it replaced old values
-with new ones, and it followed the chain of look-ups needed to answer a
-question.
+should not keep it. In the next design the model's job shrank to reading
+one entry at a time and proposing what it said. Ordinary program code
+did everything else: it accepted a proposed fact only if the words
+actually appeared in the entry, it replaced old values with new ones,
+and it followed the chain of look-ups needed to answer a question.
 
 The first results were the best I had seen: nearly every question
 answered correctly, on stories the system had never encountered, at
@@ -228,8 +215,8 @@ A record kept by code is tidy and cheap. It is also only as good as the
 single reading step that feeds it, and it does not know when that step
 has failed.
 
-\subsection{5. Fourth assumption: a memory can test
-itself}\label{5-fourth-assumption-a-memory-can-test-itself}
+\subsection{Fourth assumption: a memory can test
+itself}\label{fourth-assumption-a-memory-can-test-itself}
 
 That silence bothered me more than the errors. A clinician who is unsure
 checks the chart. Could a memory know when it is unreliable?
@@ -262,8 +249,8 @@ control was the most accurate system of all. The memory was barely being
 used. The benefit I had attributed to self-testing was really the
 benefit of not trusting the memory in the first place.
 
-\subsection{6. Fifth assumption: then perhaps no memory is the
-answer}\label{6-fifth-assumption-then-perhaps-no-memory-is-the-answer}
+\subsection{Fifth assumption: then perhaps no memory is the
+answer}\label{fifth-assumption-then-perhaps-no-memory-is-the-answer}
 
 I followed the evidence and removed the store entirely. The model
 planned how to answer, code followed the plan, and at each step the
@@ -291,9 +278,8 @@ Three times I had built first and searched afterwards. In a field moving
 this quickly, an idea that seems obvious after two weeks of work has
 usually seemed obvious to someone else a few months before.
 
-\subsection{7. Sixth assumption: real hospital data will tell a
-different
-story}\label{7-sixth-assumption-real-hospital-data-will-tell-a-different-story}
+\subsection{Sixth assumption: real hospital data will tell a different
+story}\label{sixth-assumption-real-hospital-data-will-tell-a-different-story}
 
 One part of the work was still mine: the clinical setting. I turned to
 an openly available set of real, de-identified hospital records for one
@@ -304,9 +290,9 @@ Real data corrected an assumption I had not known I was making. In my
 stories each patient had one medicine that needed monitoring. In the
 hospital, three admissions out of four had two or more at once, each
 with its own start, stop and dose changes. The question was no longer
-"what is this patient\textquotesingle s monitored medicine?" It was
-"which medicines are active for this patient right now?", and the answer
-is a set that must be exactly right.
+``what is this patient's monitored medicine?'' It was ``which medicines
+are active for this patient right now?'', and the answer is a set that
+must be exactly right.
 
 Real data also exposed a mistake of mine. My scoring treated a ward name
 and its abbreviation as different answers. I found this only by reading
@@ -324,8 +310,8 @@ re-reading was worse than even a faulty store.
 It looked as though I had finally found something solid and clinically
 meaningful: on real medicine timelines, reading is not enough.
 
-\subsection{8. The experiment I should have run
-first}\label{8-the-experiment-i-should-have-run-first}
+\subsection{The experiment I should have run
+first}\label{the-experiment-i-should-have-run-first}
 
 Before building further on that, I did what I had been putting off. I
 took the plain re-reading approach, changed nothing, and ran it with
@@ -350,18 +336,18 @@ a large open model {[}6{]}.
 With that, there was no result left to build a paper of the usual kind
 on. There was, I think, a story worth telling.
 
-\subsection{9. What I take from this}\label{9-what-i-take-from-this}
+\subsection{What I take from this}\label{what-i-take-from-this}
 
 About memory in agents, I now believe several things I did not believe
 at the start. An agent that saves its own conclusions is saving its own
-errors, and the errors are frequent. The brain\textquotesingle s elegant
-rules for what to repair first gave me nothing, at least in the simple
-form I tried. Handing the bookkeeping to code makes a memory precise and
-brittle at once. A memory can be made to estimate its own reliability,
-but the estimate has to be earned under the same conditions as the real
-facts, and even then it may only tell you to do what you should have
-done anyway. And whether to store or to re-read is not a question with
-one answer: it flipped between my invented stories and real records, and
+errors, and the errors are frequent. The brain's elegant rules for what
+to repair first gave me nothing, at least in the simple form I tried.
+Handing the bookkeeping to code makes a memory precise and brittle at
+once. A memory can be made to estimate its own reliability, but the
+estimate has to be earned under the same conditions as the real facts,
+and even then it may only tell you to do what you should have done
+anyway. And whether to store or to re-read is not a question with one
+answer: it flipped between my invented stories and real records, and
 then stopped mattering once the model was strong enough.
 
 About doing research, the lessons are plainer and I will keep them
@@ -390,7 +376,7 @@ And a personal one. I started with a mechanism I found beautiful and
 went looking for a problem it could solve. I would now start from the
 other end.
 
-\subsection{10. Limits of this work}\label{10-limits-of-this-work}
+\subsection{Limits of this work}\label{limits-of-this-work}
 
 I want to be exact about what this record can and cannot support.
 
@@ -405,10 +391,9 @@ records.
 
 The hospital entries were written from templates, because the open data
 set contains no free-text notes; real clinical writing is harder. The
-physician\textquotesingle s check of the medicine and test pairs was
-given verbally and is not documented. Nothing here is a claim about
-patient safety or clinical benefit; it is a simulation of record
-keeping.
+physician's check of the medicine and test pairs was given verbally and
+is not documented. Nothing here is a claim about patient safety or
+clinical benefit; it is a simulation of record keeping.
 
 To free disk space I deleted the saved replies of the local models
 before deciding to publish. Their results remain, question by question,
@@ -420,7 +405,7 @@ I confirmed that each paper I cite exists under the identifier given.
 What I say about their findings is as their authors report it and I did
 not re-derive it.
 
-\subsection{11. Where everything is}\label{11-where-everything-is}
+\subsection{Where everything is}\label{where-everything-is}
 
 The repository that accompanies this paper contains the code and its
 tests, one result file for every run, the raw replies of the
@@ -430,7 +415,7 @@ file, \texttt{experiment\_catalogue.md}, lists every experiment with its
 numbers for readers who want them. No data set is redistributed; the
 README gives the sources and licences.
 
-\subsection{12. Tools}\label{12-tools}
+\subsection{Tools}\label{tools}
 
 I planned and directed this study and decided each change of direction.
 I used an agentic AI coding assistant as a tool to help write and run
@@ -443,35 +428,35 @@ and I am responsible for everything reported here.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  Reddy V. et al. Reliable Post-Retrieval Assembly for Agent Memory:
+  Reddy V. et al.~Reliable Post-Retrieval Assembly for Agent Memory:
   Separating Evidence Extraction from Policy Execution.
   arXiv:2606.01435, 2026.
 \item
-  Song Z. et al. Contract Memory Compiler: Resolve, Then Traverse.
+  Song Z. et al.~Contract Memory Compiler: Resolve, Then Traverse.
   arXiv:2609.32658, 2026.
 \item
   Lee J. Learning to Read Events for Exact State Tracking with Frozen
   Language Models. arXiv:2611.25211, 2026.
 \item
-  Fan X. et al. Can Agent Memory Systems Track Evolving State?
+  Fan X. et al.~Can Agent Memory Systems Track Evolving State?
   arXiv:2608.19652, 2026.
 \item
-  Deng H. et al. Stale, Misattributed, or Late: Where Personal Memory
+  Deng H. et al.~Stale, Misattributed, or Late: Where Personal Memory
   Fails Before Generation. arXiv:2610.10265, 2026.
 \item
   Pator S. Serialisation Strategy Matters: How FHIR Data Format Affects
   LLM Medication Reconciliation. arXiv:2604.21076, 2026.
 \item
-  Wu D. et al. LongMemEval: Benchmarking Chat Assistants on Long-Term
+  Wu D. et al.~LongMemEval: Benchmarking Chat Assistants on Long-Term
   Interactive Memory. arXiv:2410.10813.
 \item
-  Hu Y. et al. Evaluating Memory in LLM Agents via Incremental
+  Hu Y. et al.~Evaluating Memory in LLM Agents via Incremental
   Multi-Turn Interactions (MemoryAgentBench). arXiv:2507.05257.
 \item
-  Zhong Z. et al. MQuAKE: Assessing Knowledge Editing in Language Models
+  Zhong Z. et al.~MQuAKE: Assessing Knowledge Editing in Language Models
   via Multi-Hop Questions. arXiv:2305.14795.
 \item
-  Johnson A. et al. MIMIC-IV Clinical Database Demo, version 2.2.
+  Johnson A. et al.~MIMIC-IV Clinical Database Demo, version 2.2.
   PhysioNet, 2023.
 \end{enumerate}
 

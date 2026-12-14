@@ -69,4 +69,4 @@ The full list is in section 5 of the manuscript.
 
 ## Licence
 
-No licence has been chosen yet. Until one is added, all rights are reserved by the author.
+Free for educational, research and other non-commercial use, with credit to the author. Code is under the PolyForm Noncommercial License 1.0.0; text and results are under CC BY-NC 4.0. Some result files carry the licence of the data they derive from. See [`LICENSE.md`](LICENSE.md).

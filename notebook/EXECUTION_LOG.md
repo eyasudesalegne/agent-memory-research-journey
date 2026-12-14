@@ -496,3 +496,11 @@ Consequence: local-model runs cannot be extended until models are pulled again; 
 
 ## 2026-12-04 - saved model replies deleted on the user's instruction
 Deleted 01_MEMORY_PLASTICITY/05_experiments/checkpoints/llm_cache.sqlite (4.4 GB) after the user confirmed Manuscript 1 is no longer pursued. Kept: result JSON files, spend ledger, code, logs. Consequence: Manuscript 1 results (local and paid) can no longer be replayed or re-scored from raw replies; re-checking them would need new model runs and new paid calls.
+
+## 2026-12-14 - paid reader runs repeated (label a2); public record prepared
+User asked for the work to be published as a research record (private GitHub repository first) and chose to regenerate the raw replies of the paid runs. Projected spend stated beforehand: about USD 2.40, cap USD 6 for the project total.
+Same stream and settings as a1 (clinrec seed 0, merge 6, READER, --out-floor 2000). Pre-set scoring: google/gemini-4-hydrogen 0.995 (one wrong medicines answer; a1 1.000); anthropic/claude-sonnet-5.5 1.000; openai/gpt-6.2-sol 1.000; openai/gpt-6-luna 0.970 (a1 0.905); anthropic/claude-haiku-5.5 0.565 (a1 0.535). Post hoc lenient parsing: 0.995, 1.000, 1.000, 1.000, 1.000.
+Raw replies exported from the cache with `export_raw.py` (replay, no new spend) to JSON-lines files, one per model.
+Paid spend by ledger: this repeat USD 2.35; project total USD 4.72 (provider billing page not checked).
+Resolved: the 0.594 quoted for the local 14B reader is the mean of three streams (0.605, 0.656, 0.520); 0.605 is seed 0 alone. No discrepancy.
+Clean copy for publication built outside this tree; excluded: datasets, run logs, literature notes, topic search, control files other than this log and the decision register.

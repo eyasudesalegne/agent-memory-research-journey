@@ -1,6 +1,10 @@
 # Memory for language-model agents when facts change: a logged record of hypotheses, experiments and a negative result
 
-**Author:** [author name and affiliation to be added]
+**Author:** Eyasu Desalegne Beyene
+
+PhD Candidate, Department of Biomedical Engineering, Institute of Graduate Studies, Istanbul University-Cerrahpaşa, Istanbul, Türkiye
+
+**Correspondence:** e.beyene@ogr.iuc.edu.tr
 
 **Status:** working report, not peer reviewed. Version of 2026-12-14.
 
@@ -18,7 +22,7 @@ The outcome is negative, and I report it as such:
 2. A store kept by code, not by the model, worked very well on easy text and badly on harder text, and gave no warning when it was wrong.
 3. Planting facts with known answers to estimate how wrong the store is worked as an estimator on synthetic stories and failed on real hospital timelines.
 4. The simplest design, reading the raw record again with a plan followed by code, beat the stores. It was already published by others.
-5. On real inpatient timelines small local models could not reconstruct a patient's current set of medicines by reading (45 to 59% of questions correct, depending on the model), while a code-kept store could (58 to 93%). Five commercial models then did the same reading task at 100% correct content. The difficulty was a weakness of small models, not a property of the task.
+5. On real inpatient timelines small local models could not reconstruct a patient's current set of medicines by reading (45 to 59% of questions correct, depending on the model), while a code-kept store could (58 to 93%). Five commercial models then did the same reading task with 99.5 to 100% correct content, in two separate runs. The difficulty was a weakness of small models, not a property of the task.
 
 The main lesson is about method. A claim of the form "approach X fails at task Y" must be tested on a strong model before anything is built on it. That test cost me about two US dollars and should have been the first experiment, not the last.
 
@@ -172,9 +176,19 @@ Before building a benchmark on "re-reading fails at set-valued state", I ran the
 
 The two low scores were reply format, not content: one model answered both question types in two JSON objects, the other nested the object. Parsing the same replies leniently gives 1.000 for both. The scores fixed in advance stand as the result; the lenient ones are a diagnosis.
 
-<<A2_SECTION>>
+**Replication.** The saved replies of this first run were later deleted with the rest of the reply cache. I therefore repeated all five runs ten days later with identical settings and kept every raw reply (`raw_replies`).
 
-**Learned:** every commercial model tested, including two that cost USD 0.10 per million input tokens, reads this record correctly. The failure I had measured for a week was a small-model effect. Two published studies had also already made the general point that a store composed by code beats whole-history reading [3, 4, 5], and one reports that a large open model reaches near-perfect scores at listing active medicines [6]. The benchmark idea was dropped.
+| Model | First run | Repeat run | Repeat run, lenient parsing (post hoc) |
+|---|---|---|---|
+| Gemini 4 Hydrogen | 1.000 | 0.995 | 0.995 |
+| Claude Sonnet 5.5 | 1.000 | 1.000 | 1.000 |
+| GPT-6.2 Sol | 1.000 | 1.000 | 1.000 |
+| GPT-6 Luna | 0.905 | 0.970 | 1.000 |
+| Claude Haiku 5.5 | 0.535 | 0.565 | 1.000 |
+
+The repeat run agrees with the first. The one difference in content is a single wrong medicines answer by Gemini 4 Hydrogen in the repeat run (199 of 200). Scores under the fixed scoring moved by a few points for the two cheaper models because their reply format varies from run to run.
+
+**Learned:** every commercial model tested, including two that cost USD 0.10 per million input tokens, reads this record correctly or with a single error in 200 questions. The failure I had measured for a week was a small-model effect. Two published studies had also already made the general point that a store composed by code beats whole-history reading [3, 4, 5], and one reports that a large open model reaches near-perfect scores at listing active medicines [6]. The benchmark idea was dropped.
 
 ## 4. What I learned
 
@@ -215,7 +229,7 @@ The two low scores were reply format, not content: one model answered both quest
 - **Raw replies of the paid runs:** `01_MEMORY_PLASTICITY/05_experiments/raw_replies`.
 - **Lab notebook:** `notebook/EXECUTION_LOG.md` and `notebook/DECISION_REGISTER.md`, lightly edited to remove machine-specific paths.
 - **Data:** not redistributed. See the README for sources and licences. Result files for the hospital streams contain answers derived from the MIMIC-IV demo, which is released under the Open Database License.
-- **Cost:** all local runs were free. <<COST>>
+- **Cost:** all local runs were free. The paid runs cost USD 4.72 in total by my own ledger of tokens and list prices (USD 2.37 for the first run, USD 2.35 for the repeat); the provider's billing page was not checked.
 
 ## 7. Use of AI assistance
 

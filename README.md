@@ -12,13 +12,14 @@ This repository is the full record of a two-week attempt to build a brain-inspir
 | Does a store kept by code instead of by the model work? | Very well on easy text, poorly on hard text, and it fails without warning. |
 | Can a memory test itself with planted known-answer facts? | As an estimator, yes on synthetic stories. It did not pay for itself, and it failed on real hospital timelines. |
 | Is re-reading the record with a plan followed by code better than a store? | On my synthetic stories, yes. It was already published by others. |
-| Is "re-reading fails on real medicine timelines" a real effect? | Only for small models. Five commercial models did it at 100% correct content. |
+| Is "re-reading fails on real medicine timelines" a real effect? | Only for small models. Five commercial models did it with 99.5 to 100% correct content. |
 
 ## What is in the repository
 
 | Path | Contents |
 |---|---|
 | `paper/manuscript.md` | The report |
+| `paper/arxiv/manuscript.tex` | LaTeX version of the report, converted automatically and not yet compiled or checked |
 | `notebook/EXECUTION_LOG.md` | Dated log of every step, error, deviation and result |
 | `notebook/DECISION_REGISTER.md` | Each change of direction and why |
 | `01_MEMORY_PLASTICITY/04_code` | All code and unit tests |

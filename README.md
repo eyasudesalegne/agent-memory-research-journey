@@ -18,7 +18,8 @@ This repository is the full record of a two-week attempt to build a brain-inspir
 
 | Path | Contents |
 |---|---|
-| `paper/manuscript.md` | The report |
+| `paper/manuscript.md` | The report, written as a narrative |
+| `paper/experiment_catalogue.md` | Every experiment with its numbers |
 | `paper/arxiv/manuscript.tex` | LaTeX version of the report, converted automatically and not yet compiled or checked |
 | `notebook/EXECUTION_LOG.md` | Dated log of every step, error, deviation and result |
 | `notebook/DECISION_REGISTER.md` | Each change of direction and why |
